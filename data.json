@@ -1,7 +1,14 @@
 {
-  "ts": "2026-11-28T07:39:01.703538Z",
+  "ts": "2026-11-28T16:24:17.779032Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩",
+        "link": "https://www.ithome.com.tw/news/180866",
+        "pubDate": "2026-11-28 16:16",
+        "description": "11月27日晚間萬家福會員收到資安事件通知，業者表示，未發現信用卡卡號、銀行帳戶等金融資料遭外洩，目前官網部分功能無法使用，會員可經由該公司行動App查詢資料與點數",
+        "source": "iThome資安"
+      },
       {
         "title": "日本摩斯漢堡不到一個月揭露5起資安事件，皆涉及第三方服務",
         "link": "https://www.ithome.com.tw/news/180862",
@@ -98,13 +105,6 @@
         "link": "https://www.ithome.com.tw/news/180843",
         "pubDate": "2026-11-27 11:12",
         "description": "Shadowserver最新統計數字較前次調查增加，ARTEX仍占約七成，另透過蜜罐觀察到80多個相關IP位址發動逾萬次探測，鎖定VPN、開發工具及AI服務，並嘗試竊取憑證與轉送網路流量",
-        "source": "iThome資安"
-      },
-      {
-        "title": "袋鼠金融平臺遭外部攻擊，部分使用者個資外洩",
-        "link": "https://www.ithome.com.tw/news/180841",
-        "pubDate": "2026-11-27 10:27",
-        "description": "防詐科技公司Gogolook（6902）子公司袋鼠金融科技營運的平臺袋鼠金融（Roo.Cash）遭外部攻擊，造成部分使用者個人資料外洩。袋鼠金融已暫停受影響系統的兌換及查詢功能，並進行資安修補與存取管制，目前仍在調查事件及確認影響範圍",
         "source": "iThome資安"
       },
       {
@@ -245,13 +245,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-        "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-        "pubDate": "Wed, 25 Nov 2026 18:00:08 +0530",
-        "description": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
         "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
         "pubDate": "Thu, 26 Nov 2026 20:43:41 +0530",
@@ -308,18 +301,25 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-        "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-        "pubDate": "Thu, 26 Nov 2026 10:23:28 -0500",
-        "description": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
         "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
         "pubDate": "Thu, 26 Nov 2026 09:18:52 +0530",
         "description": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment.\n\n\"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundat",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "pubDate": "Sat, 28 Nov 2026 13:38:11 +0530",
+        "description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained b",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500",
+        "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -443,13 +443,6 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-        "pubDate": "Wed, 25 Nov 2026 17:35:58 +0000",
-        "description": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-        "source": "TechCrunch"
-      },
-      {
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
@@ -485,38 +478,45 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-        "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-        "pubDate": "2026-11-27T22:30:00-05:00",
-        "description": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black",
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+        "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Here’s what other Verge readers bought during Black Friday",
+        "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+        "pubDate": "2026-11-28T11:17:05-05:00",
+        "description": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else",
         "source": "TheVerge"
       },
       {
-        "title": "The absolute best Black Friday deals you can still get",
-        "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-        "pubDate": "2026-11-27T22:28:32-05:00",
-        "description": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarant",
+        "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+        "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "pubDate": "2026-11-28T11:04:47-05:00",
+        "description": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing t",
         "source": "TheVerge"
       },
       {
-        "title": "We found 60-odd Black Friday deals we love for $100 or less",
-        "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-        "pubDate": "2026-11-27T20:30:00-05:00",
-        "description": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals ",
+        "title": "Almost every great Black Friday deal is still happening this weekend",
+        "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "pubDate": "2026-11-28T10:17:57-05:00",
+        "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you h",
         "source": "TheVerge"
       },
       {
-        "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-        "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-        "pubDate": "2026-11-27T19:02:49-05:00",
-        "description": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced a flagship purple peoplemover ",
+        "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+        "link": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+        "pubDate": "2026-11-28T10:13:51-05:00",
+        "description": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that ",
         "source": "TheVerge"
       },
       {
-        "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-        "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-        "pubDate": "2026-11-27T18:53:19-05:00",
-        "description": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes ",
+        "title": "Here are the best Black Friday deals you can still grab for $30 or less",
+        "link": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
+        "pubDate": "2026-11-28T09:03:00-05:00",
+        "description": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control you",
         "source": "TheVerge"
       }
     ],
