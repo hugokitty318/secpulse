@@ -1,7 +1,14 @@
 {
-  "ts": "2026-11-29T03:15:03.610968Z",
+  "ts": "2026-11-29T12:33:09.649254Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
+        "link": "https://www.ithome.com.tw/news/180861",
+        "pubDate": "2026-11-29  05:11:48",
+        "description": "JavaScript套件管理器pnpm發布12.24.0版，修正pnpm與npm解析套件封裝檔結果不一致的安全性問題，以及套件權限核准機制過度授權的問題。新版也新增兩項稽核指令，檢查已棄用及與執行環境不相容的套件，並支援透過全域安裝的套件取得AI代理人技能。\n套件管理器安裝套件時，須解開封裝檔並擷取其中的檔案，由於過去pnpm與npm對部分異常封裝檔標頭的解析方式不同，兩款套件管理器可能從同一份封裝檔安裝不同的檔案。新版改採與npm一致的封裝檔解析方式，若無法按照相同方式解析，便拒絕安裝該套件。",
+        "source": "iThome"
+      },
       {
         "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩",
         "link": "https://www.ithome.com.tw/news/180866",
@@ -485,6 +492,13 @@
         "source": "TechCrunch"
       },
       {
+        "title": "The best Cyber Monday deals you can already shop",
+        "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+        "pubDate": "2026-11-29T07:21:28-05:00",
+        "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much h",
+        "source": "TheVerge"
+      },
+      {
         "title": "Almost every great Black Friday deal is still available",
         "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
         "pubDate": "2026-11-28T19:29:18-05:00",
@@ -510,13 +524,6 @@
         "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
         "pubDate": "2026-11-28T15:04:57-05:00",
         "description": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's pos",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-        "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-        "pubDate": "2026-11-28T14:15:00-05:00",
-        "description": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few opt",
         "source": "TheVerge"
       }
     ],
