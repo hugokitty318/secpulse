@@ -1,7 +1,14 @@
 {
-  "ts": "2026-11-29T12:33:09.649254Z",
+  "ts": "2026-11-29T20:52:39.152163Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
+        "link": "https://www.ithome.com.tw/news/180868",
+        "pubDate": "2026-11-30 01:42",
+        "description": "Fortinet在2024年以Google Cloud為營運平臺，推出臺灣SASE服務節點，近期Fortinet宣布啟用自建、自營的資料中心，並直接介接臺灣主要電信商線路，供所有授權等級的FortiSASE用戶選用",
+        "source": "iThome資安"
+      },
       {
         "title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
         "link": "https://www.ithome.com.tw/news/180861",
@@ -105,13 +112,6 @@
         "link": "https://www.ithome.com.tw/news/180846",
         "pubDate": "2026-11-27 12:17",
         "description": "Drupal於11月25日發布資安公告，揭露核心安裝程式的存取控制繞過漏洞CVE-2026-136716，攻擊者可利用特定安裝狀態接管網站。值得留意的是，該漏洞已遭駭客用於實際攻擊，Drupal呼籲管理員儘速更新並檢查網站是否遭入侵",
-        "source": "iThome資安"
-      },
-      {
-        "title": "近4,200個AI自主攻擊框架暴露於公開網路，臺灣也發現10個",
-        "link": "https://www.ithome.com.tw/news/180843",
-        "pubDate": "2026-11-27 11:12",
-        "description": "Shadowserver最新統計數字較前次調查增加，ARTEX仍占約七成，另透過蜜罐觀察到80多個相關IP位址發動逾萬次探測，鎖定VPN、開發工具及AI服務，並嘗試竊取憑證與轉送網路流量",
         "source": "iThome資安"
       },
       {
@@ -273,20 +273,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-        "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-        "pubDate": "Thu, 26 Nov 2026 16:06:22 -0500",
-        "description": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-        "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-        "pubDate": "Thu, 26 Nov 2026 12:58:42 -0500",
-        "description": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
         "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
         "pubDate": "Thu, 26 Nov 2026 12:32:34 +0530",
@@ -306,6 +292,20 @@
         "pubDate": "Thu, 26 Nov 2026 09:18:52 +0530",
         "description": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment.\n\n\"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundat",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "pubDate": "Sun, 29 Nov 2026 10:16:42 -0500",
+        "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500",
+        "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pa",
+        "source": "BleepingComputer"
       },
       {
         "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -387,41 +387,6 @@
     ],
     "en_tech": [
       {
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "pubDate": "Wed, 25 Nov 2026 22:44:32 +0000",
-        "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-        "pubDate": "Wed, 25 Nov 2026 20:56:44 +0000",
-        "description": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "pubDate": "Wed, 25 Nov 2026 20:03:27 +0000",
-        "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-        "pubDate": "Wed, 25 Nov 2026 19:54:57 +0000",
-        "description": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-        "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-        "pubDate": "Wed, 25 Nov 2026 19:54:32 +0000",
-        "description": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-        "source": "TechCrunch"
-      },
-      {
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
@@ -443,24 +408,59 @@
         "source": "TechCrunch"
       },
       {
-        "title": "A month with the iPhone Duo has changed how I use my phone",
-        "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-        "pubDate": "Thu, 26 Nov 2026 17:00:00 +0000",
-        "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
+        "title": "Is the newsletter business slowing down?",
+        "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+        "pubDate": "Sun, 29 Nov 2026 20:20:12 +0000",
+        "description": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
         "source": "TechCrunch"
       },
       {
-        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-        "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Iran reportedly used Starlink in military operations against U.S.",
-        "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-        "pubDate": "Sat, 28 Nov 2026 22:28:01 +0000",
+        "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+        "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "pubDate": "Sun, 29 Nov 2026 19:46:59 +0000",
         "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Trump-backed crypto token takes another dive",
+        "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+        "pubDate": "Sun, 29 Nov 2026 18:38:49 +0000",
+        "description": "The WLFI token has fallen more than 90% from its all-time high.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+        "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+        "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
+        "description": "At over $300, the QuietOn are a pricey purchase.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+        "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+        "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
+        "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+        "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+        "pubDate": "Sun, 29 Nov 2026 17:06:00 +0000",
+        "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "pubDate": "Sun, 29 Nov 2026 15:36:00 +0000",
+        "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "pubDate": "Sun, 29 Nov 2026 15:04:15 +0000",
+        "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
         "source": "TechCrunch"
       },
       {
@@ -492,38 +492,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The best Cyber Monday deals you can already shop",
-        "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-        "pubDate": "2026-11-29T07:21:28-05:00",
-        "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much h",
+        "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+        "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+        "pubDate": "2026-11-29T15:30:00-05:00",
+        "description": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football riva",
         "source": "TheVerge"
       },
       {
-        "title": "Almost every great Black Friday deal is still available",
-        "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-        "pubDate": "2026-11-28T19:29:18-05:00",
-        "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you h",
+        "title": "RuneScape breached, dev says change your password ASAP",
+        "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+        "pubDate": "2026-11-29T15:02:26-05:00",
+        "description": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator",
         "source": "TheVerge"
       },
       {
-        "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-        "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-        "pubDate": "2026-11-28T16:15:00-05:00",
-        "description": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-fo",
+        "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+        "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+        "pubDate": "2026-11-29T15:00:00-05:00",
+        "description": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days.",
         "source": "TheVerge"
       },
       {
-        "title": "A tech girlie’s Black Friday guide to fabulous nails",
-        "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-        "pubDate": "2026-11-28T15:15:00-05:00",
-        "description": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holida",
+        "title": "These are some of our favorite Cyber Monday deals under $100",
+        "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+        "pubDate": "2026-11-29T14:48:46-05:00",
+        "description": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals ",
         "source": "TheVerge"
       },
       {
-        "title": "People are pissed about Shrek 5’s new look",
-        "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-        "pubDate": "2026-11-28T15:04:57-05:00",
-        "description": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's pos",
+        "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+        "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+        "pubDate": "2026-11-29T12:53:06-05:00",
+        "description": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time t",
         "source": "TheVerge"
       }
     ],
