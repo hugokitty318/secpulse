@@ -1,13 +1,62 @@
 {
-  "ts": "2026-11-29T20:52:39.152163Z",
+  "ts": "2026-11-30T02:40:36.334903Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "美國官員證實空軍雲端平臺Cloud One遭駭，可能危及軍事戰術、人員與後勤資料",
+        "link": "https://www.ithome.com.tw/news/180885",
+        "pubDate": "2026-11-30 10:15",
+        "description": "美國空軍近日在升級系統時，發現用於軍事行動、人員管理及後勤維護的雲端平臺Cloud One遭到入侵。這套平臺整合AWS、微軟Azure等4家業者的雲端服務，代管189套系統。消息人士透露，駭客利用軟體漏洞發動攻擊，美國網路作戰指揮部也已介入評估",
+        "source": "iThome資安"
+      },
+      {
+        "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
+        "link": "https://www.ithome.com.tw/news/180824",
+        "pubDate": "2026-11-30 08:00",
+        "description": "PyPI率先採用OpenSSF制定的數位見證介面設計指引，新增安全性分頁及4種套件來源異常警告，其中兩種會比對前14天內發布的版本，協助開發人員辨識帳號遭接管或建置、發布流程遭入侵的跡象",
+        "source": "iThome資安"
+      },
+      {
+        "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+        "link": "https://www.ithome.com.tw/news/180849",
+        "pubDate": "2026-11-30 08:00",
+        "description": "資安業者Brava Security發現，超過2,300個日誌收集器允許傳送端在未經身分驗證的情況下寫入資料，這些收集器分屬至少1,197個組織。研究人員也透過實驗證實，僅加入10筆偽造的Windows事件紀錄，就讓3款開源AI資安營運工具全數漏判可疑登入活動",
+        "source": "iThome資安"
+      },
+      {
+        "title": "MITRE評估8類企業IT技術的PQC成熟度，僅兩類已正式整合抗量子數位簽章",
+        "link": "https://www.ithome.com.tw/news/180844",
+        "pubDate": "2026-11-30 08:00",
+        "description": "MITRE根據今年7月蒐集的公開資訊，評估8類企業IT技術的後量子密碼學（PQC）發展成熟度，發現在資料機密性方面，6類適用技術中已有5類達到正式整合階段，但在驗證機制方面，8類技術中僅程式碼簽章及公開金鑰基礎建設（PKI）與憑證機構（CA）管理這兩類已正式整合抗量子數位簽章，顯示兩個面向的PQC整合程度仍有落差",
+        "source": "iThome資安"
+      },
       {
         "title": "國際SASE廠商持續布局臺灣，Fortinet在臺自建資料中心正式啟用",
         "link": "https://www.ithome.com.tw/news/180868",
         "pubDate": "2026-11-30 01:42",
         "description": "Fortinet在2024年以Google Cloud為營運平臺，推出臺灣SASE服務節點，近期Fortinet宣布啟用自建、自營的資料中心，並直接介接臺灣主要電信商線路，供所有授權等級的FortiSASE用戶選用",
         "source": "iThome資安"
+      },
+      {
+        "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+        "link": "https://www.ithome.com.tw/news/180875",
+        "pubDate": "2026-11-30  09:11:57",
+        "description": "歐洲中央銀行（European Central Bank，ECB）上周五（11/27）公布一項研究，指出歐元區已有逾50%的工作者在職場使用AI，與美國的53%相當，每日使用AI的比例更以18%超越美國的16%，但歐洲的AI投資規模卻遠遠落後美國，恐加深對外國AI技術及基礎設施的依賴。",
+        "source": "iThome"
+      },
+      {
+        "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+        "link": "https://www.ithome.com.tw/news/180882",
+        "pubDate": "2026-11-30  09:11:33",
+        "description": "針對蘋果先前控告OpenAI挖角員工竊密一案，OpenAI上週正式向加州聯邦法院提出反訴，指控蘋果以強硬手法阻止員工跳槽，還以員工為手段刺探OpenAI尚未公開的AI硬體裝置，並且施壓硬體合作夥伴不得與其合作。",
+        "source": "iThome"
+      },
+      {
+        "title": "Embo獲1.1億美元種子輪募資，以世界模型打造通用機器人大腦",
+        "link": "https://www.ithome.com.tw/news/180879",
+        "pubDate": "2026-11-30  09:11:29",
+        "description": "AI新創Embo上周一（11/23）宣布，已完成由Andreessen Horowitz（a16z）領投的1.1億美元種子輪募資，將透過世界模型（World Models）打造具備物理世界理解能力及精細動作技能的通用機器人大腦，讓機器人無須針對個別情境接受額外訓練，即可在陌生環境中運作。",
+        "source": "iThome"
       },
       {
         "title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
@@ -87,52 +136,10 @@
         "source": "iThome資安"
       },
       {
-        "title": "美CIA等情報機構傳遭駭，外洩非機密資料",
-        "link": "https://www.ithome.com.tw/news/180850",
-        "pubDate": "2026-11-27 14:43",
-        "description": "美國CIA等3家情報機構傳遭駭。據媒體引述消息人士報導，駭客疑似利用可自動執行多階段攻擊的AI工具ARTEX，入侵公開來源情報分析系統，這起事件可能與中國有關",
-        "source": "iThome資安"
-      },
-      {
-        "title": "WPIDE修補未經驗證遠端程式碼執行漏洞，未更新可能導致管理員遭誘使執行惡意PHP",
-        "link": "https://www.ithome.com.tw/news/180848",
-        "pubDate": "2026-11-27 12:56",
-        "description": "CVE-2026-124251源自跨網站請求偽造（CSRF）防護機制遭繞過，影響WPIDE 3.6.4及更早版本，已於3.6.5版修補",
-        "source": "iThome資安"
-      },
-      {
-        "title": "幣安解除63.4億美元數位資產竊案相關提款限制",
-        "link": "https://www.ithome.com.tw/news/180845",
-        "pubDate": "2026-11-27 12:22",
-        "description": "幣安10月底因熱錢包遭入侵而暫停提款，目前已完成提款服務復原，並重申使用者資產均有足額儲備，提醒使用者提防假冒客服的釣魚攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Drupal揭露已遭利用的安裝程式新漏洞",
-        "link": "https://www.ithome.com.tw/news/180846",
-        "pubDate": "2026-11-27 12:17",
-        "description": "Drupal於11月25日發布資安公告，揭露核心安裝程式的存取控制繞過漏洞CVE-2026-136716，攻擊者可利用特定安裝狀態接管網站。值得留意的是，該漏洞已遭駭客用於實際攻擊，Drupal呼籲管理員儘速更新並檢查網站是否遭入侵",
-        "source": "iThome資安"
-      },
-      {
         "title": "西班牙要求大型資料中心符合能源與水效率標準，強化AI算力基礎建設的永續監管",
         "link": "https://www.ithome.com.tw/news/180859",
         "pubDate": "2026-11-27  06:11:32",
         "description": "西班牙政府近期通過《Real Decreto 1032/2026》，以規範資料中心的能源永續、環境要求、韌性與數位主權條件，並由西班牙生態轉型與人口挑戰部（MITECO）公布相關內容。新的法規要求大型資料中心必須符合新的能源與環境標準，才能取得電網接入資格，適用對象包括電力容量超過10MW的資料中心。",
-        "source": "iThome"
-      },
-      {
-        "title": "印度主權AI計畫再添新成果，Chariot-1從零訓練強化多語言能力",
-        "link": "https://www.ithome.com.tw/news/180856",
-        "pubDate": "2026-11-27  03:11:32",
-        "description": "印度電子資訊科技部（MeitY）於11月26日宣布，由Chariot Artificial Intelligence開發的Chariot-1 Foundation Models正式推出。該模型是在印度政府推動主權AI計畫IndiaAI Mission支持下發展，Chariot Artificial Intelligence也是首批獲選開發主權基礎模型（Sovereign Foundation Models）的團隊之一。",
-        "source": "iThome"
-      },
-      {
-        "title": "OpenAI修正GPT-6.2計費系統錯誤，Astra、Sol模型將更快用罄使用限額",
-        "link": "https://www.ithome.com.tw/news/180853",
-        "pubDate": "2026-11-27  03:11:04",
-        "description": "OpenAI週四（11月26日）通知，稍早GPT-6.2的計費系統錯誤已修正，將讓Astra、Sol兩個頂級模型更快用完token使用限額。\nOpenAI解釋，稍早的錯誤導致大多數用戶使用GPT-6.2 Astra和Sol時消耗的用量配額低於原本應計入的額度。現在錯誤已修正，因此同樣的工作將消耗更多用量配額。和上週相比，Astra用完配額的速度將加快40%，而Sol則加快25%。",
         "source": "iThome"
       }
     ],
@@ -152,24 +159,24 @@
         "source": "TechOrange"
       },
       {
-        "title": "FCC 首度放行太空資料中心：SpaceX 獲准部署百萬顆低軌 AI 衛星，規模達目前全球衛星總數近 60 倍",
-        "link": "https://techorange.com/2026/11/26/fcc-approves-spacex-orbital-datacenter/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 26 Nov 2026 17:22:41 +0800",
-        "description": "美國聯邦通訊委員會（FCC）在 11 月 25 日正式宣布，有條件批准伊隆·馬斯克（Elon Musk）旗下 SpaceX 的「星際思維」（Starmind，暫譯）衛星星座計畫，准許其部署多達 100 萬顆具備人工智慧（AI）運算能力的軌道衛星。這是 FCC 首次點頭放行太空資料中心衛星星座，不僅將太空基礎設施與 AI 算力競賽推向新階段，也引來亞馬遜（Amazon）、衛訊公司（Viasat）與天文學界的公開反對。 鎖定太陽能供電，SpaceX 稱可緩解地面資料中心電力壓力 隨著 AI 模型與應",
-        "source": "TechOrange"
-      },
-      {
-        "title": "內容平台不能再說自己只是「布告欄」：澳洲立法管推薦演算法，美國法院追究設計過失",
-        "link": "https://techorange.com/2026/11/26/australia-duty-of-care-platform-design-liability/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 26 Nov 2026 16:25:28 +0800",
-        "description": "澳洲國會在澳洲時間 11/25 通過《網路安全修正（數位照護責任）法案》（Online Safety Amendment (Digital Duty of Care) Bill 2026，下稱《數位照護責任法》）。依通訊部長 Anika Wells 在澳洲時間 11/24 與綠黨達成的協議，民眾將取得「私人訴權」（private right of action），可以直接起訴違反照護責任（duty of care）的數位平台，不必只能依賴過失、消費者保護等較複雜的法律途徑；企業違反照護責任的罰款",
-        "source": "TechOrange"
-      },
-      {
         "title": "【Google Cloud 2027 資安展望報告】勒索集團轉向盜用算力，「LLMJacking」數小時內讓企業雲端帳單暴增",
         "link": "https://techorange.com/2026/11/28/cloud-ciso-perspectives/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Sat, 28 Nov 2026 06:29:00 +0800",
         "description": "雲端服務業者 Google Cloud 發布《雲端首席資訊安全長展望：2027 年資安預測》（Cloud CISO Perspectives: Our security forecast for 2027），由 Google Cloud 資安長 Chris Betz 彙整 Google、Google Cloud 與 Mandiant（Google 旗下網路安全與威脅情報公司）團隊高階主管的最新威脅情資而成。 報告指出隨著企業全面邁入由自主代理（AI 代理軟體）驅動的新時代，傳統靠人力在背後盯著、",
+        "source": "TechOrange"
+      },
+      {
+        "title": "包裹顯示送達卻不見？糟糕配送讓 6 成消費者不回購，UPS、FedEx 如何用 AI 提前預防",
+        "link": "https://techorange.com/2026/11/30/ups-fedex-ai-delivery-risk-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 30 Nov 2026 08:10:00 +0800",
+        "description": "「物流顯示已送達，包裹卻不見了」，是消費者網購後最令人挫折的情境之一。根據 UPS Capital 的調查，超過三分之一的消費者將包裹顯示送達、實際卻無法找到，列為最令人困擾的假期配送問題。此外，60% 的受訪者表示，糟糕的配送體驗會讓他們不再向該零售商購物，另有 25% 會將負面經驗告訴其他人。 對消費者而言，不論包裹是在物流中心遺失還是運送中延誤，最直接承受責難的往往是品牌本身而非物流業者。然而，傳統零售商常習慣將出貨後的物流責任劃清，忽略了消費者仍會將整體配送過程納入對品牌的信任評價。當業",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】AI 基建掀債務融資潮！大型雲端業者今年發債估逾 3,050 億美元，三大央行示警",
+        "link": "https://techorange.com/2026/11/30/ai-infrastructure-debt-central-bank-warnings/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 30 Nov 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊AI 基建債務快速擴張！美、歐、英三大央行相繼警告金融風險 英國央行 11 月 26 日發布金融穩定報告，預估大型雲端業者今年發債規模將超過 3,050 億美元，約占全球投資等級債券發行量的 8%。若納入債務及表外合約承諾，潛在財務曝險估逾 4 兆美元。美國聯準會理事巴爾（Michael Barr）11 月 16 日也指出，7 家最大 AI 企業的資產負債表內債務，預計年底超過 8,000 億美元；歐洲央行 18 日則指出，多數美國大型雲端業者",
         "source": "TechOrange"
       },
       {
@@ -387,24 +394,17 @@
     ],
     "en_tech": [
       {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
-        "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "pubDate": "Sun, 29 Nov 2026 21:54:57 +0000",
+        "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
         "source": "TechCrunch"
       },
       {
-        "title": "Is Alice Huang a spy or not?",
-        "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-        "pubDate": "Thu, 26 Nov 2026 20:00:00 +0000",
-        "description": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "X finally gets parental controls after 20 years",
-        "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-        "pubDate": "Thu, 26 Nov 2026 19:31:50 +0000",
-        "description": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "pubDate": "Sun, 29 Nov 2026 21:29:31 +0000",
+        "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
         "source": "TechCrunch"
       },
       {
@@ -492,10 +492,38 @@
         "source": "TechCrunch"
       },
       {
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
+        "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The best Cyber Monday deals you can already shop",
+        "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+        "pubDate": "2026-11-29T17:21:43-05:00",
+        "description": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much h",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "pubDate": "2026-11-29T16:43:48-05:00",
+        "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, ",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+        "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+        "pubDate": "2026-11-29T16:01:01-05:00",
+        "description": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashu",
+        "source": "TheVerge"
+      },
+      {
         "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
         "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
         "pubDate": "2026-11-29T15:30:00-05:00",
-        "description": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football riva",
+        "description": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry ",
         "source": "TheVerge"
       },
       {
@@ -503,27 +531,6 @@
         "link": "https://www.theverge.com/tech/1045947/runescape-breach",
         "pubDate": "2026-11-29T15:02:26-05:00",
         "description": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-        "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-        "pubDate": "2026-11-29T15:00:00-05:00",
-        "description": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days.",
-        "source": "TheVerge"
-      },
-      {
-        "title": "These are some of our favorite Cyber Monday deals under $100",
-        "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-        "pubDate": "2026-11-29T14:48:46-05:00",
-        "description": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals ",
-        "source": "TheVerge"
-      },
-      {
-        "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-        "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
-        "pubDate": "2026-11-29T12:53:06-05:00",
-        "description": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time t",
         "source": "TheVerge"
       }
     ],
