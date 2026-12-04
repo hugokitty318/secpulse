@@ -1,7 +1,21 @@
 {
-  "ts": "2026-12-04T09:55:20.269208Z",
+  "ts": "2026-12-04T19:00:03.796918Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+        "link": "https://www.ithome.com.tw/news/181043",
+        "pubDate": "2026-12-04 18:45",
+        "description": "因應企業AI應用及當前威脅態勢，證交所與櫃買中心修訂上市櫃公司資通安全管控指引，不僅針對代理AI的執行權限及安全護欄提出管理要求，也強化軟體供應鏈安全、網路區隔、端點防護、資安檢測及備份復原等措施",
+        "source": "iThome資安"
+      },
+      {
+        "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
+        "link": "https://www.ithome.com.tw/news/181034",
+        "pubDate": "2026-12-04 18:39",
+        "description": "遠傳電信旗下數聯資安（7974）於12月1日正式登錄興櫃，該公司日前舉行興櫃前法人說明會，揭露四大業務的營收表現及自主AI資安技術研發成果，其中已將自研AI代理導入資安監控服務，未來將聚焦AI安全營運平臺、AI檢測與驗證，以及AI安全治理及防禦架構三大發展方向",
+        "source": "iThome資安"
+      },
       {
         "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
         "link": "https://www.ithome.com.tw/news/181026",
@@ -52,7 +66,7 @@
         "source": "iThome資安"
       },
       {
-        "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+        "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
         "link": "https://www.ithome.com.tw/news/181014",
         "pubDate": "2026-12-04 11:32",
         "description": "資安公司Apiiro揭露中國駭客組織透過GitHub公開儲存庫下達攻擊指令，長期滲透臺灣政黨、軍事供應商及基礎設施相關公司，其中包含國民黨高層赴中國會談資料，也鎖定民進黨、民眾黨及軍事無人機供應商，企圖掌握臺灣政治與國防相關資訊",
@@ -94,17 +108,17 @@
         "source": "iThome資安"
       },
       {
-        "title": "AI降低網路攻擊技術門檻，Group-IB預測2027年AI攻擊與身分安全成焦點",
-        "link": "https://www.ithome.com.tw/news/181000",
-        "pubDate": "2026-12-04 08:00",
-        "description": "Group-IB預期，2027年駭客將利用AI加快漏洞探索及攻擊速度，並藉由遭竊憑證、遭竄改的開源軟體套件及AI代理原有的存取權限，規避既有資安防禦機制。企業除了加快事件應變，也須更早掌握攻擊準備跡象，並整合資安與反詐欺情報，在損害發生前採取防禦措施",
-        "source": "iThome資安"
+        "title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求",
+        "link": "https://www.ithome.com.tw/news/181042",
+        "pubDate": "2026-12-04  10:12:56",
+        "description": "法國AI業者Mistral發表首款物理模擬基礎模型Mistral Crash Dynamics（Crashtral），可在數秒內預測車輛在正面碰撞時的結構變形，並利用從不同車型學得的物理特性，減少針對新車型微調模型所需的模擬資料。Crashtral目前處於早期預覽階段，預計2027年1月開放模型權重。",
+        "source": "iThome"
       },
       {
-        "title": "Google推出MedGemma 2，從醫療問答邁向AI代理人",
-        "link": "https://www.ithome.com.tw/news/181013",
-        "pubDate": "2026-12-04  11:12:36",
-        "description": "Google周四（12/3）推出新一代醫療AI開放模型MedGemma 2，它奠基於今年4月出爐的開放權重模型Gemma 4，新增原生工具呼叫及依據參考資料生成回答的能力，讓開發人員可打造能夠自主查詢電子病歷、計算臨床評分及引用醫療指引的AI代理人，並提供分別針對伺服器及行動裝置設計的兩種模型規模。",
+        "title": "英特爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展",
+        "link": "https://www.ithome.com.tw/news/181044",
+        "pubDate": "2026-12-04  06:12:06",
+        "description": "隨著AI模型對運算效能、記憶體容量及頻寬的需求持續增加，AI加速器的效能提升已不再只是仰賴單一運算晶片，而是如何在單一封裝內整合更多運算、記憶體及I/O晶片，並提高晶片間的資料傳輸效率。英特爾（Intel）今日（12/4）舉行先進封裝技術說明會，宣布9倍光罩尺寸（Reticle Size）的EMIB-T封裝已開始初期生產，預計2027年擴大生產，未來更將挑戰超過40倍光罩尺寸的超大型封裝。",
         "source": "iThome"
       },
       {
@@ -126,20 +140,6 @@
         "link": "https://www.ithome.com.tw/news/181028",
         "pubDate": "2026-12-04  03:12:45",
         "description": "由數發部數位產業署推動的臺灣語音辨識專案 Taiwan Tongues ASR CE，近日遭網友質疑，發布於 Hugging Face 的語音訓練資料集，使用了 Mozilla 開源語音資料庫 Common Voice 的既有語料，卻未清楚揭露資料來源，甚至在標示為臺灣中文的資料集中，發現來自中國大陸語系（zh-CN）的語音紀錄。對此，數產署公開回應，承認政府有責任揭露資料來源、授權狀態及計畫實際新增的成果，將進一步釐清資料來源，建立政府開源專案管理機制。",
-        "source": "iThome"
-      },
-      {
-        "title": "Spring與JetBrains合作推出AI代理人框架，接替Kotlin開源專案Koog",
-        "link": "https://www.ithome.com.tw/news/181022",
-        "pubDate": "2026-12-04  03:12:37",
-        "description": "Java應用程式開發框架Spring的開發團隊宣布，與JetBrains合作推出開源AI代理人開發框架Spring AI Agent 0.8.0，供Java與Kotlin開發者在Spring Boot應用程式中建置AI代",
-        "source": "iThome"
-      },
-      {
-        "title": "AI模型愈來愈能辨識安全測試，OpenAI利用代理人發掘評估盲點",
-        "link": "https://www.ithome.com.tw/news/181025",
-        "pubDate": "2026-12-04  03:12:08",
-        "description": "OpenAI公開目前評估AI模型是否遵守人類指令及安全規範的方法，指出隨著模型能力提升，模型愈來愈容易察覺自己正在接受測試，可能因此改變行為，使安全評估結果未必能反映實際部署情況。因此OpenAI除了透過靜態評估檢查已知風險，也在模型訓練及部署期間監控異常行為，並利用AI代理人進行對抗性稽核，發掘尚未掌握的安全問題。",
         "source": "iThome"
       }
     ],
@@ -180,17 +180,17 @@
         "source": "TechOrange"
       },
       {
-        "title": "Perplexity 揭自主 AI 駭客同攻三家：靠基本功全數擋下，另兩家疑栽在憑證與 API",
-        "link": "https://techorange.com/2026/12/03/perplexity-autonomous-ai-hacker-defense/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 11:50:49 +0800",
-        "description": "隨著大型語言模型（LLM）具備推理與操作工具的能力，網路攻擊已從過去「照劇本執行」的自動化腳本，演變為能自行規劃任務、遇到阻礙時即時調整策略的「自主 AI 代理」。從英國官方近期的模擬演練，到 AI 搜尋公司 Perplexity 最新揭露的實戰案例，都顯示這類威脅正快速逼近。Perplexity 日前公布資安報告，揭露其系統曾遭自主 AI 代理連續探測兩週卻無一得手；在這場攻防戰中，Perplexity 之所以能全身而退，關鍵在於事前到位的基礎資安控管，以及透過自家 AI 平台輔助實現的即時應",
+        "title": "算力只有 GB300 的 13%，MiniMax 如何讓 M4 在華為晶片上的處理量達到 Kimi K3.1 的 3 倍？",
+        "link": "https://techorange.com/2026/12/04/minimax-m4-new-frontier-model-optimized-nvidia-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 04 Dec 2026 18:01:58 +0800",
+        "description": "上海 AI 公司 MiniMax 近日發布新一代大型語言模型 MiniMax M4，主打針對 NVIDIA 以外的晶片平台進行優化。MiniMax 透過模型架構與軟硬體協同設計，讓模型能在不同晶片平台上高效運作，以擴大可用的運算資源；《VentureBeat》指出，這套記憶體架構打破了對單一 GPU 供應商的依賴。M4 是原生多模態的混合專家（mixture-of-experts，MoE）模型，總參數量達 2.74 兆，每個 token 啟用 660 億參數，上下文視窗達 100 萬個 toke",
         "source": "TechOrange"
       },
       {
-        "title": "【一種塑膠印出肌肉、肌腱與韌帶】東京大學打造真人尺寸仿生機器腿，靠網格設計調整軟硬",
-        "link": "https://techorange.com/2026/12/03/robotics-through-parametric-design/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 09:54:34 +0800",
-        "description": "人在抬腿跨步時，需要多種組織分工合作。肌肉收縮產生拉力，肌腱把這股力量傳到骨骼，韌帶則把關節的活動限制在一定範圍內；等到腳掌落地，足底的軟組織還要承受壓力、緩衝衝擊。 東京大學研究團隊模仿這套人體結構，用同一種塑膠 3D 列印出對應這些組織的零件，再搭配馬達與線纜，組成一套真人尺寸的機器腿。目前在外部吊掛支撐下，這雙腿已能左右交替踏步。 怎麼做出柔軟的肌肉與耐拉的肌腱？ 這項研究最新發表於學術期刊《Advanced Intelligent Systems》，研究團隊使用的材料是熱塑性聚氨酯（TP",
+        "title": "Meta 技術長：2027「一切都和 Muse 有關」，手錶可望重啟、考慮做類 iPhone 裝置",
+        "link": "https://techorange.com/2026/12/04/meta-muse-hardware-smartwatch-phone-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 04 Dec 2026 16:51:17 +0800",
+        "description": "Meta 正以個人 AI 代理「Muse」為核心規劃硬體布局。隨著首款專屬隨身裝置「Muse Charm」在美國限量上市，Meta 技術長 Andrew Bosworth 近日受訪時透露，有了 Muse 後，智慧手錶計畫可望重啟，甚至不排除開發類似 iPhone 的大螢幕觸控裝置。Meta 試圖透過跨硬體載體的策略，在消費性電子市場開闢不同於 Apple 的生態系路線。 首款專屬硬體 Muse Charm 限量開賣，綁定 12 個月免費 5G 服務 Meta 首款完全專為 AI 代理 Muse ",
         "source": "TechOrange"
       },
       {
@@ -308,13 +308,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Patches Take Weeks, Here's What to Do Until Then",
-        "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-        "pubDate": "Thu, 03 Dec 2026 17:33:32 +0530",
-        "description": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in t",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
         "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
         "pubDate": "Thu, 03 Dec 2026 17:14:03 -0500",
@@ -336,39 +329,11 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-        "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-        "pubDate": "Thu, 03 Dec 2026 15:03:45 +0530",
-        "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-        "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-        "pubDate": "Thu, 03 Dec 2026 14:26:46 +0530",
-        "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to h",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
         "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
         "pubDate": "Thu, 03 Dec 2026 14:21:39 -0500",
         "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-        "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-        "pubDate": "Thu, 03 Dec 2026 12:33:36 +0530",
-        "description": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoverie",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-        "pubDate": "Thu, 03 Dec 2026 12:14:42 +0530",
-        "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVS",
-        "source": "TheHackerNews"
       },
       {
         "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
@@ -385,10 +350,45 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-        "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-        "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500",
-        "description": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "pubDate": "Fri, 04 Dec 2026 21:46:11 +0530",
+        "description": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports mor",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+        "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+        "pubDate": "Fri, 04 Dec 2026 17:32:04 +0530",
+        "description": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+        "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "pubDate": "Fri, 04 Dec 2026 17:06:14 +0530",
+        "description": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+        "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "pubDate": "Fri, 04 Dec 2026 16:31:47 +0530",
+        "description": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code wa",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "pubDate": "Fri, 04 Dec 2026 15:26:39 +0530",
+        "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
+        "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
         "source": "BleepingComputer"
       }
     ],
@@ -443,38 +443,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-        "pubDate": "Thu, 03 Dec 2026 19:52:11 +0000",
-        "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+        "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+        "pubDate": "Fri, 04 Dec 2026 18:52:15 +0000",
+        "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
         "source": "TechCrunch"
       },
       {
-        "title": "YouTube TV’s base plan price is increasing by $7",
-        "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-        "pubDate": "Thu, 03 Dec 2026 19:10:41 +0000",
-        "description": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+        "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+        "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+        "pubDate": "Fri, 04 Dec 2026 14:29:53 +0000",
+        "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
         "source": "TechCrunch"
       },
       {
-        "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-        "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-        "pubDate": "Thu, 03 Dec 2026 19:02:41 +0000",
-        "description": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+        "title": "Data centers and startups face big changes with new permitting bill",
+        "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+        "pubDate": "Fri, 04 Dec 2026 14:14:01 +0000",
+        "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
         "source": "TechCrunch"
       },
       {
-        "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-        "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-        "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
-        "description": "Pillowfort will be available to users aged 18 and above at launch.",
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+        "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
         "source": "TechCrunch"
       },
       {
         "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
         "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
         "pubDate": "Fri, 04 Dec 2026 08:50:43 +0000",
-        "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+        "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
         "source": "TechCrunch"
       },
       {
@@ -499,38 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-        "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-        "pubDate": "2026-12-03T19:06:25-05:00",
-        "description": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potenti",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "pubDate": "2026-12-04T13:45:03-05:00",
+        "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"n",
         "source": "TheVerge"
       },
       {
-        "title": "Silicon Valley, is this your king?",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-        "pubDate": "2026-12-03T18:15:00-05:00",
-        "description": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one el",
+        "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+        "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+        "pubDate": "2026-12-04T12:53:03-05:00",
+        "description": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon",
         "source": "TheVerge"
       },
       {
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "pubDate": "2026-12-03T17:59:14-05:00",
-        "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as pos",
+        "title": "Sonos adds iPhone home screen widgets to its iOS app",
+        "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+        "pubDate": "2026-12-04T11:00:12-05:00",
+        "description": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The",
         "source": "TheVerge"
       },
       {
-        "title": "9 big moments from Jensen Huang’s hearing",
-        "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-        "pubDate": "2026-12-03T16:47:18-05:00",
-        "description": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed exec",
+        "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+        "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+        "pubDate": "2026-12-04T11:00:00-05:00",
+        "description": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems",
         "source": "TheVerge"
       },
       {
-        "title": "Congress to Jensen: Seriously?",
-        "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-        "pubDate": "2026-12-03T16:36:56-05:00",
-        "description": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefro",
+        "title": "Jensen Huang’s testimony does not compute",
+        "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+        "pubDate": "2026-12-04T10:03:43-05:00",
+        "description": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that",
         "source": "TheVerge"
       }
     ],
