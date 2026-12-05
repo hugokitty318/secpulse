@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-04T19:00:03.796918Z",
+  "ts": "2026-12-05T01:45:39.719803Z",
   "tabs": {
     "cn_sec": [
       {
@@ -173,10 +173,10 @@
         "source": "TechOrange"
       },
       {
-        "title": "AI 公司通報密碼學新發現，NSA 促國安系統加速轉向後量子密碼，列出 6 項優先行動",
-        "link": "https://techorange.com/2026/12/03/nsa-immediate-post-quantum-transition/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 11:53:13 +0800",
-        "description": "美國國家安全局（NSA）在美國時間 12/2 發布新聞稿，建議國家安全系統（NSS，下稱國安系統）的擁有者、營運者與供應商，立即加速轉向後量子密碼（post-quantum cryptography，PQC），也就是能抵禦量子電腦破解的新一代密碼演算法。NSA 提到的理由之一，是已有前沿公司向美國政府揭露新發現，影響部分現行密碼系統的安全。同步發布的指引，則依影響範圍最大、最快見效的順序，排出 6 項行動。 NSA 新聞稿沒有點名通報的公司，也沒有提到另一件相近時間的研究：Anthropic 在",
+        "title": "【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護",
+        "link": "https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Sat, 05 Dec 2026 06:29:00 +0800",
+        "description": "工程領導力媒體與社群機構 LeadDev 發布《2026 年 AI 程式碼審查報告》（The AI Code Review Report 2026），訪問 377 位工程師與工程領導者，了解 AI 程式碼工具普及後，團隊在審查與維護上遇到的狀況。 調查發現，AI 讓程式碼的產出量暴增，人類審查者卻沒有同步增加。當工程團隊不再逐行閱讀程式碼，未經充分理解就放行的變更會愈積愈多，之後都會變成維護上的負擔。報告也整理出調整審查流程與團隊規範的做法，供工程團隊參考。 📎 這份報告適合誰閱讀？ 報告主要面",
         "source": "TechOrange"
       },
       {
@@ -336,20 +336,6 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-        "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-        "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500",
-        "description": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-        "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-        "pubDate": "Thu, 03 Dec 2026 09:14:17 -0500",
-        "description": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
         "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
         "pubDate": "Fri, 04 Dec 2026 21:46:11 +0530",
@@ -371,6 +357,13 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500",
+        "description": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
         "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
         "pubDate": "Fri, 04 Dec 2026 16:31:47 +0530",
@@ -385,6 +378,13 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
+        "description": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
         "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
         "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
@@ -397,56 +397,56 @@
         "title": "Inference startup Baseten raises $3B at $30B valuation",
         "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
         "pubDate": "Thu, 03 Dec 2026 23:49:46 +0000",
-        "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+        "description": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
         "source": "TechCrunch"
       },
       {
-        "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-        "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-        "pubDate": "Thu, 03 Dec 2026 22:46:02 +0000",
-        "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "pubDate": "Sat, 05 Dec 2026 01:29:08 +0000",
+        "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
         "source": "TechCrunch"
       },
       {
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-        "pubDate": "Thu, 03 Dec 2026 22:22:38 +0000",
-        "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "pubDate": "Sat, 05 Dec 2026 00:14:47 +0000",
+        "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
         "source": "TechCrunch"
       },
       {
-        "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-        "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-        "pubDate": "Thu, 03 Dec 2026 22:10:01 +0000",
-        "description": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+        "title": "Yo is back to remind us of a time when the internet was fun",
+        "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+        "pubDate": "Fri, 04 Dec 2026 22:22:13 +0000",
+        "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
         "source": "TechCrunch"
       },
       {
-        "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-        "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-        "pubDate": "Thu, 03 Dec 2026 21:58:21 +0000",
-        "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "pubDate": "Fri, 04 Dec 2026 22:07:35 +0000",
+        "description": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
         "source": "TechCrunch"
       },
       {
-        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-        "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-        "pubDate": "Thu, 03 Dec 2026 21:43:28 +0000",
-        "description": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
+        "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
         "source": "TechCrunch"
       },
       {
-        "title": "The most important indicator in AI hasn’t turned red yet",
-        "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-        "pubDate": "Thu, 03 Dec 2026 19:59:55 +0000",
-        "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+        "pubDate": "Fri, 04 Dec 2026 20:51:06 +0000",
+        "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
         "source": "TechCrunch"
       },
       {
         "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
         "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
         "pubDate": "Fri, 04 Dec 2026 18:52:15 +0000",
-        "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+        "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
         "source": "TechCrunch"
       },
       {
@@ -499,38 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-        "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-        "pubDate": "2026-12-04T13:45:03-05:00",
-        "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"n",
+        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+        "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "pubDate": "2026-12-04T18:32:35-05:00",
+        "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it",
         "source": "TheVerge"
       },
       {
-        "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-        "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-        "pubDate": "2026-12-04T12:53:03-05:00",
-        "description": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon",
+        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+        "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "pubDate": "2026-12-04T17:57:28-05:00",
+        "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO",
         "source": "TheVerge"
       },
       {
-        "title": "Sonos adds iPhone home screen widgets to its iOS app",
-        "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-        "pubDate": "2026-12-04T11:00:12-05:00",
-        "description": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The",
+        "title": "Drugs aren’t good for everyone",
+        "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+        "pubDate": "2026-12-04T17:57:14-05:00",
+        "description": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Som",
         "source": "TheVerge"
       },
       {
-        "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-        "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-        "pubDate": "2026-12-04T11:00:00-05:00",
-        "description": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems",
+        "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+        "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+        "pubDate": "2026-12-04T16:42:36-05:00",
+        "description": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole wa",
         "source": "TheVerge"
       },
       {
-        "title": "Jensen Huang’s testimony does not compute",
-        "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-        "pubDate": "2026-12-04T10:03:43-05:00",
-        "description": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "pubDate": "2026-12-04T14:27:07-05:00",
+        "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just ",
         "source": "TheVerge"
       }
     ],
