@@ -1,175 +1,168 @@
 {
-  "ts": "2026-12-07T00:08:40.953867Z",
+  "ts": "2026-12-07T07:58:40.641779Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
-        "link": "https://www.ithome.com.tw/news/181049",
-        "pubDate": "2026-12-05  11:12:01",
-        "description": "針對臺灣語音辨識專案Taiwan Tongues ASR CE的開源語音資料集爭議，數發部數位產業署於12月4日晚間10時發布最新說明，證實專案公開的國語、台語及英語資料集取自國際開放語料庫Mozilla Common Voice 22.0，但這些資料集為提供開發者測試用的示範語料，並未用於專案的語音辨識模型訓練。",
-        "source": "iThome"
-      },
-      {
-        "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
-        "link": "https://www.ithome.com.tw/news/181043",
-        "pubDate": "2026-12-04 18:45",
-        "description": "因應企業AI應用及當前威脅態勢，證交所與櫃買中心修訂上市櫃公司資通安全管控指引，不僅針對代理AI的執行權限及安全護欄提出管理要求，也強化軟體供應鏈安全、網路區隔、端點防護、資安檢測及備份復原等措施",
+        "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
+        "link": "https://www.ithome.com.tw/news/181077",
+        "pubDate": "2026-12-07 15:41",
+        "description": "數字科技（5287）旗下特定網站於11月29日至12月2日出現異常流量，該公司已封鎖異常入口並完成初步防護補強，正清查是否涉及資料遭異常讀取。目前各網站及整體營運正常，實際影響範圍仍待進一步確認",
         "source": "iThome資安"
       },
       {
-        "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
-        "link": "https://www.ithome.com.tw/news/181034",
-        "pubDate": "2026-12-04 18:39",
-        "description": "遠傳電信旗下數聯資安（7974）於12月1日正式登錄興櫃，該公司日前舉行興櫃前法人說明會，揭露四大業務的營收表現及自主AI資安技術研發成果，其中已將自研AI代理導入資安監控服務，未來將聚焦AI安全營運平臺、AI檢測與驗證，以及AI安全治理及防禦架構三大發展方向",
+        "title": "以太坊基金會示警零知識證明恐遭偽造，籲Tornado Cash使用者提領資產",
+        "link": "https://www.ithome.com.tw/news/181067",
+        "pubDate": "2026-12-07 14:32",
+        "description": "以太坊基金會警告，BN254橢圓曲線面臨傳統電腦攻擊風險，採用相關零知識證明的跨鏈橋及區塊鏈應用須重新檢視防護措施，以太坊主網則不受影響",
         "source": "iThome資安"
       },
       {
-        "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
-        "link": "https://www.ithome.com.tw/news/181026",
-        "pubDate": "2026-12-04 16:30",
-        "description": "AI在密碼學研究方面取得的突破，引發全球資安界高度關注，美國政府證實多家AI業者已發現現行密碼學機制的潛在弱點，並與8大科技業者相繼呼籲加速後量子密碼學（PQC）轉型。另一方面，多國政府接連揭露AI網攻案例，國內中華電信也證實遭駭客利用AI攻擊，鴻海、萬家福及inline等業者的資安事件亦受到國人關注",
+        "title": "美國CISA警告Azure API管理服務漏洞遭積極利用",
+        "link": "https://www.ithome.com.tw/news/181068",
+        "pubDate": "2026-12-07 14:22",
+        "description": "美國網路安全與基礎設施安全局（CISA）警告，微軟Azure API Management（APIM）漏洞CVE-2026-139934遭積極利用，聯邦民事行政部門（FCEB）機關需緊急修補",
         "source": "iThome資安"
       },
       {
-        "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
-        "link": "https://www.ithome.com.tw/news/181021",
-        "pubDate": "2026-12-04 12:54",
-        "description": "Linux核心被揭露一個存在近21年的重大漏洞CVE-2026-139281，影響Netfilter連線追蹤（conntrack）子系統。攻擊者可透過特製IPv6封包觸發整數溢位，造成封包標頭資料錯亂，讓防火牆誤判網路流量，進而繞過防火牆規則，存取原本受到限制的網路服務",
+        "title": "反擊惡意AI代理入侵!ArtexPot蜜罐反制工具利用ARTEX漏洞，反向入侵攻擊環境",
+        "link": "https://www.ithome.com.tw/news/181064",
+        "pubDate": "2026-12-07 13:09",
+        "description": "NebuSec研究團隊利用ARTEX處理目標資料及使用工具時的設計弱點，在攻擊代理的容器內執行程式碼，其中6種蜜罐在36次測試中成功33次",
         "source": "iThome資安"
       },
       {
-        "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
-        "link": "https://www.ithome.com.tw/news/181020",
-        "pubDate": "2026-12-04 12:52",
-        "description": "2.7.10版修正UDP封包處理、mbedTLS憑證驗證及POSIX平臺DNS設定機制等問題，涉及未身分經驗證的遠端拒絕服務與本機權限提升風險",
+        "title": "Cloudflare加速後量子密碼學轉型，提前至2027年完成",
+        "link": "https://www.ithome.com.tw/news/181063",
+        "pubDate": "2026-12-07 12:31",
+        "description": "Cloudflare宣布啟動Project Quantum Leap計畫，加速後量子密碼學（PQC）轉型，並重新調整旗下產品及內部基礎設施的安全升級時程",
         "source": "iThome資安"
       },
       {
-        "title": "GitHub公測SHA-256儲存庫，Git 3.0計畫更換預設雜湊演算法",
-        "link": "https://www.ithome.com.tw/news/181015",
-        "pubDate": "2026-12-04 12:32",
-        "description": "GitHub開放開發者建立安全性較高的SHA-256儲存庫，但既有SHA-1儲存庫無法直接轉換，開發者須確認使用的工具及自動化指令碼支援64字元的物件識別碼",
+        "title": "埃及、馬來西亞、巴西大型LED看板接連遭駭、播放不雅影片，駭客宣稱利用內容派送軟體漏洞",
+        "link": "https://www.ithome.com.tw/news/181060",
+        "pubDate": "2026-12-07 12:29",
+        "description": "電子看板資安風險再成焦點，除了臺灣政府近日提出防護建議，今年10月底，埃及、馬來西亞及巴西等國也接連傳出大型LED電子看板遭駭、播放不雅影片的事件，其中部分事件涉及第三方服務商遭入侵，另有駭客組織宣稱利用內容派送軟體漏洞發動攻擊",
         "source": "iThome資安"
       },
       {
-        "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
-        "link": "https://www.ithome.com.tw/news/181019",
-        "pubDate": "2026-12-04 12:32",
-        "description": "勒索軟體駭客組織INC Ransom近日聲稱入侵IT服務與顧問公司Accenture，並竊得高達35 GB的內部資料，對此Accenture表示正著手調查，影響範圍是單一客戶的服務交付環境",
+        "title": "FBI示警AI代理加速網路攻擊，呼籲企業導入自動化防禦機制",
+        "link": "https://www.ithome.com.tw/news/181061",
+        "pubDate": "2026-12-07 11:54",
+        "description": "攻擊者利用ARTEX等AI框架自動執行偵察、憑證濫用及資料外傳，攻擊速度可能超越人工應變能力，FBI建議企業採用自動化應變流程作為因應",
         "source": "iThome資安"
       },
       {
-        "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
-        "link": "https://www.ithome.com.tw/news/181018",
-        "pubDate": "2026-12-04 12:30",
-        "description": "勒索軟體攻擊重創英國醫療體系及公共服務，英國政府決定從犯罪組織的獲利來源下手，擬立法禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並針對中大型組織建立強制通報機制，藉此遏止勒索軟體犯罪",
+        "title": "CODESYS工控系統存在一系列漏洞PLC2Shell，恐影響逾1,000萬臺裝置",
+        "link": "https://www.ithome.com.tw/news/181059",
+        "pubDate": "2026-12-07 11:24",
+        "description": "奧地利資安公司Limes Security揭露PLC2Shell漏洞研究成果，公布工控系統CODESYS Control Runtime及Visualization的11個安全漏洞，恐影響逾500家製造商、近1,000種類型的裝置，估計可能會影響超過1,000萬臺相容控制器",
         "source": "iThome資安"
       },
       {
-        "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
-        "link": "https://www.ithome.com.tw/news/181016",
-        "pubDate": "2026-12-04 11:59",
-        "description": "研究人員利用惡意郵件中的提示注入指令，誘使Copilot讀取企業內部資料，再透過Bing、OneDrive及程式碼執行功能將資訊傳出，Microsoft已完成修補",
+        "title": "Inception駭客宣稱取得AstraZeneca 75萬、Delta航空43萬筆資料",
+        "link": "https://www.ithome.com.tw/news/181058",
+        "pubDate": "2026-12-07 11:24",
+        "description": "新興勒索軟體駭客組織Inception近期接連點名多家知名企業，宣稱取得國際藥廠阿斯特捷利康（AstraZeneca）及達美航空（Delta Air Lines）的大量敏感資料，涵蓋醫療及航空客戶個資，但相關宣稱尚未獲得證實",
         "source": "iThome資安"
       },
       {
-        "title": "中國駭客發動大規模間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
-        "link": "https://www.ithome.com.tw/news/181014",
-        "pubDate": "2026-12-04 11:32",
-        "description": "資安公司Apiiro揭露中國駭客組織透過GitHub公開儲存庫下達攻擊指令，長期滲透臺灣政黨、軍事供應商及基礎設施相關公司，其中包含國民黨高層赴中國會談資料，也鎖定民進黨、民眾黨及軍事無人機供應商，企圖掌握臺灣政治與國防相關資訊",
+        "title": "加州新法要求2027年起大型企業必須提供消費者真人客服",
+        "link": "https://www.ithome.com.tw/news/181057",
+        "pubDate": "2026-12-07 11:16",
+        "description": "美國加州將於2027年實施《真人客服權法案》（AB 1609），針對大型企業的AI客服身分揭露、真人客服管道及等候時間訂定相關規範，保障消費者尋求真人協助的權利",
         "source": "iThome資安"
       },
       {
-        "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181012",
-        "pubDate": "2026-12-04 11:09",
-        "description": "AIX及PowerVM VIOS平臺的NFS用戶端與網路安裝管理元件存在重大漏洞，可讓未經身分驗證的遠端攻擊者執行任意程式碼或指令",
+        "title": "強化公共場域電子看板資安，資安署公布四大管理重點，鼓勵民間業者採行",
+        "link": "https://www.ithome.com.tw/news/181055",
+        "pubDate": "2026-12-07 11:08",
+        "description": "電子看板這類公共資訊傳播設備，管理型態橫跨政府機關自管、委外建置維運及民間業者自行設置，即使網路區隔、端點防護等措施早已是資安管理的基本要求，仍容易因管理權責分散而形成防護缺口。資安署近日（12月4日）公布電子看板資安管理四大重點，鼓勵公有場域委外營運業者及一般民間業者參考數位部先前訂定的《電子看板資通安全管理須知》，強化自主管理能力並建立即時通報機制",
         "source": "iThome資安"
       },
       {
-        "title": "Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險",
-        "link": "https://www.ithome.com.tw/news/181011",
-        "pubDate": "2026-12-04 11:01",
-        "description": "Google將於2027年1月停用Gmail的第三方帳戶代寄郵件、Gmailify及網頁版POP抓信等3項功能，影響習慣透過Gmail集中收發公司或其他信箱郵件的使用者。Google也提醒，聲稱能取代代寄郵件功能的第三方工具，可能因存取登入憑證或OAuth權杖而危及帳戶安全及隱私",
+        "title": "pCloud證實駭客存取加密密碼庫，使用者資料仍受加密保護",
+        "link": "https://www.ithome.com.tw/news/181056",
+        "pubDate": "2026-12-07 11:00",
+        "description": "繼上週承認部分使用者電子郵件地址外洩後，pCloud進一步通知受影響用戶，攻擊者也曾存取pCloud Pass完整加密資料副本，但未取得解密所需的主密碼",
         "source": "iThome資安"
       },
       {
-        "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
-        "link": "https://www.ithome.com.tw/news/181010",
-        "pubDate": "2026-12-04 09:49",
-        "description": "美國網路安全與基礎設施安全局（CISA）警告，已掌握適用於cPanel & WHM和Plesk的Acronis Backup外掛程式漏洞遭積極利用的證據，將其加入已知遭利用的漏洞名單（KEV）",
+        "title": "Chrome、Edge瀏覽器2027年3月不再信任P-256 CA金鑰",
+        "link": "https://www.ithome.com.tw/news/181054",
+        "pubDate": "2026-12-07 10:39",
+        "description": "為加快後量子密碼學（PQC）轉型腳步，Google與微軟相繼宣布，將針對採用ECDSA P-256金鑰的CA憑證，調整Chrome及Edge瀏覽器的憑證信任政策。這項變革將影響網站TLS憑證的部署與管理，Mozilla及蘋果也陸續推進量子安全相關技術",
         "source": "iThome資安"
       },
       {
-        "title": "8家科技巨頭聯合呼籲加速後量子密碼學轉型",
-        "link": "https://www.ithome.com.tw/news/181008",
-        "pubDate": "2026-12-04 08:34",
-        "description": "AI在密碼學研究上的突破，可能比預期更早威脅現行密碼技術的安全性。Amazon、Anthropic、Apple、Cloudflare、Google、微軟、OpenAI及Oracle等8家科技巨頭共同發布聲明，呼籲加速後量子密碼學（PQC）轉型",
+        "title": "加拿大警告Veeam多租戶管理平臺漏洞遭實際利用",
+        "link": "https://www.ithome.com.tw/news/181053",
+        "pubDate": "2026-12-07 10:10",
+        "description": "加拿大網路安全中心（Canadian Centre for Cyber Security）示警，多租戶管理平臺Veeam Service Provider Console（VSPC）存在重大漏洞CVE-2026-58072、CVE-2026-58073，已遭攻擊者實際利用，呼籲用戶儘速根據原廠指引採取行動",
         "source": "iThome資安"
       },
       {
-        "title": "顛覆資安防禦與應變認知，WatchGuard警示駭客明年恐劫持AI代理發動攻擊",
-        "link": "https://www.ithome.com.tw/news/180970",
-        "pubDate": "2026-12-04 08:00",
-        "description": "駭客可能劫持企業部署的AI代理，藉此取得敏感資料或操作企業系統，惡意指令甚至能像電腦蠕蟲一樣在不同AI代理之間傳播。AI也將加速漏洞利用程式的開發，使企業面臨更大的修補壓力，但同時也能降低中小企業導入自主資安維運的成本，協助軟體開發團隊在產品發布前找出並修補更多漏洞",
+        "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
+        "link": "https://www.ithome.com.tw/news/181052",
+        "pubDate": "2026-12-07 10:05",
+        "description": "微軟共同創辦人比爾蓋茲（Bill Gates）近日發表公開信，呼籲新一屆美國國會將因應AI帶來的挑戰列為最高優先事項，並提出7項政策建議，涵蓋政府服務、就業市場、AI模型監管、兒童保護及國家安全等領域",
         "source": "iThome資安"
       },
       {
-        "title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求",
-        "link": "https://www.ithome.com.tw/news/181042",
-        "pubDate": "2026-12-04  10:12:56",
-        "description": "法國AI業者Mistral發表首款物理模擬基礎模型Mistral Crash Dynamics（Crashtral），可在數秒內預測車輛在正面碰撞時的結構變形，並利用從不同車型學得的物理特性，減少針對新車型微調模型所需的模擬資料。Crashtral目前處於早期預覽階段，預計2027年1月開放模型權重。",
-        "source": "iThome"
-      },
-      {
-        "title": "英特爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展",
-        "link": "https://www.ithome.com.tw/news/181044",
-        "pubDate": "2026-12-04  06:12:06",
-        "description": "隨著AI模型對運算效能、記憶體容量及頻寬的需求持續增加，AI加速器的效能提升已不再只是仰賴單一運算晶片，而是如何在單一封裝內整合更多運算、記憶體及I/O晶片，並提高晶片間的資料傳輸效率。英特爾（Intel）今日（12/4）舉行先進封裝技術說明會，宣布9倍光罩尺寸（Reticle Size）的EMIB-T封裝已開始初期生產，預計2027年擴大生產，未來更將挑戰超過40倍光罩尺寸的超大型封裝。",
-        "source": "iThome"
-      },
-      {
-        "title": "歐洲資料中心調查：AI資料中心搶電，接入歐洲電網平均要等6.1年",
-        "link": "https://www.ithome.com.tw/news/181033",
-        "pubDate": "2026-12-04  05:12:28",
-        "description": "AI運算需求快速增加，資料中心業者面臨的挑戰已不只是取得足夠電力，還包括能否在需要的時間內接上電網。英國電力設備及能源解決方案業者AVK發布的《European Data Centre Power Review 2026-2027》調查報告顯示，歐洲大型資料中心（IT容量100MW以上）申請電網接入，平均等待時間已達6.1年；更值得注意的是，58%的受訪者預期，未來5年資料中心選址及能源決策將更重視取得電力的速度，而非降低碳排放。",
-        "source": "iThome"
-      },
-      {
-        "title": "金管會調整IFRS永續揭露接軌規定，放寬小型企業揭露及確信要求",
-        "link": "https://www.ithome.com.tw/news/181024",
-        "pubDate": "2026-12-04  03:12:52",
-        "description": "金管會周四(12/3)預告修正上市櫃公司年報及公開說明書相關準則，調整企業接軌IFRS永續揭露準則（IFRS Sustainability Disclosure Standards）的適用門檻、揭露內容、確信要求及申報時程，減輕小型上市櫃公司的導入負擔。其中，第三階段強制接軌對象將由原先未達50億元的上市櫃公司，調整為實收資本額達20億元以上、未達50億元，或資本額未達20億元但屬環境部指定應盤查登錄及查驗的排放源企業，自2028會計年度起適用。",
+        "title": "臺師大打造AI能源管理平臺，開放用電資料供師生運用AI分析",
+        "link": "https://www.ithome.com.tw/news/181069",
+        "pubDate": "2026-12-07  02:12:06",
+        "description": "臺師大近期推出全校用電暨節能資訊開放平臺，整合各校區、樓館及單位的用電資訊，除了利用AI預測未來3至6個月的用電需求、自動偵測異常用電，也提供Markdown格式的用電資料集供師生下載，讓師生可自行運用AI工具分析能源資",
         "source": "iThome"
       }
     ],
     "cn_tech": [
       {
-        "title": "把老師傅經驗寫成軟體！AppWorks Demo Day 新創讓 AI 走進品檢、合規與工安現場",
-        "link": "https://techorange.com/2026/12/03/appworks-demo-day-33-ai-manufacturing-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 18:05:01 +0800",
-        "description": "AppWorks（之初加速器）與緯創資通於 2026 年 12 月 3 日在台北萬豪酒店舉辦聯合 Demo Day，共 25 組團隊登台：包含 19 組 AppWorks Accelerator 第 33 屆（AW#33）、4 組緯創加速器第 11 屆（Wistron Accelerator #11），以及 2 組緯創算力捐贈計畫受贈團隊。 本屆 AW#33 台北場 19 組新創中，有 11 組聚焦將資深工程師、貿易專員、工地主管等從未寫成文件的判斷力，轉化為企業日常可用的軟體；此外，這 19 ",
-        "source": "TechOrange"
-      },
-      {
-        "title": "AI 讓個人工作更快，為何反而可能拖慢團隊？調查：表現最好的團隊用 AI 更頻繁，也更常刪減低價值的 AI 工作",
-        "link": "https://techorange.com/2026/12/03/ai-makes-individuals-faster-teams-slower/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 15:47:17 +0800",
-        "description": "AI 原本是設計來幫人節省時間的工具，卻可能讓人工作得更多。社會心理學家、Superteams 公司創辦人 Ron Friedman 近日在《哈佛商業評論》撰文指出，越來越多研究顯示，AI 雖然常讓個別員工的工作速度變快，卻會讓團隊變慢；不過 Friedman 調查 1,021 名美國知識工作者也發現，表現最好的團隊成員更常表示 AI 減輕了工作量。 Friedman 引述的研究指出，AI 已經讓每週工時增加超過 3 小時，員工花在電子郵件與各類訊息溝通的時間也增加一倍以上。艾默理大學（Emor",
-        "source": "TechOrange"
-      },
-      {
-        "title": "語音代理要快還是準？Google 讓 Gemini 4 Live 可調整「思考等級」",
-        "link": "https://techorange.com/2026/12/03/google-gemini-4-live-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 14:04:06 +0800",
-        "description": "Google 在美國時間 12/2 發表即時語音模型 Gemini 4 Live，宣稱使用者說完話後，模型開始發聲的等待時間能縮短到 0.39 秒，比前代 Gemini 3.8 Live 快 3 倍以上。開發者還能調整模型的「思考等級」，也能開啟「主動視訊」，讓模型看到鏡頭畫面變化就主動開口。 Google 在發表文中點出語音代理（voice agent）的兩難：反應快的模型難以處理複雜的要求，較聰明的模型則會在查訂單、查規定或安排預約時，讓來電者陷入尷尬的沉默，或一再聽到填充語。Google ",
-        "source": "TechOrange"
-      },
-      {
         "title": "【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護",
         "link": "https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Sat, 05 Dec 2026 06:29:00 +0800",
         "description": "工程領導力媒體與社群機構 LeadDev 發布《2026 年 AI 程式碼審查報告》（The AI Code Review Report 2026），訪問 377 位工程師與工程領導者，了解 AI 程式碼工具普及後，團隊在審查與維護上遇到的狀況。 調查發現，AI 讓程式碼的產出量暴增，人類審查者卻沒有同步增加。當工程團隊不再逐行閱讀程式碼，未經充分理解就放行的變更會愈積愈多，之後都會變成維護上的負擔。報告也整理出調整審查流程與團隊規範的做法，供工程團隊參考。 📎 這份報告適合誰閱讀？ 報告主要面",
+        "source": "TechOrange"
+      },
+      {
+        "title": "微軟執行長納德拉：選 AI 別只追最強模型，先問每項任務「值得多少智慧」",
+        "link": "https://techorange.com/2026/12/07/nadella-two-frontiers-cost-to-outcome/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 14:00:08 +0800",
+        "description": "微軟執行長納德拉（Satya Nadella）美國時間 12/6 在個人部落格發表〈The Two Frontiers of Intelligence〉，把 AI 分成兩個前沿（frontier）：一個是「建構智慧」，也就是把模型做得更強；另一個是「運用智慧來建構」，他稱為「成本對成果前沿」（cost-to-outcome frontier），談的是用智慧能達成什麼、要付出多少成本。外界正熱烈辯論第一個前沿該如何控制發展速度，納德拉肯定這是該進行的辯論，但也寫道：「只推進前者而不推進後者，就像蓋",
+        "source": "TechOrange"
+      },
+      {
+        "title": "HeyPCB 要讓電路板像 GitHub 程式碼一樣 Fork，逾 4 萬個設計可用 AI 改版",
+        "link": "https://techorange.com/2026/12/07/heypcb-circuit-world-open-source-pcbs/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 12:57:05 +0800",
+        "description": "美國新創 HeyPCB 的電路板設計庫 Circuit World 在 9 月上線。於美國時間 11/29，HeyPCB 在官方部落格宣布收錄突破 4 萬個開源電路板設計，並稱 Circuit World 正逐漸成為全球開源硬體的集散地；截至 12/7，頁面顯示已收錄 42,192 片印刷電路板（PCB）。使用者能在瀏覽器裡用 AI 解讀電路，把板子 Fork（複製一份到自己帳號再修改）後改版。 HeyPCB 在宣布突破 4 萬的文章中寫道，數十年來，開源讓各地的人能在彼此的成果上開發，加速了軟",
+        "source": "TechOrange"
+      },
+      {
+        "title": "AI 找出部分密碼學弱點，Anthropic、OpenAI 加速自家後量子遷移，拚 2027 上半年完成",
+        "link": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 12:17:01 +0800",
+        "description": "美國國家安全局（NSA）於 12 月 2 日呼籲立即轉換至後量子密碼學後，事件背後的政府與 AI 實驗室互動內幕及企業應對時程陸續曝光。據《Axios》12 月 6 日獨家報導，包括 Anthropic、OpenAI 在內至少三家前沿 AI 實驗室，自今年夏天起便私下向 NSA 等機構表示，其在可能有助於破解加密的複雜數學上進展遠超預期；該報導亦指出，NSA 對尚未發布模型的審查比外界所知更深入，政府已駁回或撤下數個模型。 面對情勢發展，Anthropic 與 OpenAI 於 12 月 5 日",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【AI 代理人接手補班與招募】Fountain 推出 Orchestra，會一直打電話直到有人接下班次",
+        "link": "https://techorange.com/2026/12/07/fountain-launches-orchestra/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 10:44:37 +0800",
+        "description": "班表出現空缺、應徵者遲遲沒回覆時，主管需要的不是另一個顯示工作卡關的儀表板，而是有人把後續聯繫完成。協助企業招募與管理第一線時薪員工、客戶涵蓋物流、零售、餐飲、醫療與人力派遣等 500 多家雇主的美國軟體公司 Fountain，以此為出發點推出 AI 代理人建置工具 Orchestra。 Orchestra 讓代理人接手例行招募與排班 使用 Orchestra 時，團隊只要描述任務或業務目標，核准系統提出的代理人設計，代理人就會利用 Fountain 平台上既有的資料，執行重複性的招募與排班工作",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【AI 代理替機器人寫程式】UC 柏克萊與 NVIDIA 推開源工具，有望改變工業機器人開發模式",
+        "link": "https://techorange.com/2026/12/07/ai-robosimstudio-gap-vabar-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 10:07:00 +0800",
+        "description": "美國加州大學柏克萊分校與 NVIDIA 近期共同發布了一套開源工具，讓由人工智慧代理所組成的 AI 團隊，能夠編寫、模擬並最佳化出高可讀性的機器人程式，方便工程師檢視與維護。",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Lawsnote 爬蟲案二審無罪：爬取逾越容許範圍，為何仍未被認定「致生損害」？",
+        "link": "https://techorange.com/2026/12/07/lawsnote-lawbank-crawler-acquittal/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 08:10:00 +0800",
+        "description": "智慧財產及商業法院 12/3 撤銷一審有罪判決，經營法律資料庫 Lawsnote 的七法公司，以及兩位創辦人郭榮彥、謝復雅都改判無罪；一審判命賠償法源法律網經營者法源公司約 1.05 億元的附帶民事部分也遭駁回。根據法院新聞稿，二審認為，以爬蟲從法源法律網取得約 33 萬筆法規資料，已逾越法源容許的利用範圍，但卷內證據不足以證明這項行為「致生損害」。 郭榮彥宣判當天在臉書貼文中寫道：「輿情、比價、AI 的團隊都在問：用程式蒐集公開資料會不會坐牢？」二審並沒有說爬取公開資料一律合法，法院究竟從哪些",
         "source": "TechOrange"
       },
       {
@@ -227,37 +220,9 @@
         "pubDate": "Fri, 04 Dec 2026 10:30:00 +0800",
         "description": "金管會今年 10 月公布的金融業 AI 調查顯示，壽險公司 AI 導入比例已達 65%，業者使用 AI 的第三大目的，也從前兩年的「提升客戶體驗」轉為「提升分析及決策效益」。然而，AI 能否真正改變服務模式，關鍵的分水嶺在於第一線人員願不願意使用以及客戶信不信得過。 過去談到金融業 AI，最直覺的應用是智慧客服，如今 AI 已延伸處理複雜重複的工作內容，以及協助業務員做決策判斷，讓他們在與客戶互動前或當下能夠即時取得關鍵資訊。 國泰人壽以「APEX」（AI-driven Professional",
         "source": "TechOrange"
-      },
-      {
-        "title": "【員工手機成企業資安破口】駭客結合 AI 與仿冒 App，從騙錢轉向竊取企業憑證",
-        "link": "https://techorange.com/2026/12/04/phone-fake-app-ai-to-enterprise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 04 Dec 2026 09:46:05 +0800",
-        "description": "資安專家指出偽造的手機 App 已不僅針對消費者銀行帳戶而來，攻擊者開始部署專為企業間諜活動和憑證竊取，特別設計的高仿真應用程式，從企業員工下手試圖入侵公司內部。",
-        "source": "TechOrange"
-      },
-      {
-        "title": "怕標 AI 影響觸及？Instagram 稱標籤本身不限分發，逼真 AI 內容不標才失去推薦",
-        "link": "https://techorange.com/2026/12/04/instagram-undisclosed-realistic-ai-content/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 04 Dec 2026 08:10:00 +0800",
-        "description": "Instagram 於美國時間 12/2 更新 AI 內容的標示做法，協助用戶辨識由 AI 製作的一般（非廣告）內容。過去平台只要求創作者揭露逼真的影片與擬真的聲音，現在 AI 生成的逼真圖片也必須揭露；從當天起陸續推出的新措施，則讓未標示的逼真 AI 內容，在創作者補上 AI 標籤之前，不具推薦資格。 《TechCrunch》指出，這次調整的背景，是 AI 生成的圖片愈來愈難和真實照片區分。對在 Instagram 發布內容的創作者而言，有沒有標示 AI 內容，會直接影響能否獲得推薦。這套規則",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】中國科技三巨頭傳加碼國產 AI 晶片！OpenAI 最快約 5 小時完成英國最難資安測試",
-        "link": "https://techorange.com/2026/12/04/china-ai-chips-openai-cybersecurity-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 04 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊中國科技三巨頭傳調整 NVIDIA 採購預算，加碼國產 AI 晶片 《Reuters》12 月 2 日引述知情人士報導，騰訊（Tencent）、阿里巴巴（Alibaba）及字節跳動（ByteDance）正調整 2027 年 AI 晶片及算力採購預算，將部分原定投入 NVIDIA 晶片及相關服務的資金轉向中國供應商。騰訊原先計畫明年至少投入 42 億美元採購 NVIDIA 晶片，目前據報考慮將購買及租用 NVIDIA 晶片與相關硬體的預算，最多一",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
-      {
-        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-        "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-        "pubDate": "Thu, 03 Dec 2026 23:53:43 +0530",
-        "description": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of",
-        "source": "TheHackerNews"
-      },
       {
         "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
         "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -371,6 +336,20 @@
         "source": "BleepingComputer"
       },
       {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "pubDate": "Mon, 07 Dec 2026 11:46:21 +0530",
+        "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webma",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "pubDate": "Mon, 07 Dec 2026 11:12:14 +0530",
+        "description": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8.",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
         "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
         "pubDate": "Fri, 04 Dec 2026 21:46:11 +0530",
@@ -382,13 +361,6 @@
         "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
         "pubDate": "Fri, 04 Dec 2026 17:32:04 +0530",
         "description": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-        "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-        "pubDate": "Fri, 04 Dec 2026 17:06:14 +0530",
-        "description": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will ",
         "source": "TheHackerNews"
       }
     ],
@@ -499,6 +471,13 @@
         "source": "TechCrunch"
       },
       {
+        "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+        "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+        "pubDate": "2026-12-06T20:05:21-05:00",
+        "description": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settl",
+        "source": "TheVerge"
+      },
+      {
         "title": "Apple could build an App Store for AI agents",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
         "pubDate": "2026-12-06T14:11:59-05:00",
@@ -524,13 +503,6 @@
         "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
         "pubDate": "2026-12-06T09:00:00-05:00",
         "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and ga",
-        "source": "TheVerge"
-      },
-      {
-        "title": "There are too many yearly app recaps",
-        "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-        "pubDate": "2026-12-06T08:00:00-05:00",
-        "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Altho",
         "source": "TheVerge"
       }
     ],
