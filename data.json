@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T17:49:48.545036Z",
+  "ts": "2026-12-07T00:08:40.953867Z",
   "tabs": {
     "cn_sec": [
       {
@@ -166,17 +166,17 @@
         "source": "TechOrange"
       },
       {
-        "title": "Jeff Dean 新創 Discovery Loop 募得 12 億美元種子輪，已執行逾 5,000 次 AI 自動化改進循環",
-        "link": "https://techorange.com/2026/12/03/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-1-2-billion-seed-round/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 03 Dec 2026 12:37:43 +0800",
-        "description": "Google 前科學長 Jeff Dean 共同創辦的 AI 新創 Discovery Loop 近日宣布，完成超額認購的 12 億美元種子輪融資，由 Radical Ventures 與 Khosla Ventures 領投，Lightspeed、Kleiner Perkins、Doerr Capital 與 Google 母公司 Alphabet 跟投。這輪融資還有超過 200 名個人投資者參與，Dean 形容當中許多是團隊深深敬佩的科學家、研究人員與開發者，包括辛頓（Geoffrey Hi",
-        "source": "TechOrange"
-      },
-      {
         "title": "【2026 AI 程式碼審查報告】僅 26% 工程師完全看懂自己審查的 AI 程式碼，56% 認為它們更難維護",
         "link": "https://techorange.com/2026/12/05/ai-code-review-report/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Sat, 05 Dec 2026 06:29:00 +0800",
         "description": "工程領導力媒體與社群機構 LeadDev 發布《2026 年 AI 程式碼審查報告》（The AI Code Review Report 2026），訪問 377 位工程師與工程領導者，了解 AI 程式碼工具普及後，團隊在審查與維護上遇到的狀況。 調查發現，AI 讓程式碼的產出量暴增，人類審查者卻沒有同步增加。當工程團隊不再逐行閱讀程式碼，未經充分理解就放行的變更會愈積愈多，之後都會變成維護上的負擔。報告也整理出調整審查流程與團隊規範的做法，供工程團隊參考。 📎 這份報告適合誰閱讀？ 報告主要面",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】台積電美國第五座晶圓廠動土！NVIDIA 延交季報、重查部分台灣出貨",
+        "link": "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 07 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊台積電美國第五座晶圓廠動土！AMD 規劃採用 A14 製程 台積電 12 月 4 日在美國亞利桑那州舉行第五座先進晶圓廠動土典禮，並正式啟動鳳凰城南方擴建園區，美國總統川普（Donald Trump）也出席活動。川普宣稱台積電在美投資總額將達 3,650 億美元，但台積電隨後向《Reuters》澄清，董事長暨總裁魏哲家提及的 1,000 億美元已納入先前公布的投資計畫，累計投資承諾仍為 2,650 億美元。南北兩大園區合計約 2,000 英畝，",
         "source": "TechOrange"
       },
       {
@@ -257,6 +257,27 @@
         "pubDate": "Thu, 03 Dec 2026 23:53:43 +0530",
         "description": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500",
+        "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500",
+        "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500",
+        "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -369,30 +390,30 @@
         "pubDate": "Fri, 04 Dec 2026 17:06:14 +0530",
         "description": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "G.SKILL website hacked to distribute malware in software downloads",
-        "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-        "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500",
-        "description": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-        "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-        "pubDate": "Fri, 04 Dec 2026 16:31:47 +0530",
-        "description": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code wa",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-        "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
-        "description": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
+      {
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
+        "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "pubDate": "Sun, 06 Dec 2026 21:03:40 +0000",
+        "description": "This was probably inevitable.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "pubDate": "Sun, 06 Dec 2026 20:29:22 +0000",
+        "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "source": "TechCrunch"
+      },
       {
         "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
         "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
@@ -478,25 +499,18 @@
         "source": "TechCrunch"
       },
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "pubDate": "Fri, 04 Dec 2026 22:07:35 +0000",
-        "description": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-        "source": "TechCrunch"
+        "title": "Apple could build an App Store for AI agents",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "pubDate": "2026-12-06T14:11:59-05:00",
+        "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest f",
+        "source": "TheVerge"
       },
       {
-        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-        "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
-        "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-        "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-        "pubDate": "Fri, 04 Dec 2026 20:51:06 +0000",
-        "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-        "source": "TechCrunch"
+        "title": "The uncredited father of the CD has died",
+        "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+        "pubDate": "2026-12-06T13:25:27-05:00",
+        "description": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove crac",
+        "source": "TheVerge"
       },
       {
         "title": "YouTube is demonetizing AI music",
@@ -517,20 +531,6 @@
         "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
         "pubDate": "2026-12-06T08:00:00-05:00",
         "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Altho",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-        "pubDate": "2026-12-05T17:46:47-05:00",
-        "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Wo",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Yo, one of the most pointless apps ever, is back",
-        "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-        "pubDate": "2026-12-05T15:55:57-05:00",
-        "description": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually ",
         "source": "TheVerge"
       }
     ],
