@@ -1,12 +1,40 @@
 {
-  "ts": "2026-12-08T07:39:07.530590Z",
+  "ts": "2026-12-08T19:46:20.946972Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷",
+        "link": "https://www.ithome.com.tw/news/181135",
+        "pubDate": "2026-12-08 18:45",
+        "description": "英國政府於11月26日偵測到異常活動，後續研判攻擊由AI工具協助完成，目前尚無個資外洩證據，調查仍在進行",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SAP發布12月例行更新，修補兩個滿分重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181120",
+        "pubDate": "2026-12-08 16:56",
+        "description": "今天SAP發布12月例行更新（Security Patch Day），發布34則公告，其中的CVE-2026-120171、CVE-2026-120164特別危險，其CVSS嚴重程度達到滿分10分",
+        "source": "iThome資安"
+      },
+      {
+        "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩",
+        "link": "https://www.ithome.com.tw/news/181119",
+        "pubDate": "2026-12-08 16:41",
+        "description": "韓國NHN Cloud遭駭事件已造成同集團旗下支付服務PAYCO逾600萬會員資料外洩，值得注意的是，NHN Cloud雖已確認攻擊者利用Nvidia GPU驅動程式漏洞，但目前尚無法確認攻擊者利用的是未修補的已知漏洞，還是零時差漏洞",
+        "source": "iThome資安"
+      },
       {
         "title": "韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工",
         "link": "https://www.ithome.com.tw/news/181102",
         "pubDate": "2026-12-08 15:56",
         "description": "韓國電池大廠LG新能源於12月7日透過韓國交易所發布重大訊息，揭露該公司遭到網路攻擊，為防止損害擴大而主動切斷網路系統，全球6國共15處生產據點一度全面停工，事發32小時後，多數已恢復生產。韓國業界推測此次攻擊涉及勒索軟體，而LG集團旗下資訊服務業者LG CNS也在同一天發現疑似入侵跡象",
+        "source": "iThome資安"
+      },
+      {
+        "title": "韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+        "link": "https://www.ithome.com.tw/news/181117",
+        "pubDate": "2026-12-08 15:53",
+        "description": "韓國雲端服務公司NHN Cloud證實光州（Gwangju）區域發生資安事件，駭客疑似利用Nvidia GPU驅動程式漏洞入侵容器環境並植入惡意程式。後續調查也發現，部分客戶執行個體曾與外部位址通訊，恐涉及底層虛擬化環境安全",
         "source": "iThome資安"
       },
       {
@@ -17,10 +45,17 @@
         "source": "iThome資安"
       },
       {
+        "title": "【資安日報】12月8日，金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+        "link": "https://www.ithome.com.tw/news/181115",
+        "pubDate": "2026-12-08 14:53",
+        "description": "因應近期金融資安事件，金管會12月7日點出四大優先資安檢視重點，督促金融機構加快防護及應變步調，並提出網銀非約定轉帳簡訊OTP退場時程，另正評估導入AI代理漏洞檢測工具、研議將金融資安聯防擴及關鍵供應商，並將資安列為2027年度金融檢查重點",
+        "source": "iThome資安"
+      },
+      {
         "title": "印度駭客Patchwork鎖定123個組織，使用後門BadNews從事網路間諜活動",
         "link": "https://www.ithome.com.tw/news/181114",
         "pubDate": "2026-12-08 14:51",
-        "description": "威脅情報公司Group-IB在網路上發現兩個可公開存取的資料夾，從而掌握印度駭客組織Patchwork針對巴基斯坦、中國，以及斯里蘭卡的網路間諜活動，目標涵蓋123個企業組織，其中包括政府機關、私人企業、電信公司與網際網路服務供應商（ISP）",
+        "description": "威脅情報公司Group-IB在網路上發現兩個可公開存取的資料夾，揭露印度駭客組織Patchwork針對巴基斯坦、中國，以及斯里蘭卡的網路間諜活動，目標涵蓋123個企業組織，其中包括政府機關、私人企業、電信公司與網際網路服務供應商（ISP）",
         "source": "iThome資安"
       },
       {
@@ -73,45 +108,17 @@
         "source": "iThome資安"
       },
       {
-        "title": "Nvidia再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發資訊",
-        "link": "https://www.ithome.com.tw/news/181100",
-        "pubDate": "2026-12-08 11:35",
-        "description": "勒索軟體組織INC Ransom聲稱竊得大量Nvidia內部機密資料，其中包括備受關注的新一代Vera Rubin運算平臺研發資訊",
-        "source": "iThome資安"
+        "title": "AI寫得出App，卻不一定能順利上架！星數破萬的GitHub專案用Skill和Hook把關發布合規",
+        "link": "https://www.ithome.com.tw/news/181136",
+        "pubDate": "2026-12-08  07:12:52",
+        "description": "Claude Code、Codex等AI Coding工具越來越普及，就算是沒有程式開發經驗的素人，也能在短時間打造一款App。不過，寫得出App，不代表能順利通過Apple和Google商店的上架審核。",
+        "source": "iThome"
       },
       {
-        "title": "全球332個存在高風險漏洞的Jira Data Center執行個體暴露於公開網路",
-        "link": "https://www.ithome.com.tw/news/181097",
-        "pubDate": "2026-12-08 11:01",
-        "description": "Atlassian上月修補兩個Jira Data Center路徑遍歷漏洞，加拿大網路安全中心也示警已出現利用嘗試，美國、伊朗及德國暴露數量居前",
-        "source": "iThome資安"
-      },
-      {
-        "title": "TeamViewer發布電腦版與行動裝置版用戶端更新，修補滿分重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181096",
-        "pubDate": "2026-12-08 10:58",
-        "description": "TeamViewer為遠端監控與管理（RMM）產品線發布用戶端軟體更新，修補可被用於遠端程式碼執行（RCE）的漏洞CVE-2026-125690，其CVSS嚴重程度評分達到滿分10分，相當危險，該公司呼籲客戶儘速更新用戶端軟體因應",
-        "source": "iThome資安"
-      },
-      {
-        "title": "DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址",
-        "link": "https://www.ithome.com.tw/news/181093",
-        "pubDate": "2026-12-08 10:20",
-        "description": "儘管DoorDash尚未公布外洩規模，但資料外洩查詢平臺Have I Been Pwned（HIBP）取得的資料顯示，此次事件可能造成大量電子郵件地址外洩",
-        "source": "iThome資安"
-      },
-      {
-        "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
-        "link": "https://www.ithome.com.tw/news/181092",
-        "pubDate": "2026-12-08 10:15",
-        "description": "本週微軟揭露Exchange Server零時差漏洞CVE-2026-145693，影響內部建置版本的網頁收信介面，值得留意的是，微軟已確認該漏洞遭到利用，但目前僅有緊急緩解措施，尚無正式修補程式",
-        "source": "iThome資安"
-      },
-      {
-        "title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
-        "link": "https://www.ithome.com.tw/news/181098",
-        "pubDate": "2026-12-08  11:12:39",
-        "description": "OpenAI、微軟、Nvidia及雲端筆記平臺Notion周一（12/7）共同發表情境資訊互通（Interoperable Context）倡議，承諾擴充既有的AI互通標準及共同制定新標準，讓使用者能夠在不同AI代理人之間共享知識庫、文件、指令及技能，以降低更換AI工具的成本，促進AI生態系統的選擇自由。\n隨著AI代理人逐漸融入個人生活及企業工作流程，使用者也在個別AI平臺累積了大量情境資訊（Context），包括工作習慣、個人偏好、信任的資訊來源及專業知識等，這些資訊是AI代理人有效執行任務的",
+        "title": "尋求AI與永續發展的平衡，ITU啟動AI與能源國際標準研究",
+        "link": "https://www.ithome.com.tw/news/181118",
+        "pubDate": "2026-12-08  04:12:47",
+        "description": "AI快速發展帶動全球算力及能源需求持續增加，如何在滿足AI運算需求的同時，降低其對氣候及環境的影響，已成為各國政府、科技業者及能源供應商共同面臨的挑戰。國際電信聯盟（ITU）近期說明新成立的AI與能源焦點小組的研究方向，將從AI基礎設施的永續性、AI促進能源系統轉型，以及算力與能源資源協同調度等面向展開研究，探索永續AI發展方向，並為未來國際標準制定奠定基礎。",
         "source": "iThome"
       },
       {
@@ -123,6 +130,20 @@
       }
     ],
     "cn_tech": [
+      {
+        "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
+        "link": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 08 Dec 2026 16:39:07 +0800",
+        "description": "高通技術公司（Qualcomm Technologies）XR、穿戴裝置與個人 AI 事業資深副總裁暨總經理 Ziad Asghar 日前在科技媒體《The Next Web》Podcast 專訪中指出，智慧眼鏡將是繼智慧型手機之後的下一個爆款產品，目前這個品類每年成長將近 3 倍；他也提到，在美國已可用視力保險購買。 高通執行長 Cristiano Amon 2026 年 6 月接受《CNBC》專訪時也提出類似看法；《TechCrunch》則形容，高通正把自己定位成「智慧型手機之後的任何裝置」",
+        "source": "TechOrange"
+      },
+      {
+        "title": "明星 AI 分身不是拿到就能用：奧美、CAA 如何管理廣告授權與審核權限？",
+        "link": "https://techorange.com/2026/12/08/ogilvy-caa-ai-echo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 08 Dec 2026 14:30:00 +0800",
+        "description": "廣告代理商奧美（Ogilvy）近期攜手好萊塢經紀公司 Creative Artists Agency（CAA），正式推出 AI 廣告製作系統「Echo」。讓品牌能在取得藝人授權的前提下，運用演員、運動員及知名創作者的 AI 數位分身製作廣告。（編按：根據《Marketing Brew》12/7 最新訪談，奧美目前正籌備相關專案，最快有望於本月推出首批廣告。） 相較於市場上既有的 AI 名人行銷案例，Echo 更值得關注之處，在於建立一套數位肖像授權與內容審核機制，讓明星能掌握自身 AI 分身的商",
+        "source": "TechOrange"
+      },
       {
         "title": "號稱全球最高人形機器人！成都「鴻鵠 II」身高 2.05 公尺、負載逾 50 公斤，瞄準基建重載作業",
         "link": "https://techorange.com/2026/12/08/tallest-humanoid-robot-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -213,23 +234,135 @@
         "pubDate": "Mon, 07 Dec 2026 12:57:05 +0800",
         "description": "美國新創 HeyPCB 的電路板設計庫 Circuit World 在 9 月上線。於美國時間 11/29，HeyPCB 在官方部落格宣布收錄突破 4 萬個開源電路板設計，並稱 Circuit World 正逐漸成為全球開源硬體的集散地；截至 12/7，頁面顯示已收錄 42,192 片印刷電路板（PCB）。使用者能在瀏覽器裡用 AI 解讀電路，把板子 Fork（複製一份到自己帳號再修改）後改版。 HeyPCB 在宣布突破 4 萬的文章中寫道，數十年來，開源讓各地的人能在彼此的成果上開發，加速了軟",
         "source": "TechOrange"
-      },
-      {
-        "title": "AI 找出部分密碼學弱點，Anthropic、OpenAI 加速自家後量子遷移，拚 2027 上半年完成",
-        "link": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 07 Dec 2026 12:17:01 +0800",
-        "description": "美國國家安全局（NSA）於 12 月 2 日呼籲立即轉換至後量子密碼學後，事件背後的政府與 AI 實驗室互動內幕及企業應對時程陸續曝光。據《Axios》12 月 6 日獨家報導，包括 Anthropic、OpenAI 在內至少三家前沿 AI 實驗室，自今年夏天起便私下向 NSA 等機構表示，其在可能有助於破解加密的複雜數學上進展遠超預期；該報導亦指出，NSA 對尚未發布模型的審查比外界所知更深入，政府已駁回或撤下數個模型。 面對情勢發展，Anthropic 與 OpenAI 於 12 月 5 日",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【AI 代理人接手補班與招募】Fountain 推出 Orchestra，會一直打電話直到有人接下班次",
-        "link": "https://techorange.com/2026/12/07/fountain-launches-orchestra/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 07 Dec 2026 10:44:37 +0800",
-        "description": "班表出現空缺、應徵者遲遲沒回覆時，主管需要的不是另一個顯示工作卡關的儀表板，而是有人把後續聯繫完成。協助企業招募與管理第一線時薪員工、客戶涵蓋物流、零售、餐飲、醫療與人力派遣等 500 多家雇主的美國軟體公司 Fountain，以此為出發點推出 AI 代理人建置工具 Orchestra。 Orchestra 讓代理人接手例行招募與排班 使用 Orchestra 時，團隊只要描述任務或業務目標，核准系統提出的代理人設計，代理人就會利用 Fountain 平台上既有的資料，執行重複性的招募與排班工作",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "pubDate": "Tue, 08 Dec 2026 22:11:03 +0530",
+        "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "pubDate": "Tue, 08 Dec 2026 19:01:48 +0530",
+        "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it bel",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "pubDate": "Tue, 08 Dec 2026 18:20:20 +0530",
+        "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+        "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+        "pubDate": "Tue, 08 Dec 2026 17:09:46 +0530",
+        "description": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "pubDate": "Tue, 08 Dec 2026 16:50:18 +0530",
+        "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+        "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+        "pubDate": "Tue, 08 Dec 2026 16:19:13 +0530",
+        "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protect",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Texas Workforce Commission down for days amid account hijack reports",
+        "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+        "pubDate": "Tue, 08 Dec 2026 14:34:56 -0500",
+        "description": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnigh",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "pubDate": "Tue, 08 Dec 2026 14:18:17 +0530",
+        "description": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automati",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "pubDate": "Tue, 08 Dec 2026 14:03:53 -0500",
+        "description": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "New macOS malware hides remote access behind virtual display",
+        "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+        "pubDate": "Tue, 08 Dec 2026 13:55:03 -0500",
+        "description": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+        "pubDate": "Tue, 08 Dec 2026 13:41:02 -0500",
+        "description": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+        "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+        "pubDate": "Tue, 08 Dec 2026 13:14:42 +0530",
+        "description": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp sai",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "pubDate": "Tue, 08 Dec 2026 11:41:24 -0500",
+        "description": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "pubDate": "Tue, 08 Dec 2026 11:40:57 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, t",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+        "pubDate": "Tue, 08 Dec 2026 10:01:11 -0500",
+        "description": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and ",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "pubDate": "Tue, 08 Dec 2026 06:35:20 -0500",
+        "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "pubDate": "Tue, 08 Dec 2026 04:57:06 -0500",
+        "description": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+        "pubDate": "Tue, 08 Dec 2026 03:38:40 -0500",
+        "description": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+        "source": "BleepingComputer"
+      },
       {
         "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
         "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
@@ -238,278 +371,152 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-        "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-        "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500",
-        "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Liberty Mutual investigates data breach after hackers email customers",
-        "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-        "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500",
-        "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-        "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-        "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500",
-        "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-        "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-        "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530",
-        "description": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-        "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-        "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530",
-        "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have b",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-        "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-        "pubDate": "Sat, 05 Dec 2026 16:47:01 +0530",
-        "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "The State of Cybersecurity in the Age of AI",
-        "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-        "pubDate": "Sat, 05 Dec 2026 16:46:48 +0530",
-        "description": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, whi",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "pubDate": "Sat, 05 Dec 2026 16:34:59 +0530",
-        "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-        "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-        "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
-        "description": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-        "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-        "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) cata",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
         "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
         "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530",
         "description": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\"\n\nAccording to CrowdStrike Counter Adversary ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-        "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-        "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530",
-        "description": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in th",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "AARP takes systems offline over AI-related security concerns",
-        "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-        "pubDate": "Mon, 07 Dec 2026 20:25:53 -0500",
-        "description": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-        "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-        "pubDate": "Mon, 07 Dec 2026 19:14:30 +0530",
-        "description": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move lo",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-        "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-        "pubDate": "Mon, 07 Dec 2026 18:26:26 +0530",
-        "description": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-        "pubDate": "Mon, 07 Dec 2026 17:32:02 -0500",
-        "description": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-        "pubDate": "Mon, 07 Dec 2026 17:15:18 -0500",
-        "description": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-        "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-        "pubDate": "Mon, 07 Dec 2026 17:09:40 +0530",
-        "description": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "LG Energy Solution cyberattack disrupts global production",
-        "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-        "pubDate": "Mon, 07 Dec 2026 15:30:40 -0500",
-        "description": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
       {
-        "title": "Instinct and DoorDash team up for agent-led deliveries",
-        "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-        "pubDate": "Mon, 07 Dec 2026 23:21:34 +0000",
-        "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "pubDate": "Tue, 08 Dec 2026 19:45:07 +0000",
+        "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
         "source": "TechCrunch"
       },
       {
-        "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-        "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "pubDate": "Mon, 07 Dec 2026 21:52:18 +0000",
-        "description": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "pubDate": "Tue, 08 Dec 2026 18:04:02 +0000",
+        "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
         "source": "TechCrunch"
       },
       {
-        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-        "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-        "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
-        "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "pubDate": "Tue, 08 Dec 2026 18:00:00 +0000",
+        "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
         "source": "TechCrunch"
       },
       {
-        "title": "Suno wants to redefine what counts as AI-generated music with new label",
-        "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-        "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
-        "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+        "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+        "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+        "pubDate": "Tue, 08 Dec 2026 18:00:00 +0000",
+        "description": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
         "source": "TechCrunch"
       },
       {
-        "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-        "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-        "pubDate": "Mon, 07 Dec 2026 19:56:22 +0000",
-        "description": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "pubDate": "Tue, 08 Dec 2026 17:00:38 +0000",
+        "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
         "source": "TechCrunch"
       },
       {
-        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-        "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-        "pubDate": "Mon, 07 Dec 2026 18:39:09 +0000",
-        "description": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+        "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+        "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
         "source": "TechCrunch"
       },
       {
-        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-        "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-        "pubDate": "Mon, 07 Dec 2026 18:37:57 +0000",
-        "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+        "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        "pubDate": "Tue, 08 Dec 2026 16:41:00 +0000",
+        "description": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
         "source": "TechCrunch"
       },
       {
-        "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-        "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-        "pubDate": "Mon, 07 Dec 2026 17:00:03 +0000",
-        "description": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+        "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+        "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+        "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+        "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
         "source": "TechCrunch"
       },
       {
-        "title": "Reddit tightens teens’ access to chat, mature content, and more",
-        "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-        "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-        "description": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
+        "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
         "source": "TechCrunch"
       },
       {
-        "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-        "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-        "pubDate": "Mon, 07 Dec 2026 16:46:51 +0000",
-        "description": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+        "title": "Nvidia keeps finding out about chip diversion from journalists",
+        "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+        "pubDate": "Tue, 08 Dec 2026 15:47:40 +0000",
+        "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
         "source": "TechCrunch"
       },
       {
-        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-        "pubDate": "Mon, 07 Dec 2026 15:47:33 +0000",
-        "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+        "title": "Roblox brings its AI game creation tool Build to the US",
+        "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "pubDate": "Tue, 08 Dec 2026 15:41:08 +0000",
+        "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
         "source": "TechCrunch"
       },
       {
-        "title": "The New York Times is acquiring Letterboxd for $330M",
-        "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-        "pubDate": "Mon, 07 Dec 2026 14:35:25 +0000",
-        "description": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "pubDate": "Tue, 08 Dec 2026 15:01:22 +0000",
+        "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
         "source": "TechCrunch"
       },
       {
-        "title": "DoorDash data breach leaks over 273M users’ addresses",
-        "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-        "pubDate": "Mon, 07 Dec 2026 14:33:53 +0000",
-        "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+        "pubDate": "Tue, 08 Dec 2026 14:56:14 +0000",
+        "description": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
         "source": "TechCrunch"
       },
       {
-        "title": "LG’s battery business resumes partial production after cyberattack",
-        "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-        "pubDate": "Mon, 07 Dec 2026 14:18:44 +0000",
-        "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "pubDate": "Tue, 08 Dec 2026 14:00:00 +0000",
+        "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
         "source": "TechCrunch"
       },
       {
-        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-        "pubDate": "Mon, 07 Dec 2026 14:09:15 +0000",
-        "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+        "title": "The Commodore Callback is the coolest and most functional flip phone",
+        "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+        "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+        "description": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
         "source": "TechCrunch"
       },
       {
-        "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-        "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-        "pubDate": "2026-12-07T19:40:03-05:00",
-        "description": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused",
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "pubDate": "2026-12-08T14:40:46-05:00",
+        "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday,",
         "source": "TheVerge"
       },
       {
-        "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-        "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-        "pubDate": "2026-12-07T18:51:17-05:00",
-        "description": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipmen",
+        "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+        "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+        "pubDate": "2026-12-08T14:23:46-05:00",
+        "description": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell",
         "source": "TheVerge"
       },
       {
-        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-        "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-        "pubDate": "2026-12-07T18:46:01-05:00",
-        "description": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of th",
+        "title": "A data center trade group set new standards for companies",
+        "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "pubDate": "2026-12-08T13:46:52-05:00",
+        "description": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web S",
         "source": "TheVerge"
       },
       {
-        "title": "The Verge’s 2026 fitness and wellness gift guide",
-        "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-        "pubDate": "2026-12-07T17:04:32-05:00",
-        "description": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habit",
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "pubDate": "2026-12-08T13:21:20-05:00",
+        "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress'",
         "source": "TheVerge"
       },
       {
-        "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-        "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-        "pubDate": "2026-12-07T16:27:55-05:00",
-        "description": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between afforda",
+        "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+        "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+        "pubDate": "2026-12-08T13:14:38-05:00",
+        "description": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expandi",
         "source": "TheVerge"
       }
     ],
