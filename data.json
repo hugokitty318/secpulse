@@ -1,146 +1,139 @@
 {
-  "ts": "2026-12-09T18:52:47.594811Z",
+  "ts": "2026-12-10T08:14:42.735449Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "HashiCorp資安事件延燒至雲端，HCP Terraform遭未經授權存取並暫停服務",
+        "link": "https://www.ithome.com.tw/news/181201",
+        "pubDate": "2026-12-10 15:14",
+        "description": "HashiCorp原先調查軟體發布憑證是否遭竊，如今確認HCP Terraform雲端環境遭未經授權存取，已暫停服務，客戶資料是否受到影響仍待調查",
+        "source": "iThome資安"
+      },
+      {
+        "title": "FBI示警NemesIIS漏洞遭迅速利用，建議無法即時修補的IIS伺服器暫時下線",
+        "link": "https://www.ithome.com.tw/news/181203",
+        "pubDate": "2026-12-10 14:45",
+        "description": "FBI指出駭客在微軟發布修補程式數小時內便開始攻擊，企業除應更新IIS、Exchange及SharePoint伺服器，也須檢查既有入侵並輪替ASP.NET機器金鑰",
+        "source": "iThome資安"
+      },
+      {
+        "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
+        "link": "https://www.ithome.com.tw/news/181200",
+        "pubDate": "2026-12-10 12:56",
+        "description": "Huntress發現攻擊活動在漏洞修補公開隔日便開始，受影響伺服器多數遭駭客探測是否可執行程式碼，少數已出現部署Web Shell、挖礦程式及憑證竊取行為",
+        "source": "iThome資安"
+      },
+      {
+        "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
+        "link": "https://www.ithome.com.tw/news/181199",
+        "pubDate": "2026-12-10 12:47",
+        "description": "日本知名生活雜貨品牌3COINS營運商PAL旗下電商平臺PAL CLOSET遭駭，導致約960萬筆會員個資外洩，其中包含電子郵件地址、經過雜湊處理的密碼及訂單資料",
+        "source": "iThome資安"
+      },
+      {
+        "title": "CrowdStrike示警NemesIIS漏洞利用肆虐全球，駭客藉此竊取ASP.NET機器金鑰",
+        "link": "https://www.ithome.com.tw/news/181195",
+        "pubDate": "2026-12-10 12:23",
+        "description": "攻擊者在微軟公開漏洞隔日便展開大規模機會式攻擊，橫跨多個產業與地區，部分入侵事件還部署Web Shell及惡意軟體",
+        "source": "iThome資安"
+      },
+      {
+        "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏洞威脅",
+        "link": "https://www.ithome.com.tw/news/181192",
+        "pubDate": "2026-12-10 11:55",
+        "description": "Censys掃描發現逾21萬個Exchange Server網頁收信介面OWA暴露於公開網路，其中約72%為非訂閱版本，這些舊版系統已無法取得一般安全更新",
+        "source": "iThome資安"
+      },
+      {
+        "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
+        "link": "https://www.ithome.com.tw/news/181191",
+        "pubDate": "2026-12-10 11:35",
+        "description": "針對微軟近日公布及修補的IIS重大漏洞NemesIIS（CVE-2026-142748），資安署警告其利用門檻極低且對外網站暴露面廣泛，各政府機關、關鍵基礎設施，以及企業應儘速盤點受影響系統，並完成套用相關更新工作",
+        "source": "iThome資安"
+      },
+      {
+        "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣也有559臺",
+        "link": "https://www.ithome.com.tw/news/181190",
+        "pubDate": "2026-12-10 11:24",
+        "description": "Shadowserver於12月8日掃描發現34,836臺具備CVE-2026-145693漏洞特徵的公開IP位址，美國與德國數量最多，臺灣暴露數量排名全球第14",
+        "source": "iThome資安"
+      },
+      {
+        "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+        "link": "https://www.ithome.com.tw/news/181189",
+        "pubDate": "2026-12-10 11:04",
+        "description": "美國網路安全與基礎設施安全局（CISA）於已知遭利用漏洞（KEV）名單增列6個新漏洞，其中包含存在於IIS伺服器與ASP.NET Framework環境的NemesIIS（CVE-2026-142748）",
+        "source": "iThome資安"
+      },
+      {
+        "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
+        "link": "https://www.ithome.com.tw/news/181179",
+        "pubDate": "2026-12-10 10:27",
+        "description": "曾因數位化浪潮而逐漸式微的微縮膠卷，如今隨著網路攻擊威脅日益嚴峻而重新受到重視。柯達（Kodak）宣布恢復微縮膠卷生產，因應市場對長期保存重要文件的需求",
+        "source": "iThome資安"
+      },
+      {
+        "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+        "link": "https://www.ithome.com.tw/news/181175",
+        "pubDate": "2026-12-10 09:52",
+        "description": "資安公司Searchlight Cyber揭露重大漏洞NemesIIS（CVE-2026-142748），攻擊者只要傳送單一HTTP請求，就可能在未經身分驗證的情況下，遠端於IIS伺服器或ASP.NET Framework執行任意程式碼",
+        "source": "iThome資安"
+      },
+      {
+        "title": "微軟發布Windows 10延伸安全性更新，強化PowerShell遠端管理安全機制",
+        "link": "https://www.ithome.com.tw/news/181138",
+        "pubDate": "2026-12-10 08:00",
+        "description": "微軟發布Windows 10累積安全更新KB5134642，強化PowerShell遠端管理安全機制，部分既有命令執行方式可能須調整，並修正安全開機更新問題。微軟也提醒，Windows 10 Enterprise LTSC 2021將於明年1月12日終止免費支援",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Method Security獲1.4億美元B輪融資，加速自主化AI資安平臺開發與部署",
+        "link": "https://www.ithome.com.tw/news/181112",
+        "pubDate": "2026-12-10 08:00",
+        "description": "美國AI資安新創業者Method Security完成1.4億美元B輪融資，估值達14億美元。該公司整合AI模型、AI代理及資安工具，讓企業及政府機關能自行管控AI代理的執行權限，並運用AI執行安全防禦測試、威脅獵捕及自動化修補作業",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SANS示警工控環境防禦AI攻擊仍有缺口，近六成受訪者觀測到企圖規避偵測的自適應惡意程式",
+        "link": "https://www.ithome.com.tw/news/181137",
+        "pubDate": "2026-12-10 08:00",
+        "description": "SANS調查發現，58%受訪者曾觀測到專為規避工控環境偵測機制而設計的自適應惡意程式，但僅18%對現有OT資安技術偵測及因應AI攻擊的能力深具信心。此外，將可移除式儲存媒體列為初始入侵途徑的受訪者比率攀升，相關安全防護的預算優先順序反而下降",
+        "source": "iThome資安"
+      },
+      {
+        "title": "OpenAI揭露AI推論耗電量，單次請求平均耗電可讓電視運作逾2分鐘",
+        "link": "https://www.ithome.com.tw/news/181193",
+        "pubDate": "2026-12-10  12:12:32",
+        "description": "OpenAI公布AI推論耗電與耗水研究，根據今年7月ChatGPT及Codex的實際請求紀錄與資料中心營運資料，估算單次請求平均耗電量為2.9瓦時（Wh），相當於電視運作逾2分鐘所需的電量，資料中心平均直接耗水量則為0.97毫升。",
+        "source": "iThome"
+      },
+      {
+        "title": "Niantic Spatial推出空間智慧模型Vega，加速真實世界3D重建",
+        "link": "https://www.ithome.com.tw/news/181198",
+        "pubDate": "2026-12-10  12:12:27",
+        "description": "美國空間智慧業者Niantic Spatial周二（12/8）推出專為實體AI（Physical AI）打造的基礎模型Vega，整合3D空間重建及視覺定位能力，一般場域的重建速度平均提升15倍，城市級重建速度更提升逾500倍，主要鎖定工業巡檢、機器人導航及訓練等應用。",
+        "source": "iThome"
+      },
+      {
+        "title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
+        "link": "https://www.ithome.com.tw/news/181196",
+        "pubDate": "2026-12-10  12:12:25",
+        "description": "就在Google宣布擴大Gemini agent服務範圍及推出minis代理人預覽版後，Meta也宣布將個人版AI代理人Muse AI推向Facebook及Messenger，而且臺灣也可使用了。",
+        "source": "iThome"
+      },
+      {
+        "title": "Google公布子代理人minis，Gemini Agent擴大開放企業使用",
+        "link": "https://www.ithome.com.tw/news/181188",
+        "pubDate": "2026-12-10  10:12:29",
+        "description": "Google公布Gemini agent自週三（12/9）起分階段向企業用戶開放，並搭配推出子代理人（minis），為部門和個人執行任務。",
+        "source": "iThome"
+      },
       {
         "title": "AWS要為AI代理改造IT基礎架構（下）：加速推論、控管成本，以縱深信任管理代理行動",
         "link": "https://www.ithome.com.tw/news/181170",
         "pubDate": "2026-12-09 19:21",
         "description": "從Ergo、Bedrock Gateway到Greenlight與Assurance，AWS將代理身分、行為規則與稽核機制納入部署架構，並擴大Continuum資安服務",
         "source": "iThome資安"
-      },
-      {
-        "title": "AWS要為AI代理改造IT基礎架構（上）：升級算力與網路，用DuckDB重整分析核心",
-        "link": "https://www.ithome.com.tw/news/181169",
-        "pubDate": "2026-12-09 19:09",
-        "description": "AI代理成為資料與算力的超級使用者，AWS擴充運算基礎設施，並以DuckDB與Context改造資料查詢及業務知識的使用方式",
-        "source": "iThome資安"
-      },
-      {
-        "title": "雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄",
-        "link": "https://www.ithome.com.tw/news/181167",
-        "pubDate": "2026-12-09 16:14",
-        "description": "勒索軟體駭客組織Emperador近日將知名食品公司雀巢列於資料外洩網站，並聲稱握有98.8萬筆員工資料有關的紀錄，索討8,000萬美元加密貨幣贖金。巧合的是，雀巢也表示近期正著手調查一起資安事件，目前尚未發現事件對營運造成影響",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Fortra遭遇AI驅動的攻擊事件，緊急停用Cobalt Strike下載服務並撤銷授權金鑰",
-        "link": "https://www.ithome.com.tw/news/181162",
-        "pubDate": "2026-12-09 15:48",
-        "description": "資安公司Fortra近日遭遇與AI相關的資安事件，該公司緊急關閉Cobalt Strike下載伺服器，並暫停旗下多款產品的部分對外服務因應，Fortra撤銷所有Cobalt Strike授權金鑰，要求客戶更換新版軟體及授權檔案",
-        "source": "iThome資安"
-      },
-      {
-        "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
-        "link": "https://www.ithome.com.tw/news/181161",
-        "pubDate": "2026-12-09 14:51",
-        "description": "韓國雲端服務公司NHN Cloud證實光州（Gwangju）資料中心遭駭，攻擊者利用Nvidia GPU驅動程式漏洞入侵容器環境，並進一步發現部分客戶執行個體曾與外部位址通訊，顯示影響可能延伸至底層虛擬化環境。同集團旗下支付服務PAYCO也證實遭波及，約600萬名會員個資外洩",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞",
-        "link": "https://www.ithome.com.tw/news/181156",
-        "pubDate": "2026-12-09 12:58",
-        "description": "CUDA-Quantum開發平臺存在可能導致遠端攻擊者執行作業系統指令的問題，還可能藉此取得系統權限、竄改資料或造成服務中斷",
-        "source": "iThome資安"
-      },
-      {
-        "title": "歐盟CRA全面適用倒數一年，東擎宣布取得安全開發與漏洞處理程序第三方驗證，為正式符合性評鑑做準備",
-        "link": "https://www.ithome.com.tw/news/181149",
-        "pubDate": "2026-12-09 12:49",
-        "description": "因應歐盟網路韌性法案（CRA）的產品資安要求，國內業者的合規準備工作已有新進展，工業電腦業者東擎科技宣布，依據CRA相關標準草案prEN 40000-1-2及prEN 40000-1-3，率先取得產品安全開發與漏洞處理程序的合規驗證（VoC），該公司也向我們進一步說明驗證意義、導入歷程及合規進度",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Mozilla發布Firefox 162，修補114個漏洞",
-        "link": "https://www.ithome.com.tw/news/181155",
-        "pubDate": "2026-12-09 12:35",
-        "description": "本週Mozilla基金會發布Firefox 162大改版，修補114個漏洞，其中有超過半數存在高風險，用戶應儘速套用更新以修補相關弱點",
-        "source": "iThome資安"
-      },
-      {
-        "title": "PHP2Shell漏洞揭露逾一個月，調查發現94％企業仍面臨直接供應商曝險",
-        "link": "https://www.ithome.com.tw/news/181144",
-        "pubDate": "2026-12-09 12:30",
-        "description": "第三方資安風險管理業者Panorays近日公布PHP2Shell漏洞的供應鏈曝險調查結果，發現整體曝險情況雖有明顯改善，但個別企業面臨的第三方資安風險未必同步降低，且近8成仍存在曝險的供應商使用已終止支援的PHP版本，顯現重大漏洞即使已揭露一段時間，相關資安風險仍可能長期存在於企業供應鏈之中",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Red Hat揭露OpenShift重大權限提升漏洞",
-        "link": "https://www.ithome.com.tw/news/181154",
-        "pubDate": "2026-12-09 12:28",
-        "description": "OpenShift的Operator生命週期管理元件的角色權限設定存在缺陷，特定情況下甚至可能讓具命名空間編輯權限的使用者取得叢集管理員權限",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Google發布Chrome 159，修補273個漏洞",
-        "link": "https://www.ithome.com.tw/news/181153",
-        "pubDate": "2026-12-09 12:28",
-        "description": "本週Google發布Chrome 159改版，修補273個漏洞，其中包括6個重大漏洞，涉及圖形處理元件ANGLE、Dawn，以及WebAudio等",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Adobe警示ColdFusion存在重大漏洞，呼籲用戶儘快修補",
-        "link": "https://www.ithome.com.tw/news/181143",
-        "pubDate": "2026-12-09 12:03",
-        "description": "本週Adobe針對旗下10款應用系統發布12月上半的例行安全更新，總共修補116個漏洞，其中最嚴重的是CVSS評分達到滿分的CVE-2026-130526，攻擊者可用於在ColdFusion執行任意程式碼",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
-        "link": "https://www.ithome.com.tw/news/181148",
-        "pubDate": "2026-12-09 11:53",
-        "description": "Anthropic宣布更新Claude使用政策，並擴大資安防護機制，明文禁止用戶利用Claude研發或改進破解主流密碼技術的方法，限制範圍涵蓋現行及後量子密碼演算法",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181145",
-        "pubDate": "2026-12-09 11:18",
-        "description": "Dell用於連結儲存設備與Kubernetes平臺的CSM模組存在權限管理問題，可能導致攻擊者取得Kubernetes叢集root權限，以及突破租戶儲存資源隔離",
-        "source": "iThome資安"
-      },
-      {
-        "title": "微軟呼籲美國明年上半年完成AI安全立法，限制高風險AI研發及使用",
-        "link": "https://www.ithome.com.tw/news/181142",
-        "pubDate": "2026-12-09 11:00",
-        "description": "微軟呼籲美國國會於2027年上半年完成AI安全立法，並提出5項政策建議，希望在AI進一步脫離人類控制之前，建立必要的監管機制",
-        "source": "iThome資安"
-      },
-      {
-        "title": "MIT從模型架構著手降低AI耗電，有望減少訓練及推論電力需求",
-        "link": "https://www.ithome.com.tw/news/181165",
-        "pubDate": "2026-12-09  04:12:52",
-        "description": "美國麻省理工學院（MIT）今天（12/9）公布一項研究成果，研究團隊提出名為Network of Theseus（NoT）的AI模型架構轉換方法，讓AI模型訓練及部署可以採用不同的神經網路架構。MIT指出，這項技術有望減少AI訓練所需的時間、成本及電力，也讓AI模型在部署時使用更少的記憶體及電力資源。",
-        "source": "iThome"
-      },
-      {
-        "title": "Red Hat AI 3.6強化AI代理人安全控管，引進沙箱及跨叢集模型服務",
-        "link": "https://www.ithome.com.tw/news/181163",
-        "pubDate": "2026-12-09  04:12:26",
-        "description": "紅帽發表企業AI平臺Red Hat AI 3.6，整合OpenShell沙箱執行環境，讓企業從基礎設施層限制AI代理人可執行的操作及存取的資源。新版也引進跨叢集模型即服務（MaaS）功能，讓企業集中管理分散於不同資料中心及雲端環境的模型推論服務。",
-        "source": "iThome"
-      },
-      {
-        "title": "AI資料中心空汙情形有多嚴重？MIT透過衛星估算Colossus 2平均每小時排放870公斤氮氧化物",
-        "link": "https://www.ithome.com.tw/news/181160",
-        "pubDate": "2026-12-09  02:12:25",
-        "description": "美國麻省理工學院（MIT）今天（12/9）公布一項研究成果，研究團隊利用美國NASA的衛星觀測資料，估算馬斯克旗下的Colossus 2 AI資料中心天然氣發電設施的氮氧化物（NOx）排放量，發現平均每小時排放約870公斤，最高達1,250公斤。\nMIT表示，這是研究人員首次利用衛星觀測量化資料中心的空氣汙染排放，相關研究成果已刊登於《美國國家科學院院刊》（PNAS）。",
-        "source": "iThome"
-      },
-      {
-        "title": "Eclipse基金會推出AI Registry，建立AI代理人元件跨組織信任機制",
-        "link": "https://www.ithome.com.tw/news/181158",
-        "pubDate": "2026-12-09  02:12:13",
-        "description": "Eclipse基金會推出不綁定特定廠商的開源AI代理人元件登錄服務AI Registry測試版，收錄逾1,500個元件的資訊，並讓各組織發布及共享元件核准結果。企業可查詢元件來源、發布者及版本資訊，採用其他可信組織的核准結果，減少在不同AI開發工具中重複審查元件的工作。",
-        "source": "iThome"
-      },
-      {
-        "title": "歐洲電信監管機構就AI環境影響展開公開諮詢，聚焦AI代理人對通訊網路的影響",
-        "link": "https://www.ithome.com.tw/news/181157",
-        "pubDate": "2026-12-09  01:12:53",
-        "description": "歐洲電子通訊監管機構（BEREC）近期針對AI對電信及資通訊科技（ICT）產業的環境影響展開公開諮詢，並公布永續AI報告草案，除了關注AI運算所需的能源、水資源及硬體設備，也將觀察範圍延伸至通",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
@@ -187,66 +180,66 @@
         "source": "TechOrange"
       },
       {
-        "title": "【2027 TechOrange 趨勢觀察報告】當數據成為資本、AI 成為勞動力，如何建立生產力的新秩序？",
-        "link": "https://techorange.com/2026/12/09/2027-trend-ai-shift/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 09 Dec 2026 10:00:00 +0800",
-        "description": "戴季全｜TechOrange 創辦人暨社長 如果我們今天重新創辦一家公司，會用什麼樣的方式開始？ 我們要提供什麼產品？招聘哪些員工？建立哪些流程？設置哪些部門？如果企業能夠將累積數十年的專業知識轉化為隨時可以調用的 AI 能力，並將部分工作交由 AI 執行，那麼企業的成長是否還需要伴隨人員規模的等比例擴張？ 進一步來說，如果專業能力可以跨越地理邊界被複製，勞動力可以透過數位技術與 Physical AI 部署，企業又將如何選擇生產基地、拓展海外市場，累積長期競爭優勢？ 展望 2027 年，AI ",
+        "title": "《中小學 AI 素養框架》中文版首度發表，全國 Hour of AI 正式啟動",
+        "link": "https://techorange.com/2026/12/10/oecd-ai-literacy-framework-for-primary-and-secondary-education-tw/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 13:48:21 +0800",
+        "description": "均一平台教育基金會 9 日在臺北教育創新合作社舉辦「2026 全國中文 AI 素養框架首發布會暨 Hour of AI 記者會」，發表 OECD 與歐盟執委會《中小學 AI 素養框架》繁體中文版，並啟動 2027 年的全國 Hour of AI（一小時玩 AI）。均一平台教育基金會董事長暨執行長呂冠緯與宏碁獨立董事暨均一董事何麗梅共同邀集產官學代表，包括立法委員柯志恩與蘇巧慧、數位發展部政務次長侯宜秀、教育部主任秘書林伯樵、新北市教育局長張明文、屏東縣教育處長陳國祥、台積電企業規劃組織資深副總經",
         "source": "TechOrange"
       },
       {
-        "title": "專訪程世嘉：AI 成權力之爭，台廠不能只低調接單，至少配一兩人在華府發聲",
-        "link": "https://techorange.com/2026/12/09/ikala-sega-cheng-ai-politics-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 09 Dec 2026 08:10:00 +0800",
-        "description": "專訪：戴季全撰稿：張哲瑋 黃仁勳事件延燒期間，主持人、科技報橘社長戴季全提到，連美國總統川普都多次出面評論與介入。iKala 共同創辦人暨集團董事長程世嘉在本集《全新一週》形容，這是「全世界最大的大事」。他認為，事件背後牽涉龐大的利益與政治盤算，華府內部對中國 AI 發展的看法本就分歧，鷹派、鴿派都有，「AI 現在就等於政治了」。 程世嘉觀察，矽谷某種程度上認為，掌握 AI 就等於掌握未來的權力；在他看來，這是科技在跟政治爭奪權力，黃仁勳之所以被置於風暴中心，正是因為他是全世界 AI 權力最高的",
+        "title": "Meta 個人 AI 代理 Muse 登台！傳訊息就能購物、訂位、排行程，寄信下單前怎麼把關？",
+        "link": "https://techorange.com/2026/12/10/meta-launches-muse-personal-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 13:47:43 +0800",
+        "description": "Meta 於 2026 年 12 月 10 日正式宣布，個人 AI 代理（AI Agent）「Muse」繼美國、日本、歐盟等地上線後，即日起在台推出！使用者只要透過 iOS、Android 應用程式或官方網站 Muse.ai 即可啟用。不同於傳統需要學習特定指令的 AI 工具，Muse 就像一位隨時待命的助理，只要像傳訊息給朋友一樣說出目標，它就會自動規劃步驟、串接服務並完成任務，甚至在關閉 App 後仍會在背景持續運作。 針對台灣市場，Meta 此次集結多家在地與國際品牌，將日常購物、訂機票與",
         "source": "TechOrange"
       },
       {
-        "title": "【333 Robots Community Meetup】實體 AI 落地先過模擬關：從長照巡房到非紅零組件庫，台灣機器人業者用數位雙生練兵",
-        "link": "https://techorange.com/2026/12/09/333-robots-meetup-physical-ai-healthcare/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 09 Dec 2026 08:00:00 +0800",
-        "description": "夜班護理師一人要顧四、五十床，機器人如何靠人機分工幫第一線每班省下 90 分鐘？台灣機器人產業要搶攻國際訂單，又該如何跨越「非紅供應鏈」與虛擬模擬失真的門檻？ 每月一次在三創生活園區舉辦的「333 Robotics Community Meetup」，由科技報橘、鴻海科技集團與三創育成基金會共同主辦，定期集結台灣機器人開發者進行技術交流。於 11 月 18 日登場的場次，便聚焦「實體 AI（Physical AI）」的落地實戰與數位雙生（Digital Twin）關鍵技術，邀請西格瑪機器人與工研",
+        "title": "Rivian 為 Uber 打造無人計程車 D2：拿掉手套箱防遺落、車門會自己關",
+        "link": "https://techorange.com/2026/12/10/rivian-d2-uber-robotaxi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 13:26:17 +0800",
+        "description": "Rivian 在美國時間 12/9 發表 D2，這是以旗下中型 SUV R2 為基礎、專為 Uber 叫車平台打造的無人計程車（Robotaxi），由 Rivian 創辦人暨執行長 RJ Scaringe 與 Uber 執行長 Dara Khosrowshahi 一同首度展示，預計 2028 年起獨家在 Uber 平台上路。D2 外觀和 R2 相近，但從乘客如何認出車子、物品遺落問題，到忘了關好的車門，均依共乘用途重新規劃。 兩家公司今年 3 月宣布合作，Uber 將在 2031 年前最多投資 ",
         "source": "TechOrange"
       },
       {
-        "title": "【科技早餐】中企估使用東南亞六成算力！中國摩爾線程完成 2 萬張 GPU 交付",
-        "link": "https://techorange.com/2026/12/09/china-ai-compute-southeast-asia-moore-threads/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 09 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊中企估使用東南亞六成算力，美資投入相關企業近 75 億美元 《The New York Times》12 月 7 日公布調查指出，馬來西亞、新加坡、印尼及泰國的 85 座大型資料中心中，至少 29 座由具有中國股權或中國客戶的企業興建。截至今年 9 月底，美國銀行、避險基金及州政府退休基金管理機構等投資者，已向在東南亞興建、供應或營運資料中心、且與中國有業務關聯的企業，投入近 75 億美元。 美國智庫 Center for Technology",
+        "title": "AI 同事有公司信箱，但員工資料預設零存取：Gemini 代理進駐 Workspace，授權要像帶新人",
+        "link": "https://techorange.com/2026/12/10/ai-coworkers-get-company-email-accounts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 12:42:35 +0800",
+        "description": "Google 於 12 月 9 日起在全球分階段推出企業級通用 AI 代理「Gemini 代理」（Gemini agent），直接內建於 Google Workspace 應用程式中，並可在雲端持續運作。此次更新以 Google 自家模型 Gemini 4 Neon 為核心，同時開放管理員在單一企業資安邊界內啟用 Anthropic Claude 模型，並預計於下週起以預覽版納入 OpenAI 模型，讓企業未來能在同一平台上調度三大前沿模型家族。 隨著企業 AI 的競爭焦點從單純生成文本轉向跨系",
         "source": "TechOrange"
       },
       {
-        "title": "AI 代理需要一副眼鏡？高通看好智慧眼鏡成下一個爆款！提供一站式晶片與白牌方案，助眼鏡品牌快速入局",
-        "link": "https://techorange.com/2026/12/08/qualcomm-smart-glasses-chip-strategy/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 08 Dec 2026 16:39:07 +0800",
-        "description": "高通技術公司（Qualcomm Technologies）XR、穿戴裝置與個人 AI 事業資深副總裁暨總經理 Ziad Asghar 日前在科技媒體《The Next Web》Podcast 專訪中指出，智慧眼鏡將是繼智慧型手機之後的下一個爆款產品，目前這個品類每年成長將近 3 倍；他也提到，在美國已可用視力保險購買。 高通執行長 Cristiano Amon 2026 年 6 月接受《CNBC》專訪時也提出類似看法；《TechCrunch》則形容，高通正把自己定位成「智慧型手機之後的任何裝置」",
+        "title": "微軟 IIS 重大漏洞 NemesIIS 修補公布數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
+        "link": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 11:54:28 +0800",
+        "description": "微軟在美國時間 12/8 發布安全公告，修補 .NET Framework 的重大漏洞 CVE-2026-142748，CVSS 評分 9.8（滿分 10）。發現漏洞的資安公司 Searchlight Cyber 將它命名為 NemesIIS：攻擊者不必登入，只要對執行傳統 ASP.NET 的微軟網頁伺服器 IIS 送出一個特製的 HTTP 請求，就能遠端執行程式碼（remote code execution），而且全新安裝、未改設定的預設網站就能被利用。修補公布後數小時內，已經出現利用嘗試。 ",
         "source": "TechOrange"
       },
       {
-        "title": "明星 AI 分身不是拿到就能用：奧美、CAA 如何管理廣告授權與審核權限？",
-        "link": "https://techorange.com/2026/12/08/ogilvy-caa-ai-echo/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 08 Dec 2026 14:30:00 +0800",
-        "description": "廣告代理商奧美（Ogilvy）近期攜手好萊塢經紀公司 Creative Artists Agency（CAA），正式推出 AI 廣告製作系統「Echo」。讓品牌能在取得藝人授權的前提下，運用演員、運動員及知名創作者的 AI 數位分身製作廣告。（編按：根據《Marketing Brew》12/7 最新訪談，奧美目前正籌備相關專案，最快有望於本月推出首批廣告。） 相較於市場上既有的 AI 名人行銷案例，Echo 更值得關注之處，在於建立一套數位肖像授權與內容審核機制，讓明星能掌握自身 AI 分身的商",
+        "title": "【2027 年資訊長工作重點】集中投資少數流程、依任務挑模型，與財務部門共管 AI 支出",
+        "link": "https://techorange.com/2026/12/10/cio-ciso-convergence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 10:10:58 +0800",
+        "description": "經過幾年的 AI 試驗，資訊長的投資重點正在改變。科技媒體 TechTarget 訪談多位科技主管後發現，2027 年資訊長將把資源集中在五件事：重新設計工作流程、改善客戶體驗、依任務選擇合適的 AI 模型、與財務及業務部門共同管理支出，以及透過同儕網絡帶動員工主動使用 AI。 這五項重點環環相扣。工作流程決定 AI 要做什麼，模型選擇與預算影響執行成本，而員工願不願意改變工作方式，則決定這些投資能否真正落地。 投資聚焦少數流程，從頭到尾重新設計 經過廣泛試驗後，部分資訊長準備把較大的投資集中在",
         "source": "TechOrange"
       },
       {
-        "title": "號稱全球最高人形機器人！成都「鴻鵠 II」身高 2.05 公尺、負載逾 50 公斤，瞄準基建重載作業",
-        "link": "https://techorange.com/2026/12/08/tallest-humanoid-robot-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 08 Dec 2026 13:33:55 +0800",
-        "description": "中國成都人形機器人創新中心（CHRIC）於 2026 年 12 月 7 日對外公布全尺寸雙足人形機器人「鴻鵠 II」（又稱鴻鵠-2，Honghu-2）。根據《Robot Daily》報導，該機型身高達 2.05 公尺、重量 100 公斤，負載能力超過 50 公斤。CHRIC 宣稱其為目前全球最高的全尺寸雙足人形機器人，且負載能力居中國同類產品之首。 《Robot Daily》觀察，與近年人形機器人產業普遍向一般人體身高靠攏的趨勢不同，鴻鵠 II 選擇放大機身尺寸，將目標鎖定於重型工業、倉儲物流與",
+        "title": "OpenRouter 報告：token 單價今年跌 84%，關鍵竟不是廠商降價",
+        "link": "https://techorange.com/2026/12/10/openrouter-token-usage-surges-25x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 09:26:37 +0800",
+        "description": "AI 路由平台 OpenRouter 發布《2026 AI 現況報告》（State of AI 2026），分析 2025 年 12 月至 2026 年 11 月平台上的 3,130 兆（quadrillion）個 token 與 2,090 億次請求。數據顯示，全年 token 用量較前一年成長 25 倍（精確為 24.6 倍，從 127 兆增至 3,130 兆），2026 年 11 月最後一個完整週單週就處理了 250 兆個 token，遠高於 2025 年 12 月初單週的 5.4 兆個。",
         "source": "TechOrange"
       },
       {
-        "title": "黃仁勳證實與北京有「非公開協議」，外媒指 DeepSeek 靠 Mellanox 彌補 H800 限制",
-        "link": "https://techorange.com/2026/12/08/nvidia-mellanox-china-deal-deepseek/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 08 Dec 2026 13:22:58 +0800",
-        "description": "NVIDIA 2020 年收購以色列網通公司 Mellanox 時，與北京達成的非公開協議，本週有了新的關注點。《CBS News》與《TechCrunch》於美國時間 12/7 相繼報導，中國 AI 新創 DeepSeek 2024 年發表的 V3 模型，是以較低階的 NVIDIA 晶片搭配 Mellanox 的高速網路技術訓練；《TechCrunch》分析，不受限制的 Mellanox 技術，看來讓中國實驗室繞過了 NVIDIA 晶片的銷售限制，並把這件事放進美國晶片出口管制漏洞的脈絡中討論",
+        "title": "亞馬遜睽違 4 年重測送貨機器人，這次有何不同？輪足機器人和送貨員分工送包裹上門",
+        "link": "https://techorange.com/2026/12/10/amazon-rivr-delivery-robots-austin-test/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 08:10:00 +0800",
+        "description": "亞馬遜美國時間 12/7 在官方部落格證實，正在德州奧斯汀和配送服務合作夥伴（Delivery Service Partner，DSP，替亞馬遜承攬配送的在地業者）進行小規模實地測試，讓今年 3 月收購的瑞士機器人公司 Rivr 所開發的輪足機器人協助送貨員送件。輪足機器人（wheeled-legged robot）的四條腿末端各有一顆輪子，平地用輪子跑，遇到樓梯改用腿跨。 根據《CNBC》報導，亞馬遜是在奧斯汀居民拍到印有亞馬遜標誌的機器人進出配送車、走過人行道、來到門口之後，才證實奧斯汀試行",
         "source": "TechOrange"
       },
       {
-        "title": "換 AI 代理不必重建脈絡？OpenAI、微軟、NVIDIA 加入 Notion 互通倡議",
-        "link": "https://techorange.com/2026/12/08/interoperable-context-ai-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 08 Dec 2026 12:17:42 +0800",
-        "description": "於美國時間 12/7，生產力軟體新創 Notion 與 OpenAI、微軟、NVIDIA 聯名發表公開信，以「Interoperable Context」（可互通脈絡）為名組成工作小組，承諾擴大支援讓脈絡（context）在不同 AI 代理（AI agent）之間互通的標準。脈絡指的是讓 AI 代理派上用場的資訊。公開信寫道，可互通的脈絡「讓客戶能自由地在自己選擇的 AI 工具之間分享資訊」，但信中沒有公布具體規格與時程。 《The Next Web》指出，AI 代理如今能連續運作數天到數月，累",
+        "title": "【科技早餐】三星砸 145 億美元搶攻 AI 資料中心冷卻市場！台灣無人機出口首破百億",
+        "link": "https://techorange.com/2026/12/10/samsung-ai-cooling-acquisition-taiwan-drone-exports/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 10 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊三星史上最大收購案！砸 145 億美元搶攻 AI 資料中心冷卻市場 三星電子 12 月 9 日宣布，將以約 145 億美元收購美國冷卻系統業者 Modexus Solutions 的全部股權，超越 2016 年宣布的 80 億美元 Harman 收購案，創下三星史上最大併購紀錄。Modexus 股東將獲得每股 267.35 美元現金，較 12 月 4 日收盤價高出約 87%。交易預計於 2027 年年中完成，仍須取得股東及相關監管機關批准。 M",
         "source": "TechOrange"
       }
     ],
@@ -280,6 +273,13 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "pubDate": "Wed, 09 Dec 2026 18:05:10 -0500",
+        "description": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
         "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
         "pubDate": "Wed, 09 Dec 2026 17:00:00 +0530",
@@ -299,6 +299,20 @@
         "pubDate": "Wed, 09 Dec 2026 16:37:42 +0530",
         "description": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administr",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "pubDate": "Wed, 09 Dec 2026 15:57:15 -0500",
+        "description": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+        "pubDate": "Wed, 09 Dec 2026 15:11:08 -0500",
+        "description": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -336,13 +350,6 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-        "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-        "pubDate": "Wed, 09 Dec 2026 10:22:38 +0530",
-        "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.\n\n\"Starting today, our Usage Policy will ",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
         "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
         "pubDate": "Wed, 09 Dec 2026 10:01:11 -0500",
@@ -376,28 +383,84 @@
         "pubDate": "Wed, 09 Dec 2026 04:44:22 -0500",
         "description": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-        "pubDate": "Wed, 09 Dec 2026 04:00:37 -0500",
-        "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exch",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-        "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-        "pubDate": "Wed, 09 Dec 2026 03:25:38 -0500",
-        "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
       {
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "pubDate": "Wed, 09 Dec 2026 22:26:39 +0000",
+        "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
+        "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+        "pubDate": "Wed, 09 Dec 2026 21:48:56 +0000",
+        "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+        "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+        "pubDate": "Wed, 09 Dec 2026 21:43:58 +0000",
+        "description": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
+        "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "pubDate": "Wed, 09 Dec 2026 20:53:13 +0000",
+        "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "You might be able to get an iPhone Duo for the holidays after all",
+        "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+        "pubDate": "Wed, 09 Dec 2026 20:21:26 +0000",
+        "description": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI’s Jevons paradox may be losing steam",
+        "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+        "pubDate": "Wed, 09 Dec 2026 20:04:30 +0000",
+        "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "pubDate": "Wed, 09 Dec 2026 19:11:23 +0000",
+        "description": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+        "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+        "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
+        "description": "Anthropic is also releasing a curated page of public artifacts.",
+        "source": "TechCrunch"
+      },
+      {
         "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
         "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
         "pubDate": "Wed, 09 Dec 2026 17:50:19 +0000",
-        "description": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+        "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
         "source": "TechCrunch"
       },
       {
@@ -415,122 +478,52 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-        "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-        "pubDate": "Wed, 09 Dec 2026 16:44:28 +0000",
-        "description": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+        "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
+        "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
         "source": "TechCrunch"
       },
       {
-        "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-        "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-        "pubDate": "Wed, 09 Dec 2026 16:33:45 +0000",
-        "description": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep peop",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "pubDate": "Thu, 10 Dec 2026 00:38:14 +0000",
+        "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
         "source": "TechCrunch"
       },
       {
-        "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-        "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-        "pubDate": "Wed, 09 Dec 2026 16:30:00 +0000",
-        "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-        "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-        "pubDate": "Wed, 09 Dec 2026 15:25:26 +0000",
-        "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-        "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-        "pubDate": "Wed, 09 Dec 2026 14:30:00 +0000",
-        "description": "Google has launched its own breed of cute little AI helpers.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-        "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-        "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-        "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-        "link": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-        "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-        "description": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highwa",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Spotify lays off 400 people as part of broad restructuring exercise",
-        "link": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
-        "pubDate": "Wed, 09 Dec 2026 12:15:01 +0000",
-        "description": "Spotify is proposing structural changes that may impact 250 roles next year",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-        "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-        "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
-        "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly tau",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-        "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-        "pubDate": "Wed, 09 Dec 2026 10:00:00 +0000",
-        "description": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-        "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-        "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
-        "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-        "pubDate": "Tue, 08 Dec 2026 23:06:51 +0000",
-        "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-        "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-        "pubDate": "2026-12-09T13:31:46-05:00",
-        "description": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless heads",
+        "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+        "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+        "pubDate": "2026-12-10T00:00:00-05:00",
+        "description": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar fu",
         "source": "TheVerge"
       },
       {
-        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-        "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-        "pubDate": "2026-12-09T13:20:18-05:00",
-        "description": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusi",
+        "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+        "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+        "pubDate": "2026-12-09T19:45:02-05:00",
+        "description": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in",
         "source": "TheVerge"
       },
       {
-        "title": "Kodak brings back microfilm as a backup against digital data loss",
-        "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-        "pubDate": "2026-12-09T13:19:40-05:00",
-        "description": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptog",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "pubDate": "2026-12-09T18:19:04-05:00",
+        "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testi",
         "source": "TheVerge"
       },
       {
-        "title": "Polymarket says gambling on anything is a First Amendment right",
-        "link": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-        "pubDate": "2026-12-09T13:17:38-05:00",
-        "description": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First",
+        "title": "Dune: Part Three ends the trilogy in breathtaking form",
+        "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+        "pubDate": "2026-12-09T17:00:00-05:00",
+        "description": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atrei",
         "source": "TheVerge"
       },
       {
-        "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-        "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-        "pubDate": "2026-12-09T13:15:00-05:00",
-        "description": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Ant",
+        "title": "Just how shady is Trump’s Nvidia stock?",
+        "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+        "pubDate": "2026-12-09T16:00:00-05:00",
+        "description": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed",
         "source": "TheVerge"
       }
     ],
@@ -616,54 +609,64 @@
         "products": "TeamViewer Remote Code Execution Vulnerability"
       },
       {
-        "title": "Debian Linux Kernel Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/debian-linux-kernel-multiple-vulnerabilities_20261201",
-        "pubDate": "Tue, 01 Dec 2026 11:00:00 +0800",
+        "title": "ChromeOS Remote Code Execution Vulnerability",
+        "link": "https://www.hkcert.org/security-bulletin/chromeos-remote-code-execution-vulnerability_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
         "description": "",
         "source": "HKCERT",
         "severity": "medium",
         "cveIds": "",
-        "products": "Debian Linux Kernel"
+        "products": "ChromeOS Remote Code Execution Vulnerability"
       },
       {
-        "title": "RedHat Linux Kernel Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/redhat-linux-kernel-multiple-vulnerabilities_20261201",
-        "pubDate": "Tue, 01 Dec 2026 11:00:00 +0800",
+        "title": "Cisco Secure Email Gateway Remote Code Execution Vulnerability",
+        "link": "https://www.hkcert.org/security-bulletin/cisco-secure-email-gateway-remote-code-execution-vulnerability_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
         "description": "",
         "source": "HKCERT",
         "severity": "medium",
         "cveIds": "",
-        "products": "RedHat Linux Kernel"
+        "products": "Cisco Secure Email Gateway Remote Code Execution Vulnerability"
       },
       {
-        "title": "ChromeOS Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261203",
-        "pubDate": "Thu, 03 Dec 2026 11:00:00 +0800",
+        "title": "Fortinet Products Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/fortinet-products-multiple-vulnerabilities_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
         "description": "",
         "source": "HKCERT",
         "severity": "medium",
         "cveIds": "",
-        "products": "ChromeOS"
+        "products": "Fortinet Products"
       },
       {
-        "title": "IBM WebSphere Products Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261203",
-        "pubDate": "Thu, 03 Dec 2026 11:00:00 +0800",
+        "title": "GitLab Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/gitlab-multiple-vulnerabilities_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
         "description": "",
         "source": "HKCERT",
         "severity": "medium",
         "cveIds": "",
-        "products": "IBM WebSphere Products"
+        "products": "GitLab"
       },
       {
-        "title": "Synology Products Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/synology-products-multiple-vulnerabilities_20261204",
-        "pubDate": "Fri, 04 Dec 2026 11:00:00 +0800",
+        "title": "MongoDB Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
         "description": "",
         "source": "HKCERT",
         "severity": "medium",
         "cveIds": "",
-        "products": "Synology Products"
+        "products": "MongoDB"
+      },
+      {
+        "title": "Mozilla Products Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/mozilla-products-multiple-vulnerabilities_20261210",
+        "pubDate": "Thu, 10 Dec 2026 11:00:00 +0800",
+        "description": "",
+        "source": "HKCERT",
+        "severity": "medium",
+        "cveIds": "",
+        "products": "Mozilla Products"
       }
     ]
   }
