@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-11T18:02:03.145078Z",
+  "ts": "2026-12-12T09:27:35.229335Z",
   "tabs": {
     "cn_sec": [
       {
@@ -173,10 +173,10 @@
         "source": "TechOrange"
       },
       {
-        "title": "微軟 IIS 重大漏洞 NemesIIS 修補公布數小時即遭攻擊，預設網站也能被利用：企業怎麼修補、查入侵？",
-        "link": "https://techorange.com/2026/12/10/microsoft-iis-aspnet-nemesiis-rce/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 10 Dec 2026 11:54:28 +0800",
-        "description": "微軟在美國時間 12/8 發布安全公告，修補 .NET Framework 的重大漏洞 CVE-2026-142748，CVSS 評分 9.8（滿分 10）。發現漏洞的資安公司 Searchlight Cyber 將它命名為 NemesIIS：攻擊者不必登入，只要對執行傳統 ASP.NET 的微軟網頁伺服器 IIS 送出一個特製的 HTTP 請求，就能遠端執行程式碼（remote code execution），而且全新安裝、未改設定的預設網站就能被利用。修補公布後數小時內，已經出現利用嘗試。 ",
+        "title": "【麥肯錫 2026 全球銀行業報告】純網銀與 AI 代理雙重夾擊，傳統銀行須建構機構智慧、升級即時風控防線",
+        "link": "https://techorange.com/2026/12/12/global-banking-annual-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Sat, 12 Dec 2026 06:29:00 +0800",
+        "description": "獲利創新高，銀行卻已沒有轉型緩衝期 麥肯錫（McKinsey & Company）全球銀行業務團隊發布《2026 年全球銀行業年度報告：精準與速度》（Global Banking Annual Review 2026: Precision with speed）。報告剖析全球銀行業在創紀錄獲利背後面臨的結構性轉型壓力，並提出結合精準策略、組織調速與主動資本管理的因應架構。 2025 年全球銀行業淨利成長 7% 至 1.3 兆美元，2026 年預期將再成長 9% 至 11%，帳面表現依然穩健；然而",
         "source": "TechOrange"
       },
       {
@@ -308,27 +308,6 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-        "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-        "pubDate": "Thu, 10 Dec 2026 14:39:59 -0500",
-        "description": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly highe",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-        "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-        "pubDate": "Thu, 10 Dec 2026 12:28:06 -0500",
-        "description": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windo",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-        "pubDate": "Thu, 10 Dec 2026 12:14:11 -0500",
-        "description": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
         "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
         "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530",
@@ -357,6 +336,13 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "pubDate": "Fri, 11 Dec 2026 15:16:48 -0500",
+        "description": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
         "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
         "pubDate": "Fri, 11 Dec 2026 14:49:37 +0530",
@@ -364,11 +350,25 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+        "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "pubDate": "Fri, 11 Dec 2026 14:28:28 -0500",
+        "description": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
         "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
         "pubDate": "Fri, 11 Dec 2026 13:43:21 +0530",
         "description": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Czech government shuts down IT systems to contain cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "pubDate": "Fri, 11 Dec 2026 13:20:25 -0500",
+        "description": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
@@ -429,24 +429,24 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Google engineer resigns over ‘reckless pace of AI development’",
-        "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-        "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
-        "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "pubDate": "Sat, 12 Dec 2026 00:11:21 +0000",
+        "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
         "source": "TechCrunch"
       },
       {
-        "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-        "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-        "pubDate": "Thu, 10 Dec 2026 21:09:57 +0000",
-        "description": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+        "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
         "source": "TechCrunch"
       },
       {
-        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-        "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-        "pubDate": "Thu, 10 Dec 2026 21:09:39 +0000",
-        "description": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "pubDate": "Fri, 11 Dec 2026 18:35:40 +0000",
+        "description": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
         "source": "TechCrunch"
       },
       {
@@ -474,7 +474,7 @@
         "title": "Jensen Huang had another bad day in Congress",
         "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
         "pubDate": "Fri, 11 Dec 2026 15:59:27 +0000",
-        "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+        "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
         "source": "TechCrunch"
       },
       {
@@ -495,42 +495,42 @@
         "title": "Nvidia’s stock gives back its Huang bump entirely",
         "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
         "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
-        "description": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+        "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
         "source": "TechCrunch"
       },
       {
-        "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-        "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-        "pubDate": "2026-12-11T12:49:08-05:00",
-        "description": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the New York Post",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "pubDate": "2026-12-11T18:13:05-05:00",
+        "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an uploa",
         "source": "TheVerge"
       },
       {
-        "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-        "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-        "pubDate": "2026-12-11T12:23:51-05:00",
-        "description": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign Intelligence Su",
+        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+        "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+        "pubDate": "2026-12-11T16:30:00-05:00",
+        "description": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted",
         "source": "TheVerge"
       },
       {
-        "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-        "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-        "pubDate": "2026-12-11T11:40:45-05:00",
-        "description": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border ",
+        "title": "Matic is making a robot with arms",
+        "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+        "pubDate": "2026-12-11T15:46:00-05:00",
+        "description": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accom",
         "source": "TheVerge"
       },
       {
-        "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-        "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-        "pubDate": "2026-12-11T10:42:37-05:00",
-        "description": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the digital photo frame in black at Ama",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "pubDate": "2026-12-11T15:00:00-05:00",
+        "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just ",
         "source": "TheVerge"
       },
       {
-        "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-        "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
-        "pubDate": "2026-12-11T10:03:52-05:00",
-        "description": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black Friday, another $",
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "pubDate": "2026-12-11T15:00:00-05:00",
+        "description": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo",
         "source": "TheVerge"
       }
     ],
