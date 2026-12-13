@@ -1,7 +1,14 @@
 {
-  "ts": "2026-12-12T09:27:35.229335Z",
+  "ts": "2026-12-13T01:33:06.292352Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+        "link": "https://www.ithome.com.tw/news/181260",
+        "pubDate": "2026-12-12  11:12:34",
+        "description": "環境部於周五（12/11）宣布啟動總量管制排放交易（Emissions Trading System，ETS）試行計畫，在現行碳費制度的基礎上，進一步建立碳排放交易市場。環境部與臺灣碳權交易所、歐洲能源交易所（EEX）合作建置碳排放交易試行平臺，將於2027年及2028年展開為期兩年的試行計畫，初估涵蓋19家企業集團、36家公司及約127座工廠，試行期間的拍賣及交易均不涉及實際金流收付。",
+        "source": "iThome"
+      },
       {
         "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口",
         "link": "https://www.ithome.com.tw/news/181243",
@@ -134,13 +141,6 @@
         "pubDate": "2026-12-11  04:12:59",
         "description": "GitHub發布GitHub Desktop 4.0，讓Copilot分析開發者選取的程式碼變更，依據修改目的自動分組，產生各組的提交訊息並建立Git提交。新版也支援個別帳號的提交身分設定，讓開發者分別使用個人及工作帳號的姓名與電子郵件地址提交程式碼。",
         "source": "iThome"
-      },
-      {
-        "title": "Grafana推出開放權重AI模型，協助系統事故調查及評估代理人任務完成度",
-        "link": "https://www.ithome.com.tw/news/181238",
-        "pubDate": "2026-12-11  03:12:30",
-        "description": "Grafana Labs於12月10日發表兩類專用AI模型，O11y-1 Flash可協助IT人員建立監控儀表板、查詢監控資料及調查系統事故，Gavel-1系列則用於評估AI代理人是否確實完成使用者交付的任務。該公司已公開其中3款模型的權重，供企業自行部署。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
@@ -252,34 +252,6 @@
     ],
     "en_sec": [
       {
-        "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-        "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-        "pubDate": "Thu, 10 Dec 2026 23:48:28 +0530",
-        "description": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature v",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-        "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-        "pubDate": "Thu, 10 Dec 2026 23:37:02 +0530",
-        "description": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-        "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-        "pubDate": "Thu, 10 Dec 2026 23:13:18 +0530",
-        "description": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an applic",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-        "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-        "pubDate": "Thu, 10 Dec 2026 21:53:21 +0530",
-        "description": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.\n\nHis exploits did not need a user namespace, a kernel feature that defenders often restr",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
         "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
         "pubDate": "Thu, 10 Dec 2026 18:15:51 -0500",
@@ -287,24 +259,52 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-        "pubDate": "Thu, 10 Dec 2026 17:37:40 -0500",
-        "description": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "pubDate": "Sat, 12 Dec 2026 17:18:35 +0530",
+        "description": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than versio",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "pubDate": "Sat, 12 Dec 2026 16:23:27 +0530",
+        "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been off",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "pubDate": "Sat, 12 Dec 2026 15:40:06 +0530",
+        "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "pubDate": "Sat, 12 Dec 2026 15:14:28 +0530",
+        "description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the c",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "pubDate": "Sat, 12 Dec 2026 12:50:56 -0500",
+        "description": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
         "source": "BleepingComputer"
       },
       {
-        "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-        "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-        "pubDate": "Thu, 10 Dec 2026 16:38:10 -0500",
-        "description": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "pubDate": "Sat, 12 Dec 2026 10:16:54 -0500",
+        "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
         "source": "BleepingComputer"
       },
       {
-        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-        "pubDate": "Thu, 10 Dec 2026 15:18:19 -0500",
-        "description": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "pubDate": "Sat, 12 Dec 2026 09:10:19 -0500",
+        "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend ",
         "source": "BleepingComputer"
       },
       {
@@ -394,38 +394,59 @@
     ],
     "en_tech": [
       {
-        "title": "It shouldn’t be this easy to launch an online smear campaign",
-        "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-        "pubDate": "Thu, 10 Dec 2026 23:08:36 +0000",
-        "description": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+        "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+        "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "pubDate": "Sat, 12 Dec 2026 22:10:44 +0000",
+        "description": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
         "source": "TechCrunch"
       },
       {
-        "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-        "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-        "pubDate": "Thu, 10 Dec 2026 22:56:36 +0000",
-        "description": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "pubDate": "Sat, 12 Dec 2026 20:50:56 +0000",
+        "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
         "source": "TechCrunch"
       },
       {
-        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-        "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-        "pubDate": "Thu, 10 Dec 2026 22:26:15 +0000",
-        "description": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "pubDate": "Sat, 12 Dec 2026 20:00:00 +0000",
+        "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
         "source": "TechCrunch"
       },
       {
-        "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-        "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-        "pubDate": "Thu, 10 Dec 2026 21:58:08 +0000",
-        "description": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "pubDate": "Sat, 12 Dec 2026 18:06:17 +0000",
+        "description": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
         "source": "TechCrunch"
       },
       {
-        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-        "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-        "pubDate": "Thu, 10 Dec 2026 21:20:03 +0000",
-        "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "pubDate": "Sat, 12 Dec 2026 18:00:00 +0000",
+        "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "pubDate": "Sat, 12 Dec 2026 17:27:55 +0000",
+        "description": "OpenAI reportedly missed most of its revenue targets in November.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The best apps for tracking your reading and discovering new books",
+        "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+        "pubDate": "Sat, 12 Dec 2026 16:35:55 +0000",
+        "description": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+        "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+        "pubDate": "Sat, 12 Dec 2026 16:12:00 +0000",
+        "description": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
         "source": "TechCrunch"
       },
       {
@@ -478,59 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-        "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
-        "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-        "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-        "pubDate": "Fri, 11 Dec 2026 06:13:00 +0000",
-        "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
-        "description": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "pubDate": "2026-12-11T18:13:05-05:00",
-        "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an uploa",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "pubDate": "2026-12-12T14:13:02-05:00",
+        "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS enviro",
         "source": "TheVerge"
       },
       {
-        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-        "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-        "pubDate": "2026-12-11T16:30:00-05:00",
-        "description": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted",
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "pubDate": "2026-12-12T13:00:00-05:00",
+        "description": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the c",
         "source": "TheVerge"
       },
       {
-        "title": "Matic is making a robot with arms",
-        "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-        "pubDate": "2026-12-11T15:46:00-05:00",
-        "description": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accom",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "pubDate": "2026-12-12T12:24:57-05:00",
+        "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query u",
         "source": "TheVerge"
       },
       {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "pubDate": "2026-12-11T15:00:00-05:00",
-        "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just ",
+        "title": "Ledger tells Taproot users to move funds",
+        "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "pubDate": "2026-12-12T12:20:14-05:00",
+        "description": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a ",
         "source": "TheVerge"
       },
       {
-        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-        "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-        "pubDate": "2026-12-11T15:00:00-05:00",
-        "description": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo",
+        "title": "Boys Noize on his tech obsessions and investing in yourself",
+        "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "pubDate": "2026-12-12T11:00:00-05:00",
+        "description": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring th",
         "source": "TheVerge"
       }
     ],
