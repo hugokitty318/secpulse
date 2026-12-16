@@ -1,12 +1,75 @@
 {
-  "ts": "2026-12-16T08:00:09.251749Z",
+  "ts": "2026-12-16T18:53:37.086505Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+        "link": "https://www.ithome.com.tw/news/181401",
+        "pubDate": "2026-12-16 18:22",
+        "description": "北美電力可靠度組織（NERC）正推動電力產業資安規範修訂，除了擴大供應鏈資安防護範圍，也擬要求電力業者對已部署的供應商產品及服務定期重新評估風險，相關標準修訂工作目前已進入新一輪投票階段。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
+        "link": "https://www.ithome.com.tw/news/181396",
+        "pubDate": "2026-12-16 18:17",
+        "description": "基層診所的資安防禦與應變能力引發關注，日本厚生勞動省於12月9日公布大規模資安調查結果，指出一般診所針對網路攻擊制定「營運持續計畫（BCP）」的比例僅29.4%，牙科診所更低至14%，遠落後於已達90%的藥局。此外，診所在「設備清冊管理」與「員工資安培訓」等基礎措施上也顯著落後",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
+        "link": "https://www.ithome.com.tw/news/181397",
+        "pubDate": "2026-12-16 17:11",
+        "description": "本週Oracle發布12月關鍵安全修補更新（CSPU），針對旗下產品家族共發布305個修補程式，修補281個漏洞，其中36個屬於重大等級",
+        "source": "iThome資安"
+      },
+      {
+        "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項資安防護要求",
+        "link": "https://www.ithome.com.tw/news/181395",
+        "pubDate": "2026-12-16 17:00",
+        "description": "臺灣期貨交易所於12月10日公布期貨商資安管理規範的三項修訂重點，包括明定應用系統須在伺服器端進行使用者輸入資料的安全檢查、定期檢視異地備援系統清單，以及禁止交易相關網路直接連線的設備使用危害國家資通安全的產品，並要求各期貨商配合修正內部控制制度，提報董事會審議通過",
+        "source": "iThome資安"
+      },
+      {
+        "title": "16個Open VSX惡意延伸套件假冒Solidity工具，利用以太坊智慧合約散布木馬",
+        "link": "https://www.ithome.com.tw/news/181389",
+        "pubDate": "2026-12-16 16:56",
+        "description": "16個假冒Solidity開發工具的Open VSX惡意延伸套件，累積逾20萬次疑似灌水的安裝紀錄，其中Windows版利用以太坊智慧合約取得下載網址，並將藏於圖片中的木馬載入記憶體執行",
+        "source": "iThome資安"
+      },
+      {
+        "title": "瑞士ERP大廠及州政府IT服務商接連遭AI輔助網攻",
+        "link": "https://www.ithome.com.tw/news/181377",
+        "pubDate": "2026-12-16 16:26",
+        "description": "瑞士近日接連有兩家大型IT業者揭露遭遇AI輔助網路攻擊，其中，ERP軟體大廠Abacus遭受勒索軟體攻擊，部分資料遭竊，州政府IT服務商Bedag則緊急將部分政府行政系統下線，兩起事件均造成資訊服務中斷",
+        "source": "iThome資安"
+      },
+      {
+        "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",
+        "link": "https://www.ithome.com.tw/news/181390",
+        "pubDate": "2026-12-16 16:20",
+        "description": "新加坡政府停車服務Parking.sg的內部管理系統因登入機制設定錯誤及API授權檢查缺失，導致近4.8萬筆停車紀錄外洩，負責該服務的Open Government Products（OGP）在技術調查報告中，將AI滲透測試工具ARTEX列為攻擊者使用的工具。為因應AI攻擊，OGP預告將全面導入AI滲透測試，並力求在數小時內完成漏洞修補",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Oracle修補資料庫重大漏洞Oracle24Shell，影響24年前至今的所有版本",
+        "link": "https://www.ithome.com.tw/news/181391",
+        "pubDate": "2026-12-16 15:51",
+        "description": "資安公司Xint揭露Oracle資料庫存在長達24年的遠端程式碼執行漏洞Oracle24Shell（CVE-2026-127507），源自Oracle XML DB（XDB）處理HTTP Authorization標頭時的整數下溢問題，攻擊者只要傳送特製請求，就可能在資料庫主機以作業系統帳號執行命令",
+        "source": "iThome資安"
+      },
       {
         "title": "法國巴黎Bizet醫院疑遭勒索軟體攻擊，約150臺手術被迫取消，院方啟動紙本替代作業",
         "link": "https://www.ithome.com.tw/news/181385",
         "pubDate": "2026-12-16 15:08",
         "description": "法國Hexagone Santé Paris醫療集團旗下Bizet醫院近日遭駭，儘管醫療及手術設備均未受到影響，卻因醫護人員無法使用醫療軟體及存取醫療資料，導致約150臺手術被迫取消，目前院方已採取紙本等替代作業程序，逐步恢復醫療服務。另據法國當地媒體向院方取得的消息，攻擊者曾提出勒索要求",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+        "link": "https://www.ithome.com.tw/news/181387",
+        "pubDate": "2026-12-16 14:56",
+        "description": "資安公司ESET揭露會自我擴散的蠕蟲程式NemesIIS Autohunt，此惡意程式會試圖利用重大漏洞NemesIIS（CVE-2026-142748）入侵IIS與ASP.NET伺服器，攻擊範圍涵蓋超過100個國家，其中臺灣是主要目標之一",
         "source": "iThome資安"
       },
       {
@@ -45,98 +108,63 @@
         "source": "iThome資安"
       },
       {
-        "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
-        "link": "https://www.ithome.com.tw/news/181374",
-        "pubDate": "2026-12-16 12:13",
-        "description": "資安公司Defused Cyber揭露疑似AI代理利用Citrix NetScaler重大漏洞CVE-2026-141110攻擊活動，攻擊者利用公開的概念驗證（PoC）程式，在約6小時內執行網路偵察、竊取組態資料、測試對外連線，甚至建立監聽Shell及竄改系統",
-        "source": "iThome資安"
-      },
-      {
-        "title": "包含NASA在內的多個政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
-        "link": "https://www.ithome.com.tw/news/181373",
-        "pubDate": "2026-12-16 12:13",
-        "description": "攻擊者疑似運用ARTEX AI代理框架，不到13小時便透過NemesIIS漏洞在81臺美國政府伺服器植入Web Shell後門",
-        "source": "iThome資安"
-      },
-      {
-        "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
-        "link": "https://www.ithome.com.tw/news/181369",
-        "pubDate": "2026-12-16 11:47",
-        "description": "台灣國際造船（2208）的API網站遭到攻擊，該公司SOC資安監控系統偵測到網站服務出現未經授權存取情形。資安單位隨即暫停網站對外連線，啟動防禦機制並檢視系統程式，初步評估此事件對營運及財務沒有重大影響",
-        "source": "iThome資安"
-      },
-      {
-        "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
-        "link": "https://www.ithome.com.tw/news/181363",
-        "pubDate": "2026-12-16 11:43",
-        "description": "盧森堡政府於12月15日揭露NemesIIS漏洞攻擊事件對該國政府機關造成的影響，駭客在微軟公布這項重大資安漏洞的隔天，便成功入侵該國社會保障主管機關的對外伺服器，並以此為跳板擴大入侵範圍，甚至滲透政府內部資訊網路。目前相關單位仍在進行調查，尚未說明是否有資料外洩的情形",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Google更新Chrome 159，修補236個漏洞",
-        "link": "https://www.ithome.com.tw/news/181367",
-        "pubDate": "2026-12-16 11:34",
-        "description": "Google釋出穩定版Chrome 159.0.8154.107與159.0.8154.108更新，修補236個漏洞，其中22個列為重大等級，涵蓋Tint、Dawn、Network及瀏覽器多項核心元件，包含記憶體釋放後再存取使用（Use After Free）及緩衝區溢位等問題",
-        "source": "iThome資安"
-      },
-      {
-        "title": "FBI揭自動化網攻的應變與防禦措施，Countershift倡議率先發布兩份指引",
-        "link": "https://www.ithome.com.tw/news/181356",
-        "pubDate": "2026-12-16 11:26",
-        "description": "因應自動化攻擊使企業可用於應變的時間大幅縮短，FBI透過Countershift資安倡議率先發布兩份實務指引，建議企業預先明訂可自動執行及無須等待核准的防禦措施，並透過縮減對外攻擊面、限制單一帳號操作及系統可存取的資源，在資安人員介入前減緩攻擊。此外，FBI也提供具體測試方法，協助企業驗證防護成效",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Apple發布iOS與iPadOS 27.3版，修補137個漏洞",
-        "link": "https://www.ithome.com.tw/news/181365",
-        "pubDate": "2026-12-16 11:23",
-        "description": "WebKit、Kernel與多媒體元件為本次修補大宗，Apple同時修補可能讓App取得root權限及記錄其他App按鍵輸入的問題",
-        "source": "iThome資安"
-      },
-      {
-        "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
-        "link": "https://www.ithome.com.tw/news/181359",
-        "pubDate": "2026-12-16 11:20",
-        "description": "面對AI自動化攻擊、機器身分憑證遭竊、軟體供應鏈攻擊等威脅，美國FBI提出六大資安防禦策略，除了強化企業的資安防護及事件應變能力，也著重於遭遇網路攻擊期間如何維持必要服務運作，並規畫在90天內陸續發布相關實務指引。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
-        "link": "https://www.ithome.com.tw/news/181361",
-        "pubDate": "2026-12-16 10:25",
-        "description": "資安公司ESET揭露會自我擴散的蠕蟲程式NemesIIS Autohunt，此惡意程式會試圖利用重大漏洞NemesIIS（CVE-2026-142748）入侵IIS與ASP.NET伺服器，攻擊範圍涵蓋超過100個國家，其中臺灣是主要目標之一",
-        "source": "iThome資安"
-      },
-      {
-        "title": "微軟強化裝置端AI影像處理技術，可改善遊戲串流、手震影片畫質；VSR API首度支援GPU",
-        "link": "https://www.ithome.com.tw/news/181368",
-        "pubDate": "2026-12-16  11:12:05",
-        "description": "本週微軟宣布擴展Windows PC端串流影像AI強化技術，增加應用情境到文字、遊戲串流和手震的相機影片，VSR API並且首度支援GPU。",
+        "title": "【金融業AI轉型】「AI就是IT，IT就是AI」，玉山金控要打造企業級AI基礎架構",
+        "link": "https://www.ithome.com.tw/news/181404",
+        "pubDate": "2026-12-16  08:12:44",
+        "description": "「AI不異資訊，資訊不異AI；AI就是資訊，資訊就是AI。」玉山金控董事長黃男州引用《心經》的句型，來形容玉山對於AI與IT關係的新觀點。他指出，現在已經很難再將IT專案與AI專案分開來看，AI就像是人體的大腦及五官，資訊則是神經系統，兩者沒有相互連結，就無法真正做好一件事。\n這個觀點也將牽動玉山集團的組織發展和AI戰略。黃男州指出，當員工逐漸具備AI能力，下一步要思考的是組織是否做好了準備，以及如何融合資訊部門與AI部門，為金控及旗下子公司打造IT與AI整合的環境。「用科技讓玉山裝上翅膀，跑得",
         "source": "iThome"
       },
       {
-        "title": "atNorth研議利用資料中心廢熱捕捉二氧化碳，試驗設施估每年可捕捉130公噸",
-        "link": "https://www.ithome.com.tw/news/181384",
-        "pubDate": "2026-12-16  02:12:58",
-        "description": "北歐資料中心業者atNorth宣布，將與南丹麥大學（SDU）、工程顧問業者Søren Jensen Engineering及能源技術業者Solar A/S合作，研究利用資料中心運作產生的廢熱，直接從大氣中捕捉二氧化碳的可行性，並評估在丹麥興建中的DEN02資料中心建置試驗設施。根據初步評估，該試驗設施每年有望從大氣中捕捉約130公噸二氧化碳。",
+        "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+        "link": "https://www.ithome.com.tw/news/181402",
+        "pubDate": "2026-12-16  06:12:36",
+        "description": "隨著AI代理人（AI Agent）逐漸具備代表民眾及企業執行任務的能力，政府數位服務也將面臨如何辨識及驗證AI代理人身分的問題。歐洲互通性委員會（Interoperable Europe Board）日前公布第五次會議成果，除了認可新版歐洲互通性框架（European Interoperability Framework，EIF），也提出公部門大規模導入AI的發展方向，包括讓政府數位服務做好迎接AI代理人的準備，以及研議建立歐洲共通的AI代理人身分驗證機制。",
         "source": "iThome"
       },
       {
-        "title": "因應企業AI代理規模化需求，Nutanix明年策略瞄準CIO三大挑戰",
-        "link": "https://www.ithome.com.tw/news/181388",
-        "pubDate": "2026-12-16  02:12:20",
-        "description": "今年不少IT廠商紛紛將產品布局瞄準AI代理規模化的需求，Nutanix也從今年開始力推代理式AI的全端平臺，將運算、儲存、網路和AI服務整合到單一架構中。日前，Nutanix全球解決方案業務資深副總Ajay Aggarwal也來臺介紹最新AI產品戰略。\n他指出，企業部署的AI代理要規模化，會面臨三大挑戰，包括使用情境的定義、快速部署基礎架構的能力，以及資料主權，這也是Nutanix明年產品發展策略的重點。",
+        "title": "南韓推出免費全民AI服務，導入AI代理人協助民眾辦理政府業務",
+        "link": "https://www.ithome.com.tw/news/181394",
+        "pubDate": "2026-12-16  05:12:34",
+        "description": "南韓政府於12月15日推出「全民AI」（AI for All）服務，透過政府提供資源、民間業者開發及營運的方式，讓民眾免費使用AI服務。除了提供一般生成式AI問答功能，部分服務還導入AI代理人（AI Agent），介接政府及民間資訊系統，協助民眾申請政府證明文件、查詢適用的社會福利、預約公共設施及預訂火車票等，並透過電話、簡訊、通訊軟體及電視等既有管道提供服務，降低民眾使用AI的門檻。",
         "source": "iThome"
       },
       {
-        "title": "GitHub推出Noodles協作工作空間，讓開發者與AI代理人共享開發脈絡",
-        "link": "https://www.ithome.com.tw/news/181370",
-        "pubDate": "2026-12-16  02:12:07",
-        "description": "GitHub推出協作工作空間GitHub Noodles，讓開發者與AI程式開發代理人共享專案需求、技術決策、設計原型及工作清單，並將開發計畫與後續的程式碼實作建立關聯。目前Noodles採邀請制開放技術預覽。",
+        "title": "Google推出多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
+        "link": "https://www.ithome.com.tw/news/181393",
+        "pubDate": "2026-12-16  05:12:29",
+        "description": "Google推出第二代決策模型Gemini Decision 2，強化多模態資料判斷及多步驟推理能力，改善AI代理人選擇工具及分流任務的表現。根據Google公布的數據，新版模型在Artificial Analysis決策指數評測中取得79分，較前一代提高13分，與Fastino的GLiDE v1.3同為榜上最高分，API端到端延遲也降為120至170毫秒。",
+        "source": "iThome"
+      },
+      {
+        "title": "數發部揭露我國智慧政府五年計畫，AI應用將從客服延伸至申辦引導、主動服務",
+        "link": "https://www.ithome.com.tw/news/181400",
+        "pubDate": "2026-12-16  05:12:05",
+        "description": "數位發展部今天（12/16）公布下一階段政府數位轉型方向，將與16個部會共同推動2026年至2030年的「智慧政府數位化精進發展計畫」，在既有的政府服務線上化及跨機關資料串接基礎上，進一步將AI導入政府對外服務及內部行政作業。其中，對外服務將從自然語言問答的智慧客服，延伸至協助民眾完成申辦程序的智慧櫃檯，以及提供個人化通知及主動提醒的智慧秘書。",
         "source": "iThome"
       }
     ],
     "cn_tech": [
+      {
+        "title": "讓 AI 成為高效協作團隊一份子，Atlassian 拆解企業 AI 規模化三大決策關鍵",
+        "link": "https://techorange.com/2026/12/16/atlassian-ai-teamwork-graph/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 16 Dec 2026 18:25:08 +0800",
+        "description": "麥肯錫（McKinsey）2026 年 AI 現況調查顯示，八成受訪者認為 AI 提升了個人生產力，但僅 37% 表示 AI 對企業整體獲利（EBIT）有正面貢獻。全球企業軟體公司 Atlassian 在《State of Teams 2026》調查中也指出，僅 6% 的高階主管看見全組織層級的 AI 投資報酬率；同時有 87% 的知識工作者表示因忙於執行工作而缺乏時間進行團隊協調。當員工各自使用不同的 AI 工具，效率停留在個人層級，跨部門協作與核心流程未必隨之改善。 Atlassian 是軟",
+        "source": "TechOrange"
+      },
+      {
+        "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省",
+        "link": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 16 Dec 2026 16:58:24 +0800",
+        "description": "NVIDIA 於美國時間 12 月 15 日宣布推出旗下首款「決策模型」（Decision Model）Nemotron 3.5 Decision。這款以 Mistral 為基礎的開放模型參數規模約 85 億（8.5 B），不生成任何文字，而是針對開發者給定的選項直接輸出機率，讓 AI 代理在執行路由、資安檢查與工具呼叫等大量例行判斷時，能兼顧高效率與準確度。 根據 NVIDIA 官方技術部落格發佈內容，AI 代理在執行任務的每一步都伴隨許多小型判斷，例如該使用哪項工具、動作執行前是否符合資安規",
+        "source": "TechOrange"
+      },
+      {
+        "title": "芬蘭總統在 G20 示警半年內恐有 AI 災難，稱失控 AI 代理「一定」牽涉其中",
+        "link": "https://techorange.com/2026/12/16/g20-stubb-ai-catastrophe-warning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 16 Dec 2026 15:31:33 +0800",
+        "description": "美國時間 12/14，G20 領袖峰會在美國總統川普位於邁阿密地區的高爾夫球場開幕。根據芬蘭公共廣播《Yle》報導，芬蘭總統史塔布（Alexander Stubb）應川普邀請出席並發言，是在任芬蘭總統第二次參加 G20 峰會。他在首場會議上對各國領袖表示：「我預測未來 6 個月內，我們會遇上某種形式的 AI 災難。」並點名失控的 AI 代理（AI agents）與不受控的前沿模型（frontier models）。 政治新聞媒體《POLITICO》分析，英國、德國領袖當天同樣對 AI 風險發出警",
+        "source": "TechOrange"
+      },
       {
         "title": "資安大廠也遭 NemesIIS 入侵：趨勢科技修補時發現合作夥伴入口網站帳密外洩",
         "link": "https://techorange.com/2026/12/16/trend-micro-nemesiis-partner-portal-breach/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -220,30 +248,72 @@
         "pubDate": "Tue, 15 Dec 2026 17:24:25 +0800",
         "description": "隨著企業逐步在營運中導入 AI 代理（AI agents），這些代理擁有的身分與權限，正成為攻擊者鎖定的新目標。Fortinet 今（15）日舉辦媒體分享會，發布《2027全球資安威脅預測》（Cybersecurity Predictions for 2027）。報告探討 AI 代理、網路犯罪服務，以及針對受信任存取權限（trusted access）的攻擊，將如何改變未來一年的全球資安態勢。 報告預期，未來 12 至 18 個月，攻擊者會更頻繁地鎖定 AI 代理，利用它們的合法權限取得機敏資料",
         "source": "TechOrange"
-      },
-      {
-        "title": "SIRAYA 攜手 Dify、Arize AI、TiDB、RisingWave，拆解 AI Agent 從 POC 到量產的關鍵",
-        "link": "https://techorange.com/2026/12/15/siraya-dify-arize-tidb-risingwave-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 15 Dec 2026 15:11:23 +0800",
-        "description": "五大國際 AI 大廠解密 AI Agent 應用：從 Workflow、AI 控制層到即時資料層 日前新加坡 AI 公司 SIRAYA 以 AI Agent 為主題，邀請四大國際 AI 公司 Dify、Arize AI、TiDB、RisingWave，舉辦「AI Agent 從 0 到 100 的量產實戰」技術研討會，共同拆解 POC 後最容易卡關的成本、品質與資料三道關卡。 Dify：Agentic Workflow 上線三條件，可預期、可稽核、AI 與資料自主 Dify Regional M",
-        "source": "TechOrange"
-      },
-      {
-        "title": "從交易監控到主動式金融防詐，CloudMile 萬里雲運用 GCP Agentic Data Cloud 打造智能詐欺偵測平台",
-        "link": "https://techorange.com/2026/12/15/cloudmile-gcp-agentic-data-cloud/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 15 Dec 2026 14:30:00 +0800",
-        "description": "隨著金融服務數位化，詐欺手法與資安攻擊逐漸朝向跨平台、跨機構及系統層級發展。從人頭帳戶、跨行資金移轉，到網路銀行系統遭入侵、企業內部工具遭濫用，金融機構面臨的風險已超越單一交易監控系統所能涵蓋的範圍。如何即時整合不同來源的資料、辨識異常行為，並在符合安全治理要求的前提下加速調查與處置，已成為金融資安的重要議題。 為此，CloudMile 萬里雲運用 GCP Agentic Data Cloud 與 Gemini Enterprise Agent Platform，打造 AEGIS 智能詐欺偵測平",
-        "source": "TechOrange"
-      },
-      {
-        "title": "Google 七個月三度改版 Gemini 代理，以 Gmail 生態迎戰 Muse、Dots",
-        "link": "https://techorange.com/2026/12/15/google-gemini-agent-redesign-muse-dots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 15 Dec 2026 13:40:43 +0800",
-        "description": "Google 於 12/15 凌晨改版 Gemini app，新增「Agent」分頁，把日常提問與交辦的任務收進同一個持續進行的對話，並主動提醒行程衝突、未繳帳單等事項，即日起在美國、加拿大、澳洲與南韓免費陸續開放。這是 Google 七個月內第三次調整消費者 AI 代理（AI agent，能自主替使用者執行任務的 AI）。根據《Wired》報導，改版後的 Gemini 運作起來更像主動型助理，和 Meta 的 Muse 如出一轍。 如今 Google、Meta、OpenAI 的個人代理，都能在",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+        "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "pubDate": "Wed, 16 Dec 2026 22:30:55 +0530",
+        "description": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe age",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+        "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "pubDate": "Wed, 16 Dec 2026 22:26:17 +0530",
+        "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue h",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+        "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+        "pubDate": "Wed, 16 Dec 2026 20:46:11 +0530",
+        "description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian or",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "pubDate": "Wed, 16 Dec 2026 18:24:08 +0530",
+        "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds th",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Rebuild the planet",
+        "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "pubDate": "Wed, 16 Dec 2026 17:16:04 +0530",
+        "description": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "pubDate": "Wed, 16 Dec 2026 16:54:34 +0530",
+        "description": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-1510",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "pubDate": "Wed, 16 Dec 2026 15:54:02 +0530",
+        "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+        "pubDate": "Wed, 16 Dec 2026 13:15:05 -0500",
+        "description": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "pubDate": "Wed, 16 Dec 2026 12:44:09 +0530",
+        "description": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccordin",
+        "source": "TheHackerNews"
+      },
       {
         "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
         "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
@@ -252,11 +322,60 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+        "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+        "pubDate": "Wed, 16 Dec 2026 11:46:07 -0500",
+        "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
         "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
         "pubDate": "Wed, 16 Dec 2026 11:16:48 +0530",
         "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitati",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "pubDate": "Wed, 16 Dec 2026 10:28:51 -0500",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [.",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "pubDate": "Wed, 16 Dec 2026 10:00:10 -0500",
+        "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+        "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+        "pubDate": "Wed, 16 Dec 2026 08:01:09 -0500",
+        "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Microsoft fixes Windows Hello issues caused by December updates",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+        "pubDate": "Wed, 16 Dec 2026 05:54:04 -0500",
+        "description": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "pubDate": "Wed, 16 Dec 2026 04:34:00 -0500",
+        "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "pubDate": "Wed, 16 Dec 2026 03:29:14 -0500",
+        "description": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Insurance giant MetLife discloses breach of groups benefits portals",
@@ -271,121 +390,72 @@
         "pubDate": "Tue, 15 Dec 2026 21:52:43 +0530",
         "description": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks i",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-        "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-        "pubDate": "Tue, 15 Dec 2026 21:40:25 +0530",
-        "description": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys held about 102.83 BTC in August, and each key",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-        "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-        "pubDate": "Tue, 15 Dec 2026 19:57:17 +0530",
-        "description": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features t",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-        "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-        "pubDate": "Tue, 15 Dec 2026 18:10:00 +0530",
-        "description": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened aft",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-        "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-        "pubDate": "Tue, 15 Dec 2026 18:05:00 +0530",
-        "description": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an un",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-        "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-        "pubDate": "Tue, 15 Dec 2026 16:30:00 +0530",
-        "description": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-        "pubDate": "Tue, 15 Dec 2026 15:53:52 -0500",
-        "description": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-        "pubDate": "Tue, 15 Dec 2026 15:00:03 -0500",
-        "description": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-        "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-        "pubDate": "Tue, 15 Dec 2026 14:57:30 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also kno",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-        "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-        "pubDate": "Tue, 15 Dec 2026 14:16:42 +0530",
-        "description": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diagnosti",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-        "pubDate": "Tue, 15 Dec 2026 11:18:25 -0500",
-        "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Trend Micro discloses data breach after NemesIIS attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-        "pubDate": "Tue, 15 Dec 2026 11:00:30 -0500",
-        "description": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Cloud security: Credentials can be rotated, but trust can't",
-        "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-        "pubDate": "Tue, 15 Dec 2026 10:01:11 -0500",
-        "description": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, rest",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Woolworths reports $180 million sales loss after cyberattacks",
-        "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-        "pubDate": "Tue, 15 Dec 2026 06:14:19 -0500",
-        "description": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-        "pubDate": "Tue, 15 Dec 2026 04:54:27 -0500",
-        "description": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-        "pubDate": "Tue, 15 Dec 2026 03:55:30 -0500",
-        "description": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-        "pubDate": "Tue, 15 Dec 2026 03:47:51 -0500",
-        "description": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
+      {
+        "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+        "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+        "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
+        "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "pubDate": "Wed, 16 Dec 2026 17:39:53 +0000",
+        "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+        "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+        "pubDate": "Wed, 16 Dec 2026 17:17:57 +0000",
+        "description": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+        "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+        "pubDate": "Wed, 16 Dec 2026 16:03:47 +0000",
+        "description": "That can fund a lot of nuclear weapons.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+        "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "pubDate": "Wed, 16 Dec 2026 15:54:58 +0000",
+        "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+        "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+        "pubDate": "Wed, 16 Dec 2026 15:43:42 +0000",
+        "description": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+        "pubDate": "Wed, 16 Dec 2026 15:34:04 +0000",
+        "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Orange Collective has a new playbook for AI-native venture capital",
+        "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+        "pubDate": "Wed, 16 Dec 2026 15:15:05 +0000",
+        "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+        "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+        "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "source": "TechCrunch"
+      },
       {
         "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
         "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
@@ -429,101 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-        "pubDate": "Tue, 15 Dec 2026 21:34:10 +0000",
-        "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "A new kind of cyberattack is targeting coding agents",
-        "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-        "pubDate": "Tue, 15 Dec 2026 20:49:47 +0000",
-        "description": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Will a cuter robot get physical AI into homes faster?",
-        "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-        "pubDate": "Tue, 15 Dec 2026 20:28:45 +0000",
-        "description": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "AI agents are running into a busywork problem",
-        "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-        "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
-        "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-        "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-        "pubDate": "Tue, 15 Dec 2026 18:55:14 +0000",
-        "description": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-        "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-        "pubDate": "Tue, 15 Dec 2026 18:44:04 +0000",
-        "description": "The fund will value Stripe at $159 billion.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-        "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-        "pubDate": "Tue, 15 Dec 2026 17:25:56 +0000",
-        "description": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-        "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-        "pubDate": "Tue, 15 Dec 2026 16:50:53 +0000",
-        "description": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-        "pubDate": "Tue, 15 Dec 2026 16:07:47 +0000",
-        "description": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Sky blue is the future of LG’s RGB LED TVs",
-        "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-        "pubDate": "2026-12-15T20:00:00-05:00",
-        "description": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LED",
+        "title": "I tested several cases for the Switch 2 and these are the best",
+        "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+        "pubDate": "2026-12-16T13:31:40-05:00",
+        "description": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratch",
         "source": "TheVerge"
       },
       {
-        "title": "Gemini’s computer use is now free on Mac",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-        "pubDate": "2026-12-15T16:45:14-05:00",
-        "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "pubDate": "2026-12-16T13:30:00-05:00",
+        "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something y",
         "source": "TheVerge"
       },
       {
-        "title": "The New York Times reaches AI licensing deal with Google",
-        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-        "pubDate": "2026-12-15T16:09:49-05:00",
-        "description": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across ",
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "pubDate": "2026-12-16T13:20:59-05:00",
+        "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post ",
         "source": "TheVerge"
       },
       {
-        "title": "Skylight’s latest smart calendars have returned to their best price of the year",
-        "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
-        "pubDate": "2026-12-15T15:30:00-05:00",
-        "description": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off)",
+        "title": "Even Apple can’t make ‘health age’ a good idea",
+        "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+        "pubDate": "2026-12-16T13:00:00-05:00",
+        "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a spe",
         "source": "TheVerge"
       },
       {
-        "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-        "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-        "pubDate": "2026-12-15T14:33:05-05:00",
-        "description": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of th",
+        "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+        "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+        "pubDate": "2026-12-16T12:26:06-05:00",
+        "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and ",
         "source": "TheVerge"
       }
     ],
