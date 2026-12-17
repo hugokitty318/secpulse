@@ -1,7 +1,28 @@
 {
-  "ts": "2026-12-16T18:53:37.086505Z",
+  "ts": "2026-12-17T00:54:02.688755Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+        "link": "https://www.ithome.com.tw/news/181364",
+        "pubDate": "2026-12-17 08:00",
+        "description": "攻擊者濫用Microsoft 365郵件驗證漏洞，冒用101個知名品牌寄送釣魚郵件，即使企業已正確部署郵件驗證機制，這些偽造郵件仍能通過驗證。微軟已部署緊急緩解措施，企業無須自行修補，但應檢視郵件驗證設定，並確認是否有異常的郵件寄送來源",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
+        "link": "https://www.ithome.com.tw/news/181329",
+        "pubDate": "2026-12-17 08:00",
+        "description": "SentinelOne預測，2027年AI代理不僅將成為駭客發動網路攻擊的常用工具，本身也將成為駭客覬覦的目標。隨著AI降低漏洞研究及利用的技術門檻，老舊系統面臨的威脅將進一步加劇，駭客也將更常利用程式開發工具及AI代理的組態檔案散布軟體供應鏈蠕蟲。企業在導入AI及自動化機制之際，更須重視威脅情報的可信度，並避免因過度追求效率而削弱營運復原能力",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
+        "link": "https://www.ithome.com.tw/news/181262",
+        "pubDate": "2026-12-17 08:00",
+        "description": "專注發展AI漏洞管理與自主修補技術的Cogent，繼推出攻擊路徑分析功能及提出AI資安防禦工廠的運作模式後，宣布併購Specular，計畫從外部攻擊者的角度評估企業資安弱點，做為安排修補優先順序的依據",
+        "source": "iThome資安"
+      },
       {
         "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
         "link": "https://www.ithome.com.tw/news/181401",
@@ -84,27 +105,6 @@
         "link": "https://www.ithome.com.tw/news/181383",
         "pubDate": "2026-12-16 14:27",
         "description": "美國網路安全與基礎設施安全局（CISA）指出，他們掌握VMware vCenter與OnlyOffice Workspace重大漏洞遭積極利用的證據，將其加入已知遭利用漏洞名單（KEV），聯邦民事行政部門（FCEB）機關需緊急在3天內完成修補",
-        "source": "iThome資安"
-      },
-      {
-        "title": "蘋果遲未修補，研究人員公開iOS沙箱逃逸零時差漏洞",
-        "link": "https://www.ithome.com.tw/news/181381",
-        "pubDate": "2026-12-16 14:05",
-        "description": "向蘋果通報漏洞近5個月仍未獲修補，不滿蘋果漏洞處理效率及獎勵制度，資安研究人員lostfnm決定公開名為hotd0g的iOS沙箱逃逸零時差漏洞鏈",
-        "source": "iThome資安"
-      },
-      {
-        "title": "逾30款S3相容儲存產品存在PickBucket漏洞，上傳連結恐遭濫用竊取私有檔案",
-        "link": "https://www.ithome.com.tw/news/181375",
-        "pubDate": "2026-12-16 13:05",
-        "description": "Act Security揭露攻擊者可竄改S3上傳請求，利用CopyObject操作複製原本無權存取的檔案，已有十多個產品與專案完成修補",
-        "source": "iThome資安"
-      },
-      {
-        "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
-        "link": "https://www.ithome.com.tw/news/181371",
-        "pubDate": "2026-12-16 12:27",
-        "description": "資安大廠趨勢科技證實遭遇微軟重大資安漏洞NemesIIS攻擊，該公司說明，儘管已針對集團內部逾5萬臺可能受影響的資產立即採取防禦措施，仍有1臺IIS伺服器發生資料外洩，涉及合作夥伴入口網站的使用者個資及登入密碼。臺灣趨勢科技確認受害伺服器位於日本，但外洩規模及是否波及臺灣等地仍待釐清。",
         "source": "iThome資安"
       },
       {
@@ -236,17 +236,17 @@
         "source": "TechOrange"
       },
       {
-        "title": "打造 AI 機器人「小腦」──新代科技以 CNC 運動控制加速 Physical AI 落地",
-        "link": "https://techorange.com/2026/12/15/syntec-ai-robot-motion-control/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 15 Dec 2026 17:45:50 +0800",
-        "description": "AI 機器人看得懂環境、能判斷下一個步驟，動作卻未必精準穩定，補上這段落差的正是機器人「小腦」──運動控制。新代科技機器人產品部產品經理黃群凱日前於 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中，解析如何將累積多年的 CNC 運動控制技術延伸至機器人控制與產線整合，為 Physical AI 在智慧工廠的應用奠定基礎。 近年半導體設備、AI 水冷散熱零組件與人形機器人等帶動精密加工需求成長，「這些老闆有訂單、也有預算買設備",
+        "title": "工廠沒有時間陪機器人試錯，和椿打造 250 坪數據採集中心、聯手安格與晶翔",
+        "link": "https://techorange.com/2026/12/17/aurotek-robotics-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 17 Dec 2026 06:00:00 +0800",
+        "description": "隨著實體 AI（Physical AI）發展，企業已有越來越多機器人硬體可供選擇，但買得到機器人，不代表能讓它直接上工。尤其台灣製造業的工件、作業環境及產線流程各異，機器人仍須透過場域資料採集、模型訓練與驗證，才能適應實際工作需求，也帶動新的產業商機。 自動化業者和椿科技於 12/16 宣布完成建置 250 坪機器人數據採集中心，並即日起展開試營運，同時與神盾集團旗下 IC 設計公司安格科技、慣性感測技術業者晶翔機電簽署合作備忘錄（MOU），整合三種資料採集技術，布局機器人訓練與部署市場。 工廠",
         "source": "TechOrange"
       },
       {
-        "title": "AI 代理成駭客新目標，Fortinet：2027 攻防核心在「身分」，企業應先盤點 AI 權限",
-        "link": "https://techorange.com/2026/12/15/ai-agents-become-new-hacker-targets/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 15 Dec 2026 17:24:25 +0800",
-        "description": "隨著企業逐步在營運中導入 AI 代理（AI agents），這些代理擁有的身分與權限，正成為攻擊者鎖定的新目標。Fortinet 今（15）日舉辦媒體分享會，發布《2027全球資安威脅預測》（Cybersecurity Predictions for 2027）。報告探討 AI 代理、網路犯罪服務，以及針對受信任存取權限（trusted access）的攻擊，將如何改變未來一年的全球資安態勢。 報告預期，未來 12 至 18 個月，攻擊者會更頻繁地鎖定 AI 代理，利用它們的合法權限取得機敏資料",
+        "title": "【科技早餐】NVIDIA 傳給亞馬遜最長一年晶片付款期！Tesla 輔助駕駛獲歐盟支持",
+        "link": "https://techorange.com/2026/12/17/nvidia-amazon-chip-payment-tesla-eu-approval/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 17 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊NVIDIA 傳給亞馬遜最長一年晶片付款期，AI 基建資金壓力浮現 《Financial Times》12 月 15 日引述知情人士報導，NVIDIA 今年稍早與亞馬遜簽署合約，提供最長 364 天的付款期限，涉及價值數百億美元的先進 AI 晶片；Meta 在另一筆交易中據報也取得 90 天的付款期限。相關企業尚未證實個別交易細節，但 NVIDIA 在截至今年 7 月的季度申報文件中已揭露，為協助興建大型資料中心，向部分具投資級信用評等的客戶提",
         "source": "TechOrange"
       }
     ],
@@ -276,8 +276,15 @@
         "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
         "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
         "pubDate": "Wed, 16 Dec 2026 18:24:08 +0530",
-        "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds th",
+        "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "pubDate": "Wed, 16 Dec 2026 17:32:21 -0500",
+        "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Rebuild the planet",
@@ -294,11 +301,39 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Hostelworld data breach exposes guest bookings, contact details",
+        "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "pubDate": "Wed, 16 Dec 2026 16:37:40 -0500",
+        "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
         "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
         "pubDate": "Wed, 16 Dec 2026 15:54:02 +0530",
         "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a ",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Resy dining reservation service taken offline after security incident",
+        "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "pubDate": "Wed, 16 Dec 2026 15:46:03 -0500",
+        "description": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "pubDate": "Wed, 16 Dec 2026 15:42:34 -0500",
+        "description": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "pubDate": "Wed, 16 Dec 2026 14:04:36 -0500",
+        "description": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -355,44 +390,79 @@
         "pubDate": "Wed, 16 Dec 2026 08:01:09 -0500",
         "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "Microsoft fixes Windows Hello issues caused by December updates",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-        "pubDate": "Wed, 16 Dec 2026 05:54:04 -0500",
-        "description": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-        "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-        "pubDate": "Wed, 16 Dec 2026 04:34:00 -0500",
-        "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-        "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-        "pubDate": "Wed, 16 Dec 2026 03:29:14 -0500",
-        "description": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-        "pubDate": "Wed, 16 Dec 2026 02:19:18 -0500",
-        "description": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-        "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-        "pubDate": "Tue, 15 Dec 2026 21:52:43 +0530",
-        "description": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks i",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
+      {
+        "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+        "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+        "pubDate": "Wed, 16 Dec 2026 22:40:04 +0000",
+        "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+        "pubDate": "Wed, 16 Dec 2026 22:30:49 +0000",
+        "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "pubDate": "Wed, 16 Dec 2026 22:01:11 +0000",
+        "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+        "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+        "pubDate": "Wed, 16 Dec 2026 21:51:20 +0000",
+        "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+        "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+        "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+        "pubDate": "Wed, 16 Dec 2026 20:40:08 +0000",
+        "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "pubDate": "Wed, 16 Dec 2026 20:40:00 +0000",
+        "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+        "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+        "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+        "pubDate": "Wed, 16 Dec 2026 20:22:00 +0000",
+        "description": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+        "pubDate": "Wed, 16 Dec 2026 19:13:34 +0000",
+        "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+        "source": "TechCrunch"
+      },
       {
         "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
         "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
@@ -422,115 +492,45 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-        "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-        "pubDate": "Wed, 16 Dec 2026 15:54:58 +0000",
-        "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+        "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
         "source": "TechCrunch"
       },
       {
-        "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-        "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-        "pubDate": "Wed, 16 Dec 2026 15:43:42 +0000",
-        "description": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-        "source": "TechCrunch"
+        "title": "This compact 45W power bank with two built-in cables is down to $30",
+        "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+        "pubDate": "2026-12-16T15:30:00-05:00",
+        "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.",
+        "source": "TheVerge"
       },
       {
-        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-        "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-        "pubDate": "Wed, 16 Dec 2026 15:34:04 +0000",
-        "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-        "source": "TechCrunch"
+        "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+        "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+        "pubDate": "2026-12-16T15:21:56-05:00",
+        "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of it",
+        "source": "TheVerge"
       },
       {
-        "title": "Orange Collective has a new playbook for AI-native venture capital",
-        "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-        "pubDate": "Wed, 16 Dec 2026 15:15:05 +0000",
-        "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-        "source": "TechCrunch"
+        "title": "Alexa is coming to the Amazon Photos app",
+        "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+        "pubDate": "2026-12-16T15:06:29-05:00",
+        "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can a",
+        "source": "TheVerge"
       },
       {
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-        "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-        "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-        "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-        "pubDate": "Wed, 16 Dec 2026 06:45:18 +0000",
-        "description": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-        "pubDate": "Wed, 16 Dec 2026 03:42:00 +0000",
-        "description": "Muse app will be available only on iOS in India at launch",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-        "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-        "pubDate": "Wed, 16 Dec 2026 00:30:00 +0000",
-        "description": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-        "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-        "pubDate": "Wed, 16 Dec 2026 00:28:40 +0000",
-        "description": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-        "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
-        "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-        "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
-        "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "source": "TechCrunch"
+        "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+        "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+        "pubDate": "2026-12-16T14:45:40-05:00",
+        "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over agai",
+        "source": "TheVerge"
       },
       {
         "title": "I tested several cases for the Switch 2 and these are the best",
         "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
         "pubDate": "2026-12-16T13:31:40-05:00",
         "description": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratch",
-        "source": "TheVerge"
-      },
-      {
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-        "pubDate": "2026-12-16T13:30:00-05:00",
-        "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something y",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-        "pubDate": "2026-12-16T13:20:59-05:00",
-        "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post ",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Even Apple can’t make ‘health age’ a good idea",
-        "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-        "pubDate": "2026-12-16T13:00:00-05:00",
-        "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a spe",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-        "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-        "pubDate": "2026-12-16T12:26:06-05:00",
-        "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and ",
         "source": "TheVerge"
       }
     ],
