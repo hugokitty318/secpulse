@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T15:43:09.741351Z",
+  "ts": "2026-12-18T20:29:02.395133Z",
   "tabs": {
     "cn_sec": [
       {
@@ -259,20 +259,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-        "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-        "pubDate": "Thu, 17 Dec 2026 20:19:19 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need f",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-        "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-        "pubDate": "Thu, 17 Dec 2026 19:54:20 +0530",
-        "description": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his ",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Booking.com warns of third-party breach exposing ID verification data",
         "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
         "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500",
@@ -329,18 +315,18 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-        "pubDate": "Thu, 17 Dec 2026 07:21:42 -0500",
-        "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-        "source": "BleepingComputer"
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
+        "description": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader",
+        "source": "TheHackerNews"
       },
       {
-        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-        "pubDate": "Thu, 17 Dec 2026 06:19:46 -0500",
-        "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-        "source": "BleepingComputer"
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
+        "description": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
+        "source": "TheHackerNews"
       },
       {
         "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -369,6 +355,20 @@
         "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
         "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the pro",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
+        "description": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
+        "description": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -404,7 +404,7 @@
         "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
         "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
         "pubDate": "Thu, 17 Dec 2026 22:16:36 +0000",
-        "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
         "source": "TechCrunch"
       },
       {
@@ -425,21 +425,21 @@
         "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
         "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
         "pubDate": "Thu, 17 Dec 2026 20:52:29 +0000",
-        "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "description": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
         "source": "TechCrunch"
       },
       {
         "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
         "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
         "pubDate": "Thu, 17 Dec 2026 19:55:41 +0000",
-        "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+        "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
         "source": "TechCrunch"
       },
       {
-        "title": "Small pipes could be a big business—if Autofac can automate it",
+        "title": "Small pipes could be a big business — if Autofac can automate it",
         "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
         "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
-        "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those ",
+        "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those",
         "source": "TechCrunch"
       },
       {
@@ -450,7 +450,7 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
         "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
         "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
         "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
@@ -464,31 +464,31 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Meta’s Muse wants to be the voice of your app",
-        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-        "pubDate": "Thu, 17 Dec 2026 18:00:31 +0000",
-        "description": "The same model powering Muse's voice interactions is now available to developers.",
+        "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+        "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+        "pubDate": "Fri, 18 Dec 2026 19:29:10 +0000",
+        "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
         "source": "TechCrunch"
       },
       {
-        "title": "Claude will now let you trigger tasks and write emails by voice",
-        "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-        "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
-        "description": "Claude can also now live translate a conversation with another person",
+        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+        "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+        "pubDate": "Fri, 18 Dec 2026 17:04:15 +0000",
+        "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
         "source": "TechCrunch"
       },
       {
-        "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-        "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-        "pubDate": "Thu, 17 Dec 2026 17:42:57 +0000",
-        "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+        "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "source": "TechCrunch"
       },
       {
         "title": "Thinking Machines launches its real-time AI model in limited preview",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
-        "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+        "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
         "source": "TechCrunch"
       },
       {
@@ -497,6 +497,13 @@
         "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
         "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
         "source": "TechCrunch"
+      },
+      {
+        "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+        "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+        "pubDate": "2026-12-18T14:01:12-05:00",
+        "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.",
+        "source": "TheVerge"
       },
       {
         "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
@@ -524,13 +531,6 @@
         "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
         "pubDate": "2026-12-18T09:21:39-05:00",
         "description": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the st",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-        "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-        "pubDate": "2026-12-18T09:18:28-05:00",
-        "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially an",
         "source": "TheVerge"
       }
     ],
