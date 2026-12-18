@@ -1,9 +1,51 @@
 {
-  "ts": "2026-12-18T08:44:34.762988Z",
+  "ts": "2026-12-18T15:43:09.741351Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "Drupal等3個系統的漏洞遭積極利用",
+        "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
+        "link": "https://www.ithome.com.tw/news/181487",
+        "pubDate": "2026-12-18 22:19",
+        "description": "MITRE今年調整CWE Top 25評分方法，除了考量軟體弱點的普遍程度及嚴重性，也將CISA已知遭利用漏洞（KEV）及漏洞利用機率預測評分系統（EPSS）的資料納入計算。在新評分機制下，作業系統命令注入躍升至第2名，多項身分驗證及存取控制相關弱點的排名也大幅提升",
+        "source": "iThome資安"
+      },
+      {
+        "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+        "link": "https://www.ithome.com.tw/news/181485",
+        "pubDate": "2026-12-18 18:55",
+        "description": "臺灣資安情資公司TeamT5追蹤474起攻擊行動，臺灣在樣本中最常遭鎖定。該公司技術長兼首席分析師李庭閣指出，攻擊者借用供應商權限觸及客戶，並利用日常使用的雲端服務傳送惡意程式或接收指令，企業得一併盤點外部連線、內部帳號權限和事件應變流程。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "創泓科技攜手奧義維度搶攻低空安全市場，結合國產偵測技術推出DDaaS無人機偵測即服務",
+        "link": "https://www.ithome.com.tw/news/181481",
+        "pubDate": "2026-12-18 18:51",
+        "description": "國內資安業者積極跨足新興的低空安全防護市場，創泓科技與奧義維度於2026年底宣布展開策略合作，整合奧義維度自主研發的無人機偵測及通訊協定解碼技術，以及創泓科技的AI指揮管制平臺與託管監控服務，預計2027年第一季起共同提供無人機偵測即服務（DDaaS），以訂閱模式降低企業導入門檻，搶攻關鍵基礎設施、高科技園區，乃至於醫院及住宅社區的低空安全防護商機",
+        "source": "iThome資安"
+      },
+      {
+        "title": "密碼管理工具1Password自動填入功能藏漏洞，惡意網頁無須使用者點擊即可推算個資",
+        "link": "https://www.ithome.com.tw/news/181479",
+        "pubDate": "2026-12-18 17:42",
+        "description": "當1Password密碼庫處於解鎖狀態，惡意網頁無須使用者點擊，即可透過自動填入選單的高度變化，推算姓名、電子郵件地址及信用卡號碼的前後各4碼",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞",
+        "link": "https://www.ithome.com.tw/news/181476",
+        "pubDate": "2026-12-18 17:16",
+        "description": "微軟IIS重大漏洞NemesIIS的受害組織陸續浮上檯面，自主AI代理攻擊規模也持續擴大，全球多國政府機關及企業相繼遭駭，臺灣多個產業亦遭鎖定。面對攻擊速度加快，各國政府積極調整資安防禦策略，臺灣已取得四大業者的先進資安AI模型，並將擴大漏洞挖掘作業，美國FBI則提出以機器速度進行防禦的實務指引。此外，台積電揭露AI治理實務、衛福部發布三大醫療資安指引，也是本週值得關注的焦點。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181477",
+        "pubDate": "2026-12-18 15:39",
+        "description": "PHP開發團隊發布關鍵安全更新，其中最引起外界注意的部分，是兩個存在於Apache元件（mod_php）的重大漏洞，原因是引入弱點的程式碼已存在超過20年",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Drupal核心、Barracuda郵件安全閘道與PingAM漏洞遭利用，CISA列入KEV目錄",
         "link": "https://www.ithome.com.tw/news/181471",
         "pubDate": "2026-12-18 14:12",
         "description": "美國網路安全與基礎設施安全局（CISA）警告，Drupal、Barracuda郵件安全閘道、Ping Identity存取管理平臺漏洞遭積極利用，聯邦民事行政部門（FCEB）需在12月20日前完成修補",
@@ -52,13 +94,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
-        "link": "https://www.ithome.com.tw/news/181425",
-        "pubDate": "2026-12-18 08:00",
-        "description": "Cloudflare發布2026年度網路回顧，揭露2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，漏洞利用相關流量占比也增加逾一倍。該公司認為，AI可能加速漏洞發掘與利用程式開發，進一步壓縮企業因應漏洞威脅的時間。此外，Cloudflare也將全面完成後量子密碼學轉型的目標從2029年提前至2027年",
-        "source": "iThome資安"
-      },
-      {
         "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
         "link": "https://www.ithome.com.tw/news/181372",
         "pubDate": "2026-12-18 08:00",
@@ -66,38 +101,38 @@
         "source": "iThome資安"
       },
       {
-        "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
-        "link": "https://www.ithome.com.tw/news/181405",
+        "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+        "link": "https://www.ithome.com.tw/news/181425",
         "pubDate": "2026-12-18 08:00",
-        "description": "Accenture發布2026年資安現況報告，高達95%的受訪大型企業已部署進階AI，卻僅有一成已建立完善的安全措施，足以保護AI應用並防範AI驅動的網路攻擊。此外，已有96%的企業觀察到AI驅動的網路攻擊增加，但僅有15%的企業已透過測試，確認遭遇資安事件時能有效控制營運中斷並恢復營運",
+        "description": "Cloudflare發布2026年度網路回顧，揭露2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，漏洞利用相關流量占比也增加逾一倍。該公司認為，AI可能加速漏洞發掘與利用程式開發，進一步壓縮企業因應漏洞威脅的時間。此外，Cloudflare也將全面完成後量子密碼學轉型的目標從2029年提前至2027年",
         "source": "iThome資安"
       },
       {
-        "title": "Anthropic強化Claude語音功能，支援跨App寫作及以語音交付任務",
-        "link": "https://www.ithome.com.tw/news/181466",
-        "pubDate": "2026-12-18  11:12:57",
-        "description": "Anthropic周四（12/17）宣布大幅強化Claude的語音功能，包括為既有語音模式（Voice Mode）新增任務執行能力，於行動版推出即時語音翻譯（Live Translation）功能，以及於桌面版推出Quick Write功能，讓使用者能在各種App中以語音輸入文字或指揮Claude寫作。",
+        "title": "臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化",
+        "link": "https://www.ithome.com.tw/news/181484",
+        "pubDate": "2026-12-18  06:12:44",
+        "description": "台北金融科技展（FinTech Taipei 2026）在今天（12/18）登場，為期2天，由金融業者、新創業者展示國內最新金融科技進展，其中臺灣票據交換所（簡稱票交所）也公布電子支票平臺的推動時程，預計於2027年7月試營運、10月正式上線。未來企業及民眾可透過既有的企業網銀、個人網銀或行動銀行，線上簽發、背書轉讓及管理電子支票，收票人也可透過自動存入及提示機制取得票款，推動企業票據作業無紙化及自動化。",
         "source": "iThome"
       },
       {
-        "title": "Mistral公布和Nvidia合作的Mistral 5 NemoChonks模型家族，規模小但效能強大",
-        "link": "https://www.ithome.com.tw/news/181464",
-        "pubDate": "2026-12-18  11:12:49",
-        "description": "法國AI新創公司Mistral AI週四（12/17）以預覽版公布和Nvidia Nemotron團隊合作的模型系列Mistral 5 NemoChonks，強調規模小但具有媲美前沿模型的推理效能。\nMistral 5 NemoChonks是專指與Nvidia Nemotron團隊合作完成的Mistral 5系列。模型是在DSX AI Factory平臺上訓練，在預訓練階段由Nvidia Nemotron團隊與Mistral合作，後訓練則由Mistral獨立完成。這個名稱中的chonk隱含具備大",
+        "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+        "link": "https://www.ithome.com.tw/news/181483",
+        "pubDate": "2026-12-18  06:12:34",
+        "description": "專注於AI環境永續的研究及顧問機構Sustainable AI Group周四（12/17）公布新的AI用水足跡衡量方法，並將用水量納入既有的AI能源及碳排估算工具CLEER，除了資料中心冷卻用水，也將AI運算所需電力在發電過程中的耗水，以及晶片製造過程中的耗水納入計算。該機構以典型AI聊天任務為例，估算發電環節的耗水量占整體耗水量的73%，遠高於資料中心冷卻的23%，其餘4%則來自晶片製造。",
         "source": "iThome"
       },
       {
-        "title": "歐盟認定TikTok成癮性設計違反《數位服務法》，開罰19.1億歐元",
-        "link": "https://www.ithome.com.tw/news/181459",
-        "pubDate": "2026-12-18  09:12:23",
-        "description": "歐盟執委會（European Commission，EC）周四（12/17）宣布，TikTok未能妥善評估及緩解成癮性設計對使用者身心健康造成的危害，違反《數位服務法》（Digital Services Act，DSA），開罰19.1億歐元，並要求TikTok修改服務設計。",
+        "title": "繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot",
+        "link": "https://www.ithome.com.tw/news/181478",
+        "pubDate": "2026-12-18  05:12:10",
+        "description": "GitHub宣布Apple整合開發環境（IDE）Xcode正式支援旗下AI程式開發工具GitHub Copilot。開發者升級至Xcode 27.3後，無須另外安裝延伸套件，即可透過Xcode內建的程式開發助理，委派AI代理人分析既有專案、撰寫程式碼及跨檔案進行修改。",
         "source": "iThome"
       },
       {
-        "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
-        "link": "https://www.ithome.com.tw/news/181458",
-        "pubDate": "2026-12-18  09:12:06",
-        "description": "Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI代理人與人類科學家共同提出的生物學猜想，並將提供總額最高1億美元的研究補助，鼓勵全球科學家進行實驗驗證。\n過去兩個月以來，Anthropic分子生物學團隊部署了數千個Claude代理人，分析公開的基因體及蛋白質結構資料，研究人員通常僅提供高階指引，要求代理人尋找可能改變人類對生物學的理解，或有助於開發新工具的線索，由代理人自行組織及分工，迄今已提出數萬項潛在的生物學發現。",
+        "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
+        "link": "https://www.ithome.com.tw/news/181480",
+        "pubDate": "2026-12-18  04:12:44",
+        "description": "重點新聞（1211～1217）",
         "source": "iThome"
       },
       {
@@ -106,41 +141,6 @@
         "pubDate": "2026-12-18  01:12:24",
         "description": "程式語言Go開發團隊釋出Go 1.28首個候選版本，透過改善平行編譯機制及減少編譯泛型程式碼所需的工作量，讓程式建置速度通常提升約20%，目的檔（Object File）平均縮小約20%。新版也在標準函式庫加入跨架構向量運算支援，並簡化部分程式碼寫法，正式版預計於2027年2月發布。\n過去Go編譯器必須先完成一個套件的編譯，才能接續編譯依賴該套件的其他套件。Go 1.28導入提前匯出（Early Export）機制，編譯器完成型別檢查後，便會匯出下游套件編譯所需的資訊，讓建置系統在編譯器產生目的",
         "source": "iThome"
-      },
-      {
-        "title": "Meta攜手臺灣刑事警察局及國際夥伴打擊跨國詐騙，切斷緬甸40處詐騙園區非法網路連線",
-        "link": "https://www.ithome.com.tw/news/181453",
-        "pubDate": "2026-12-17 17:50",
-        "description": "Meta公布第五次聯合打詐行動週的成果，值得注意的是，這是該公司首度在此系列行動的公開資訊中明確列出臺灣警方參與。此次行動除了移除逾24.5萬個涉詐帳號及追查犯罪金流，另一項特色是結合電信與資安業者的力量，直接從詐騙園區賴以運作的網路基礎設施著手，切斷涉及逾1.8萬個IP位址的非法網路連線",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
-        "link": "https://www.ithome.com.tw/news/181450",
-        "pubDate": "2026-12-17 16:23",
-        "description": "資安公司Aikido Security與StepSecurity揭露Redis遭到攻擊的事故，攻擊者利用兩名Redis工程師的GitHub帳號，向9個Redis程式碼儲存庫推送竊取秘密資料的工作流程，Redis後續證實遭到攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "日本必勝客支付API漏洞釀逾407萬筆資料外洩，逾1.4萬筆涉及信用卡部分資訊",
-        "link": "https://www.ithome.com.tw/news/181420",
-        "pubDate": "2026-12-17 16:10",
-        "description": "日本必勝客公布支付API遭駭事件的調查結果，確認攻擊者是利用該API存在的資安漏洞竊取資料，外洩範圍不僅涉及交易紀錄，還包括顧客聯絡資訊及工作階段登入權杖等資料，這次更發現有逾1.4萬筆交易紀錄包含信用卡卡號末4碼及有效期限",
-        "source": "iThome資安"
-      },
-      {
-        "title": "以色列國防相關企業遭攻擊，駭客企圖在UEFI開機階段以惡意程式RandReaper抹除磁碟資料",
-        "link": "https://www.ithome.com.tw/news/181445",
-        "pubDate": "2026-12-17 15:58",
-        "description": "資安公司ESET揭露以Rust打造的資料破壞軟體（Wiper）RandReaper，疑與伊朗有關的駭客組織今年上半將其用於攻擊以色列企業，該惡意程式於UEFI開機流程試圖執行資料抹除工作",
-        "source": "iThome資安"
-      },
-      {
-        "title": "PHP預告將於12月17日夜間發布重大安全更新",
-        "link": "https://www.ithome.com.tw/news/181432",
-        "pubDate": "2026-12-17 14:56",
-        "description": "PHP開發團隊於12月16日預告，將在臺灣時間12月17日夜間發布新一輪安全更新，涵蓋所有仍受支援的PHP版本，最嚴重的漏洞達到重大等級。開發團隊指出，部分重大漏洞存在於非預設組態或較少見的部署環境，呼籲管理人員預先做好升級準備",
-        "source": "iThome資安"
       }
     ],
     "cn_tech": [
@@ -152,7 +152,7 @@
         "source": "TechOrange"
       },
       {
-        "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，任務時間跨度從前代 39 秒拉到近 7 分鐘",
+        "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，能處理的任務長度從 39 秒躍升將近 7 分鐘",
         "link": "https://techorange.com/2026/12/17/physical-intelligence-launches-pi1-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Thu, 17 Dec 2026 16:01:14 +0800",
         "description": "總部位於舊金山的機器人 AI 新創公司 Physical Intelligence 於 2026 年 12 月 16 日發表最新模型 π1，同時宣布完成 15 億美元新一輪募資，累計募資總額約 35 億美元，目前估值達 206 億美元。 據《SiliconANGLE》報導，本輪募資由既有投資人 Avenir 與 Lux Capital 領投；該公司先前已從 Amazon 創辦人 Jeff Bezos、Thrive Capital 與 CapitalG 等投資人募得約 20 億美元。Physica",
@@ -187,24 +187,24 @@
         "source": "TechOrange"
       },
       {
-        "title": "AI 看見了你的品牌，為何訂單沒跟著來？CYBERBIZ 技術長拆解品牌 2027 下一步",
-        "link": "https://techorange.com/2026/12/17/ai-traffic-order-cyberbiz/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 11:02:42 +0800",
-        "description": "文／CYBERBIZ 技術長 李健華 品牌成功「被 AI 看見」這件事，2026 年算是交卷了。 這一年，品牌致力於將商品資料結構化、內容改寫成 AI 讀得懂的格式、認真經營 AEO，把「在 AI 的回答裡出現」當成新的 SEO 在追。成果確實反映在數據上：Adobe Analytics 在今年 9 月發布的假期購物季預測中指出，AI 導流到美國零售網站的流量，去年購物季成長了 693%，今年購物季預估再成長 130%。打開 AI 助理問推薦，你的品牌開始被點名了。 但被看見之後呢？年底盤點營運",
+        "title": "AI 做 80%、設計師收尾 20%：Best Buy 如何重新分配內容產線的人機分工",
+        "link": "https://techorange.com/2026/12/18/best-buy-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 18 Dec 2026 18:12:57 +0800",
+        "description": "過去一年，北美最大消費性電子零售商 Best Buy 新增了近 35 萬件數位素材，系統內的資產總量更突破 140 萬件。當素材必須同時流向實體門市、電商、零售媒體、第三方市集與企業業務等通路，最大的瓶頸早已不是「做不夠快」，而是分散在 22 套系統裡的檔案彼此孤立、權限混亂，缺少共通的標註與分類，素材越多，誤用與重工的風險就越高。 為了解決這個問題，Best Buy 整合 Adobe Experience Manager Assets、Adobe Workfront 與 Adobe Firef",
         "source": "TechOrange"
       },
       {
-        "title": "【讓資深員工的經驗傳下去】AI 代理整理工廠換線與檢驗經驗，經人員確認後轉成作業指引",
-        "link": "https://techorange.com/2026/12/17/ai-agents-and-human-expertise/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 10:05:19 +0800",
-        "description": "在製造業現場，許多作業仰賴資深員工累積的經驗，例如當設備換線時，哪些細節需要特別留意？檢查結果出現差異，在哪些情況下需要再追查？這些問題，資深員工往往能憑經驗判斷，卻未必已經完整記錄在作業手冊中。 當知識留在少數人的腦海中，新人訓練與生產線的優化也容易太過仰賴他們；現在 AI 代理提供了一種做法協助整理現場知識，再由專業人員確認，逐步轉成其他員工能學習、使用的作業程序。 製造業職缺看重 AI 技能 美國聯準會研究人員在 2026 年 9 月發布的分析顯示，製造業線上徵才廣告中，要求 AI 相關技",
+        "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
+        "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 18 Dec 2026 15:57:11 +0800",
+        "description": "Anthropic 於美國時間 12/17 更新 Claude 的語音功能，讓語音不再只能在 Claude 視窗裡使用。Mac、Windows 與 Linux 桌面版新增測試版的快速撰寫（Quick write），使用者在電腦上幾乎任何 App 或網站按住快捷鍵說話，就能把口語整理成文字，或請 Claude 代擬回覆；語音模式則能用語音交辦 Claude 製作簡報、撰寫文件或更新試算表。 《TechCrunch》指出，各家 AI 公司都在搶年底假期前推出語音功能與模型，OpenAI 美國時間 1",
         "source": "TechOrange"
       },
       {
-        "title": "「每個 AI Agent 就是一個員工。」Atlassian 攜手國泰人壽、華邦電子、趨勢科技解析企業 AI 轉型實戰",
-        "link": "https://techorange.com/2026/12/17/atlassian-cathaylife-winbond-trendmicro-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 10:00:00 +0800",
-        "description": "AI 參與日常營運後，企業面臨的挑戰不再是工具好不好用，而是組織文化、治理機制是否同步就緒。全球企業軟體公司 Atlassian 日前舉辦「企業 AI 高效團隊協作論壇」，專題座談「跨產業 AI 轉型實戰──當 AI 走進核心流程，團隊協作與治理如何同步升級」由 Atlassian 大中華區客戶總監 Thomas Chan 主持，邀請國泰人壽數據暨人工智慧發展部首席數據分析師黃喬敬博士、華邦電子企業數位創新與賦能處副處長 Carrel Su、趨勢科技台灣暨香港區總經理洪偉淦同台對談，跨領域拆解 ",
+        "title": "Muse 企業版傳 2027 上半年登場！Meta 自建業務團隊、聯手埃森哲、德勤、IBM 搶大企業",
+        "link": "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 18 Dec 2026 15:49:25 +0800",
+        "description": "Meta Platforms（META）針對大型企業的 AI 助理布局有了更具體的名稱與推出時程！根據《Reuters》（路透社）等媒體引述《The Information》對 Meta 產品長 Chris Cox 內部備忘錄的報導，Meta 計劃在 2027 年上半年推出企業版 AI 助理「Muse for Enterprise」，將 9 月初首度亮相的 Muse 產品線，從目前的日常任務與小型企業方案，進一步擴展到大型企業市場。 在 Meta 2026 年資本支出預估最高可達 1,450 億",
         "source": "TechOrange"
       },
       {
@@ -252,27 +252,6 @@
     ],
     "en_sec": [
       {
-        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "pubDate": "Wed, 16 Dec 2026 20:34:34 -0500",
-        "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "pubDate": "Wed, 16 Dec 2026 17:32:21 -0500",
-        "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hostelworld data breach exposes guest bookings, contact details",
-        "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "pubDate": "Wed, 16 Dec 2026 16:37:40 -0500",
-        "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
         "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
         "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530",
@@ -294,34 +273,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-        "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-        "pubDate": "Thu, 17 Dec 2026 19:21:19 +0530",
-        "description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto's Citizen Lab reconstructed t",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-        "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-        "pubDate": "Thu, 17 Dec 2026 18:27:41 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Boo",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-        "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-        "pubDate": "Thu, 17 Dec 2026 18:10:00 +0530",
-        "description": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numero",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-        "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-        "pubDate": "Thu, 17 Dec 2026 17:00:39 +0530",
-        "description": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount eve",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Booking.com warns of third-party breach exposing ID verification data",
         "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
         "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500",
@@ -334,13 +285,6 @@
         "pubDate": "Thu, 17 Dec 2026 14:24:00 -0500",
         "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-        "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-        "pubDate": "Thu, 17 Dec 2026 14:17:35 +0530",
-        "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDAT",
-        "source": "TheHackerNews"
       },
       {
         "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -390,6 +334,62 @@
         "pubDate": "Thu, 17 Dec 2026 07:21:42 -0500",
         "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
         "source": "BleepingComputer"
+      },
+      {
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "pubDate": "Thu, 17 Dec 2026 06:19:46 -0500",
+        "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "pubDate": "Fri, 18 Dec 2026 17:32:23 +0530",
+        "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "pubDate": "Fri, 18 Dec 2026 17:07:38 +0530",
+        "description": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows,",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+        "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+        "pubDate": "Fri, 18 Dec 2026 16:55:19 +0530",
+        "description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
+        "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the pro",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evide",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "pubDate": "Fri, 18 Dec 2026 11:34:58 +0530",
+        "description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "pubDate": "Fri, 18 Dec 2026 11:30:54 +0530",
+        "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker ",
+        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
@@ -485,7 +485,7 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
         "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
@@ -499,38 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "pubDate": "2026-12-17T21:01:55-05:00",
-        "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilitie",
+        "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+        "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+        "pubDate": "2026-12-18T10:21:38-05:00",
+        "description": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with pr",
         "source": "TheVerge"
       },
       {
-        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-        "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-        "pubDate": "2026-12-17T18:52:44-05:00",
-        "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks,",
+        "title": "007 First Light is getting a sequel",
+        "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+        "pubDate": "2026-12-18T10:18:04-05:00",
+        "description": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is curr",
         "source": "TheVerge"
       },
       {
-        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-        "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-        "pubDate": "2026-12-17T18:05:35-05:00",
-        "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, con",
+        "title": "The Snap Specs are a disaster",
+        "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+        "pubDate": "2026-12-18T09:39:32-05:00",
+        "description": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens",
         "source": "TheVerge"
       },
       {
-        "title": "Netflix will stream the World Cup in 2030 and 2034",
-        "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-        "pubDate": "2026-12-17T18:04:20-05:00",
-        "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of",
+        "title": "The first live-action Zelda movie footage is coming next week",
+        "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+        "pubDate": "2026-12-18T09:21:39-05:00",
+        "description": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the st",
         "source": "TheVerge"
       },
       {
-        "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-        "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-        "pubDate": "2026-12-17T17:00:03-05:00",
-        "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found",
+        "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+        "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+        "pubDate": "2026-12-18T09:18:28-05:00",
+        "description": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially an",
         "source": "TheVerge"
       }
     ],
