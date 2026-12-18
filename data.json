@@ -1,7 +1,42 @@
 {
-  "ts": "2026-12-17T23:03:10.426751Z",
+  "ts": "2026-12-18T02:12:36.433268Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+        "link": "https://www.ithome.com.tw/news/181405",
+        "pubDate": "2026-12-18 08:00",
+        "description": "Accenture發布2026年資安現況報告，高達95%的受訪大型企業已部署進階AI，卻僅有一成已建立完善的安全措施，足以保護AI應用並防範AI驅動的網路攻擊。此外，已有96%的企業觀察到AI驅動的網路攻擊增加，但僅有15%的企業已透過測試，確認遭遇資安事件時能有效控制營運中斷並恢復營運",
+        "source": "iThome資安"
+      },
+      {
+        "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+        "link": "https://www.ithome.com.tw/news/181425",
+        "pubDate": "2026-12-18 08:00",
+        "description": "Cloudflare發布2026年度網路回顧，揭露2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，漏洞利用相關流量占比也增加逾一倍。該公司認為，AI可能加速漏洞發掘與利用程式開發，進一步壓縮企業因應漏洞威脅的時間。此外，Cloudflare也將全面完成後量子密碼學轉型的目標從2029年提前至2027年",
+        "source": "iThome資安"
+      },
+      {
+        "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
+        "link": "https://www.ithome.com.tw/news/181372",
+        "pubDate": "2026-12-18 08:00",
+        "description": "NIST因應生成式AI及代理式AI的發展，時隔近4年提出AI風險管理框架改版草案，強調企業不能只在特定時間評估AI系統的風險，而應從開發、部署到營運持續進行測試及評估，並加強人工監督及AI代理的權限控管",
+        "source": "iThome資安"
+      },
+      {
+        "title": "歐盟認定TikTok成癮性設計違反《數位服務法》，開罰19.1億歐元",
+        "link": "https://www.ithome.com.tw/news/181459",
+        "pubDate": "2026-12-18  09:12:23",
+        "description": "歐盟執委會（European Commission，EC）周四（12/17）宣布，TikTok未能妥善評估及緩解成癮性設計對使用者身心健康造成的危害，違反《數位服務法》（Digital Services Act，DSA），開罰19.1億歐元，並要求TikTok修改服務設計。",
+        "source": "iThome"
+      },
+      {
+        "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+        "link": "https://www.ithome.com.tw/news/181458",
+        "pubDate": "2026-12-18  09:12:06",
+        "description": "Anthropic周四（12/17）宣布推出Claude Conjectures，公開數百項由AI代理人與人類科學家共同提出的生物學猜想，並將提供總額最高1億美元的研究補助，鼓勵全球科學家進行實驗驗證。\n過去兩個月以來，Anthropic分子生物學團隊部署了數千個Claude代理人，分析公開的基因體及蛋白質結構資料，研究人員通常僅提供高階指引，要求代理人尋找可能改變人類對生物學的理解，或有助於開發新工具的線索，由代理人自行組織及分工，迄今已提出數萬項潛在的生物學發現。",
+        "source": "iThome"
+      },
       {
         "title": "Meta攜手臺灣刑事警察局及國際夥伴打擊跨國詐騙，切斷緬甸40處詐騙園區非法網路連線",
         "link": "https://www.ithome.com.tw/news/181453",
@@ -87,27 +122,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
-        "link": "https://www.ithome.com.tw/news/181411",
-        "pubDate": "2026-12-17 10:57",
-        "description": "法國財政部揭露旗下國庫總署遭攻擊者利用微軟重大資安漏洞入侵，為防止事態擴大，已在調查期間預防性將部分資訊服務下線，並全面投入事件調查及服務復原工作。不過，法國財政部尚未公布遭利用的微軟軟體名稱及漏洞編號",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
-        "link": "https://www.ithome.com.tw/news/181413",
-        "pubDate": "2026-12-17 10:47",
-        "description": "CVE-2026-52910漏洞存在於Linux核心的BPF過濾器reuseport機制，可能導致記憶體毀損及權限提升，CrowdStrike曾發現攻擊者利用大型語言模型輔助攻擊Ubuntu系統",
-        "source": "iThome資安"
-      },
-      {
-        "title": "英國ICO揭重大醫療個資外洩事故的四大資安缺失，受害機構遭駭前就已得知相關問題",
-        "link": "https://www.ithome.com.tw/news/181408",
-        "pubDate": "2026-12-17 10:43",
-        "description": "英國ICO公布2024年一起重大醫療資安事故的調查結果，揭露受害機構當時的密碼最低長度僅要求5個字元，在多因素驗證、最小權限原則及資安監控方面也存在缺失。更值得注意的是，該機構早在遭駭前就已透過資安評估及稽核得知相關問題",
-        "source": "iThome資安"
-      },
-      {
         "title": "研究：美國資料中心專用天然氣發電計畫增76%，逾8成有設備資訊的計畫採用較低效率發電技術",
         "link": "https://www.ithome.com.tw/news/181455",
         "pubDate": "2026-12-17  06:12:54",
@@ -127,37 +141,9 @@
         "pubDate": "2026-12-17  05:12:32",
         "description": "GitHub宣布Copilot桌面應用程式支援模型脈絡協定（Model Context Protocol，MCP）的官方擴充規格MCP Apps，並開放公開預覽。開發者可直接在AI對話中操作外部工具提供的互動式圖表、儀表板及表單，無須切換至其他應用程式。",
         "source": "iThome"
-      },
-      {
-        "title": "MedTech醫療科技雙周報第54期：北榮結合Agentic AI與FHIR打造臨床AI助理，還用機器人串聯化療藥品調配與配送",
-        "link": "https://www.ithome.com.tw/news/181454",
-        "pubDate": "2026-12-17  05:12:29",
-        "description": "重點新聞（1201～1215）",
-        "source": "iThome"
-      },
-      {
-        "title": "英國測試數位駕照驗證機制，結合民間驗證服務業者規畫2027年推出",
-        "link": "https://www.ithome.com.tw/news/181452",
-        "pubDate": "2026-12-17  05:12:13",
-        "description": "英國政府數位服務局（Government Digital Service，GDS）周三公布數位駕照驗證機制的測試進展，與駕駛人及車輛牌照管理局（DVLA）共同開發的數位駕照，規畫於2027年開始推出。除了證明民眾的駕駛資格，英國政府推動的數位駕照也可作為日常生活中的身分及年齡證明，英國政府為此與民間數位驗證服務（Digital Verification Services，DVS）業者合作，測試數位駕照的資料分享及驗證機制。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
-      {
-        "title": "讓 AI 成為高效協作團隊一份子，Atlassian 拆解企業 AI 規模化三大決策關鍵",
-        "link": "https://techorange.com/2026/12/16/atlassian-ai-teamwork-graph/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 16 Dec 2026 18:25:08 +0800",
-        "description": "麥肯錫（McKinsey）2026 年 AI 現況調查顯示，八成受訪者認為 AI 提升了個人生產力，但僅 37% 表示 AI 對企業整體獲利（EBIT）有正面貢獻。全球企業軟體公司 Atlassian 在《State of Teams 2026》調查中也指出，僅 6% 的高階主管看見全組織層級的 AI 投資報酬率；同時有 87% 的知識工作者表示因忙於執行工作而缺乏時間進行團隊協調。當員工各自使用不同的 AI 工具，效率停留在個人層級，跨部門協作與核心流程未必隨之改善。 Atlassian 是軟",
-        "source": "TechOrange"
-      },
-      {
-        "title": "NVIDIA 首款決策模型 Nemotron 3.5 Decision 登場：快速、精準雙模式，AI 代理小型判斷更省",
-        "link": "https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 16 Dec 2026 16:58:24 +0800",
-        "description": "NVIDIA 於美國時間 12 月 15 日宣布推出旗下首款「決策模型」（Decision Model）Nemotron 3.5 Decision。這款以 Mistral 為基礎的開放模型參數規模約 85 億（8.5 B），不生成任何文字，而是針對開發者給定的選項直接輸出機率，讓 AI 代理在執行路由、資安檢查與工具呼叫等大量例行判斷時，能兼顧高效率與準確度。 根據 NVIDIA 官方技術部落格發佈內容，AI 代理在執行任務的每一步都伴隨許多小型判斷，例如該使用哪項工具、動作執行前是否符合資安規",
-        "source": "TechOrange"
-      },
       {
         "title": "Meta Muse 登台掀 AI Agent 話題，AIFIAN「伴伴」主打站內下單到貨",
         "link": "https://techorange.com/2026/12/17/aifian-agentic-commerce-meta-muse/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -247,6 +233,20 @@
         "link": "https://techorange.com/2026/12/17/nvidia-amazon-chip-payment-tesla-eu-approval/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Thu, 17 Dec 2026 05:30:00 +0800",
         "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊NVIDIA 傳給亞馬遜最長一年晶片付款期，AI 基建資金壓力浮現 《Financial Times》12 月 15 日引述知情人士報導，NVIDIA 今年稍早與亞馬遜簽署合約，提供最長 364 天的付款期限，涉及價值數百億美元的先進 AI 晶片；Meta 在另一筆交易中據報也取得 90 天的付款期限。相關企業尚未證實個別交易細節，但 NVIDIA 在截至今年 7 月的季度申報文件中已揭露，為協助興建大型資料中心，向部分具投資級信用評等的客戶提",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Google 付 10 億美元和解兒少隱私案，FTC 點名 Gemini 預設開啟、搜尋 AI 關不掉",
+        "link": "https://techorange.com/2026/12/18/google-ftc-1-billion-coppa-gemini-default-on/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 18 Dec 2026 08:10:00 +0800",
+        "description": "美國聯邦貿易委員會（FTC）於美國時間 12/16 宣布，Google 同意支付 10 億美元，和解兒少隱私指控。FTC 稱，這是違反《兒童線上隱私保護法》（COPPA）規則案件有史以來最高的金額；據《Reuters》報導，先前紀錄是 TikTok 今年 8 月與美國司法部達成的 4 億美元和解。FTC 指控 Google 沒有充分告知家長與學校、也未取得同意，就替 13 歲以下兒童預設開啟 Gemini 聊天機器人，以及疊加在搜尋裡的 Gemini 對話功能。對於指控 Google 並不承認。",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】Apple 砸 85 億美元鎖定記憶體供應！機器人占網頁請求六成",
+        "link": "https://techorange.com/2026/12/18/apple-micron-memory-supply-cloudflare-bot-traffic/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Fri, 18 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊Apple 砸 85 億美元鎖定美光記憶體供應，品牌商提前布局 2028 年產能 蘋果（Apple）與美光（Micron）12 月 16 日宣布擴大合作，簽署涉及約 85 億美元直接財務承諾的策略協議，共同開發整合至 Apple 自研 5G 行動數據機的低功耗記憶體 LPDDR5X，預計 2028 年開始量產，供應延續至 2030 年以後。美光也將投入逾 10 億美元擴充美國維吉尼亞州工廠產能，推動低功耗記憶體在美國本土製造。 研究機構 Cou",
         "source": "TechOrange"
       }
     ],
@@ -485,52 +485,52 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-        "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-        "pubDate": "Thu, 17 Dec 2026 17:30:00 +0000",
-        "description": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
+        "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
         "source": "TechCrunch"
       },
       {
-        "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-        "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-        "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-        "description": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
+        "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
         "source": "TechCrunch"
+      },
+      {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "pubDate": "2026-12-17T21:01:55-05:00",
+        "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilitie",
+        "source": "TheVerge"
+      },
+      {
+        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+        "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+        "pubDate": "2026-12-17T18:52:44-05:00",
+        "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks,",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+        "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+        "pubDate": "2026-12-17T18:05:35-05:00",
+        "description": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, con",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Netflix will stream the World Cup in 2030 and 2034",
+        "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+        "pubDate": "2026-12-17T18:04:20-05:00",
+        "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of",
+        "source": "TheVerge"
       },
       {
         "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
         "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
         "pubDate": "2026-12-17T17:00:03-05:00",
         "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-        "pubDate": "2026-12-17T16:56:23-05:00",
-        "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into C",
-        "source": "TheVerge"
-      },
-      {
-        "title": "I’ve tested many Switch 2 controllers, and these are the best",
-        "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-        "pubDate": "2026-12-17T16:00:00-05:00",
-        "description": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm head",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-        "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-        "pubDate": "2026-12-17T15:15:00-05:00",
-        "description": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is cur",
-        "source": "TheVerge"
-      },
-      {
-        "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-        "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-        "pubDate": "2026-12-17T14:15:00-05:00",
-        "description": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 M",
         "source": "TheVerge"
       }
     ],
