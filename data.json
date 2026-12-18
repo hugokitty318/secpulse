@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-18T20:29:02.395133Z",
+  "ts": "2026-12-18T23:53:03.057001Z",
   "tabs": {
     "cn_sec": [
       {
@@ -180,10 +180,10 @@
         "source": "TechOrange"
       },
       {
-        "title": "Google 推資安 AI 模型 Titanium 尋找和修補漏洞，只開放關鍵基礎設施、資安廠商等審核對象",
-        "link": "https://techorange.com/2026/12/17/google-gemini-titanium-cyber-model-fairwind-beacon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 12:36:02 +0800",
-        "description": "Google DeepMind 在 12/17 發布資安專用模型 Gemini Titanium，Google 稱它是具備頂尖資安防禦表現的前沿資安模型，並以研究人員試用、自家 Chrome 測試與多項基準測試的成績佐證，這些成績都由 Google 自行公布。不過，Titanium 目前只透過新設的 Fairwind Beacon 層級，提供給通過核准的合作夥伴，一般使用者無法直接取用。 不只 Google，Anthropic、OpenAI 也只讓通過審核的組織，使用自家資安能力最完整的模型或版",
+        "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
+        "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Sat, 19 Dec 2026 06:29:00 +0800",
+        "description": "世界經濟論壇（World Economic Forum，簡稱 WEF）旗下新經濟與社會中心，發布《2027 未來工作報告》（Future of Jobs Report 2027）。報告彙整了全球 55 個經濟體、28 個產業、超過 1,500 家大型雇主的調查資料。這些受訪企業合計僱用逾 2,400 萬名員工，占全球股市總市值約 20%，可作為了解大型正規企業 2027 至 2032 年人力規劃的實證依據。 報告內容提前描繪未來 5 年職位增減、技能重塑與人機分工的輪廓，讓企業、教育機構與決策者",
         "source": "TechOrange"
       },
       {
@@ -301,20 +301,6 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-        "pubDate": "Thu, 17 Dec 2026 09:27:54 -0500",
-        "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "TikTok fined $2 bilion in Europe over addictive design",
-        "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-        "pubDate": "Thu, 17 Dec 2026 08:24:48 -0500",
-        "description": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
         "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
         "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
@@ -327,6 +313,13 @@
         "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
         "description": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "pubDate": "Fri, 18 Dec 2026 17:41:27 -0500",
+        "description": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -355,6 +348,13 @@
         "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
         "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the pro",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
+        "description": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -436,31 +436,31 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Small pipes could be a big business — if Autofac can automate it",
-        "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-        "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
-        "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
+        "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
         "source": "TechCrunch"
       },
       {
-        "title": "Google Finance lands on iPhone with a dedicated iOS app",
-        "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-        "pubDate": "Thu, 17 Dec 2026 19:01:29 +0000",
-        "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "pubDate": "Fri, 18 Dec 2026 22:30:13 +0000",
+        "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
         "source": "TechCrunch"
       },
       {
-        "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-        "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
-        "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+        "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "source": "TechCrunch"
       },
       {
-        "title": "Lovable now lets you vibe-code native iOS and Android apps",
-        "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-        "pubDate": "Thu, 17 Dec 2026 18:09:35 +0000",
-        "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
+        "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
         "source": "TechCrunch"
       },
       {
@@ -499,6 +499,27 @@
         "source": "TechCrunch"
       },
       {
+        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+        "pubDate": "2026-12-18T18:47:42-05:00",
+        "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they ",
+        "source": "TheVerge"
+      },
+      {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "pubDate": "2026-12-18T18:04:08-05:00",
+        "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable Chat",
+        "source": "TheVerge"
+      },
+      {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "pubDate": "2026-12-18T17:37:33-05:00",
+        "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a pol",
+        "source": "TheVerge"
+      },
+      {
         "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
         "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
         "pubDate": "2026-12-18T14:01:12-05:00",
@@ -510,27 +531,6 @@
         "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
         "pubDate": "2026-12-18T10:21:38-05:00",
         "description": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with pr",
-        "source": "TheVerge"
-      },
-      {
-        "title": "007 First Light is getting a sequel",
-        "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-        "pubDate": "2026-12-18T10:18:04-05:00",
-        "description": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is curr",
-        "source": "TheVerge"
-      },
-      {
-        "title": "The Snap Specs are a disaster",
-        "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-        "pubDate": "2026-12-18T09:39:32-05:00",
-        "description": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens",
-        "source": "TheVerge"
-      },
-      {
-        "title": "The first live-action Zelda movie footage is coming next week",
-        "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-        "pubDate": "2026-12-18T09:21:39-05:00",
-        "description": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the st",
         "source": "TheVerge"
       }
     ],
