@@ -1,7 +1,14 @@
 {
-  "ts": "2026-12-19T04:59:47.077835Z",
+  "ts": "2026-12-19T10:42:26.661683Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "安碁資訊分析AI如何改變資安檢測能力",
+        "link": "https://www.ithome.com.tw/news/181489",
+        "pubDate": "2026-12-19 14:28",
+        "description": "企業導入AI衍生新的資安風險，AI驅動攻擊與大量漏洞的揭露也對既有防護形成挑戰。安碁資訊從AI應用的五大攻擊面，以及AI在滲透測試與紅隊演練展現的三大強項，說明企業如何因應資安攻防情勢的轉變",
+        "source": "iThome資安"
+      },
       {
         "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
         "link": "https://www.ithome.com.tw/news/181487",
@@ -98,13 +105,6 @@
         "link": "https://www.ithome.com.tw/news/181372",
         "pubDate": "2026-12-18 08:00",
         "description": "NIST因應生成式AI及代理式AI的發展，時隔近4年提出AI風險管理框架改版草案，強調企業不能只在特定時間評估AI系統的風險，而應從開發、部署到營運持續進行測試及評估，並加強人工監督及AI代理的權限控管",
-        "source": "iThome資安"
-      },
-      {
-        "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
-        "link": "https://www.ithome.com.tw/news/181425",
-        "pubDate": "2026-12-18 08:00",
-        "description": "Cloudflare發布2026年度網路回顧，揭露2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，漏洞利用相關流量占比也增加逾一倍。該公司認為，AI可能加速漏洞發掘與利用程式開發，進一步壓縮企業因應漏洞威脅的時間。此外，Cloudflare也將全面完成後量子密碼學轉型的目標從2029年提前至2027年",
         "source": "iThome資安"
       },
       {
@@ -252,13 +252,6 @@
     ],
     "en_sec": [
       {
-        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-        "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-        "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530",
-        "description": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\n",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Booking.com warns of third-party breach exposing ID verification data",
         "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
         "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500",
@@ -299,6 +292,27 @@
         "pubDate": "Thu, 17 Dec 2026 10:01:11 -0500",
         "description": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and l",
         "source": "BleepingComputer"
+      },
+      {
+        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+        "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "pubDate": "Sat, 19 Dec 2026 12:53:54 +0530",
+        "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach j",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+        "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "pubDate": "Sat, 19 Dec 2026 12:27:04 +0530",
+        "description": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "pubDate": "Sat, 19 Dec 2026 12:19:06 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) ",
+        "source": "TheHackerNews"
       },
       {
         "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -375,20 +389,6 @@
         "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
         "pubDate": "Fri, 18 Dec 2026 14:26:08 +0530",
         "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evide",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-        "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-        "pubDate": "Fri, 18 Dec 2026 11:34:58 +0530",
-        "description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-        "pubDate": "Fri, 18 Dec 2026 11:30:54 +0530",
-        "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker ",
         "source": "TheHackerNews"
       }
     ],
