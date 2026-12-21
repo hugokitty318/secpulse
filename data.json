@@ -1,7 +1,49 @@
 {
-  "ts": "2026-12-20T22:18:39.282428Z",
+  "ts": "2026-12-21T01:32:28.460015Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "AI加劇傳統密碼技術遭破解的風險，微軟提前兩年部署後量子密碼學",
+        "link": "https://www.ithome.com.tw/news/181491",
+        "pubDate": "2026-12-21 09:15",
+        "description": "微軟宣布將旗下關鍵產品及服務部署後量子密碼學（PQC）的時程由2029年提前至2027年底，也將推出新功能，協助企業盤點現有的密碼技術，找出需要更新或汰換的項目",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補",
+        "link": "https://www.ithome.com.tw/news/181461",
+        "pubDate": "2026-12-21 08:00",
+        "description": "eBPF基金會公布獨立安全稽核成果，研究人員共發現25項問題，其中24項已在上游完成修補，包括全部16項高風險問題。研究結果顯示，驗證器的邏輯缺陷可能危及整個eBPF子系統的安全性",
+        "source": "iThome資安"
+      },
+      {
+        "title": "歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門",
+        "link": "https://www.ithome.com.tw/news/181435",
+        "pubDate": "2026-12-21 08:00",
+        "description": "歐盟網路安全局（ENISA）最新發布的防火牆資安市場分析報告援引研究指出，在已通報的入侵事件中，有超過三分之一是駭客從網路邊界侵入系統。近兩至三年來，駭客利用防火牆零時差漏洞取得高權限，竄改防火牆規則，或透過植入後門程式長期存取受害系統。對此，ENISA提醒企業，應將網路邊界設備本身納入整體資安監控及維護範圍",
+        "source": "iThome資安"
+      },
+      {
+        "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
+        "link": "https://www.ithome.com.tw/news/181300",
+        "pubDate": "2026-12-21 08:00",
+        "description": "Vanta計畫透過併購Pillar Security，將企業AI治理政策落實到AI代理的安全測試、行為監控及執行階段防護，相關功能預計明年陸續推出",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本低66%",
+        "link": "https://www.ithome.com.tw/news/181486",
+        "pubDate": "2026-12-21  09:12:04",
+        "description": "Meta開放開發者透過Meta Model API使用即時語音模型Muse Realtime Voice，讓既有AI代理人具備語音對話能力。該模型支援非同步任務委派，可將資料查詢、複雜推理等工作交由後端AI模型或代理人在背景執行，同時持續與使用者交談。\nMuse Realtime Voice可直接接收語音輸入並以語音回應，開發者可指定哪些問題由語音模型直接回答，哪些任務交由Muse文字模型或自行建置的AI代理人處理，並保留既有的工具、業務規則及工作流程。",
+        "source": "iThome"
+      },
+      {
+        "title": "開源AI程式開發工具OpenCode捨棄Electron，改採Rust原生介面框架",
+        "link": "https://www.ithome.com.tw/news/181482",
+        "pubDate": "2026-12-21  08:12:42",
+        "description": "開源AI程式開發工具OpenCode發布2.6.0版，桌面應用程式捨棄Electron架構，改採以Rust開發的原生使用者介面框架Rune，啟動時無須載入Chromium瀏覽器引擎，安裝檔最多縮小40%。\nOpenCode桌面版原本採用Electron及前端框架SolidJS，透過Chromium算繪使用者介面。Rune則具備自己的算繪引擎、文字處理及版面配置機制，新版桌面應用程式支援GPU及CPU算繪，內嵌網頁介面也改採Rune，須使用支援WebAssembly JSPI的瀏覽器，但不強制要求",
+        "source": "iThome"
+      },
       {
         "title": "安碁資訊分析AI如何改變資安檢測能力",
         "link": "https://www.ithome.com.tw/news/181489",
@@ -80,34 +122,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181465",
-        "pubDate": "2026-12-18 11:32",
-        "description": "PHP開發團隊於12月17日為所有受到支援的分支發布關鍵安全更新，總計修補15個資安漏洞，有5個為重大等級，其中最受到關注的部分，是兩個存在超過20年的Apache元件的漏洞",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
-        "link": "https://www.ithome.com.tw/news/181462",
-        "pubDate": "2026-12-18 10:30",
-        "description": "Node.js專案揭露JSON.parse()存在重大記憶體破壞漏洞CVE-2026-143945，攻擊者可透過特製的深層巢狀錯誤JSON資料，在未經身分驗證的情況下造成服務當機，甚至遠端執行程式碼，開發團隊發布Node.js 26.15.1修補，呼籲使用者應立即升級",
-        "source": "iThome資安"
-      },
-      {
-        "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
-        "link": "https://www.ithome.com.tw/news/181460",
-        "pubDate": "2026-12-18 09:41",
-        "description": "12月17日晚間有4家上市櫃與興櫃公司發布資安重訊，其中，大同（2371）子公司群曜數位科技因委外人資系統弱點造成部分員工個資遭未經授權存取及異動、和泰汽車（2207）行銷活動平臺車主資料遭存取、寬宏藝術（6596）與台智雲（7735）會員資料遭存取及覆蓋",
-        "source": "iThome資安"
-      },
-      {
-        "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
-        "link": "https://www.ithome.com.tw/news/181372",
-        "pubDate": "2026-12-18 08:00",
-        "description": "NIST因應生成式AI及代理式AI的發展，時隔近4年提出AI風險管理框架改版草案，強調企業不能只在特定時間評估AI系統的風險，而應從開發、部署到營運持續進行測試及評估，並加強人工監督及AI代理的權限控管",
-        "source": "iThome資安"
-      },
-      {
         "title": "臺灣電子支票明年7月試營運、10月正式上線，加速企業票據作業無紙化",
         "link": "https://www.ithome.com.tw/news/181484",
         "pubDate": "2026-12-18  06:12:44",
@@ -127,20 +141,6 @@
         "pubDate": "2026-12-18  05:12:10",
         "description": "GitHub宣布Apple整合開發環境（IDE）Xcode正式支援旗下AI程式開發工具GitHub Copilot。開發者升級至Xcode 27.3後，無須另外安裝延伸套件，即可透過Xcode內建的程式開發助理，委派AI代理人分析既有專案、撰寫程式碼及跨檔案進行修改。",
         "source": "iThome"
-      },
-      {
-        "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
-        "link": "https://www.ithome.com.tw/news/181480",
-        "pubDate": "2026-12-18  04:12:44",
-        "description": "重點新聞（1211～1217）",
-        "source": "iThome"
-      },
-      {
-        "title": "Go 1.28改善平行編譯機制，建置速度提升約20%",
-        "link": "https://www.ithome.com.tw/news/181467",
-        "pubDate": "2026-12-18  01:12:24",
-        "description": "程式語言Go開發團隊釋出Go 1.28首個候選版本，透過改善平行編譯機制及減少編譯泛型程式碼所需的工作量，讓程式建置速度通常提升約20%，目的檔（Object File）平均縮小約20%。新版也在標準函式庫加入跨架構向量運算支援，並簡化部分程式碼寫法，正式版預計於2027年2月發布。\n過去Go編譯器必須先完成一個套件的編譯，才能接續編譯依賴該套件的其他套件。Go 1.28導入提前匯出（Early Export）機制，編譯器完成型別檢查後，便會匯出下游套件編譯所需的資訊，讓建置系統在編譯器產生目的",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
@@ -152,38 +152,38 @@
         "source": "TechOrange"
       },
       {
-        "title": "不把機器人控制「外掛」在 VLM 上：Physical Intelligence 推 π1，能處理的任務長度從 39 秒躍升將近 7 分鐘",
-        "link": "https://techorange.com/2026/12/17/physical-intelligence-launches-pi1-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 16:01:14 +0800",
-        "description": "總部位於舊金山的機器人 AI 新創公司 Physical Intelligence 於 2026 年 12 月 16 日發表最新模型 π1，同時宣布完成 15 億美元新一輪募資，累計募資總額約 35 億美元，目前估值達 206 億美元。 據《SiliconANGLE》報導，本輪募資由既有投資人 Avenir 與 Lux Capital 領投；該公司先前已從 Amazon 創辦人 Jeff Bezos、Thrive Capital 與 CapitalG 等投資人募得約 20 億美元。Physica",
-        "source": "TechOrange"
-      },
-      {
-        "title": "如何把 BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業 AI 的經營地圖與治理邊界",
-        "link": "https://techorange.com/2026/12/17/fanruan-bi-finebi/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 15:42:16 +0800",
-        "description": "企業 AI 的競爭力不在於換上新模型，而在於能否將多年沉澱的經營方法，轉化為 AI 可理解、沿用並持續進化的營運記憶。 深耕商業智慧 20 年、服務逾 43,000 家中大型企業的商業智慧領導廠商帆軟（FanRuan）提出明確洞察：企業 AI 的分水嶺不在底層模型，而在於企業能否將自身的經營邏輯交付給 AI。 AI 要切入核心營運，不能僅靠問答，必須理解企業管理哪些對象、指標如何連動、異動代表何種風險、由誰負責追查與決策。將散落於數據、系統、流程與資深經驗中的知識，重組成 AI 能理解並動態更新",
-        "source": "TechOrange"
-      },
-      {
-        "title": "伺服器出貨增15.9%、PC手機雙衰退：資策會MIC 2027 科技十大趨勢，AI排擠效應誰買單？",
-        "link": "https://techorange.com/2026/12/17/mic-2027-top-tech-trends/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 14:56:05 +0800",
-        "description": "隨著人工智慧（AI）競賽進入深水區，地緣政治變局亦同步加劇，牽動全球供應鏈版圖重組。財團法人資訊工業策進會產業情報研究所（MIC）於今（17）日上午舉行年度記者會，正式發布《2027 AI 新賽局：全球科技產業十大趨勢》預測。MIC 所長洪春暉開場時坦言，近期 AI 與科技產業的進展「一日數變」，充滿高度不確定性。MIC 指出，全球科技產業正從過去單純的「算力軍備競賽」，轉向「主權生態建置、基礎設施盤整與自主代理落地」的新階段，並預估 2027 年全球伺服器出貨將成長 15.9%，PC 與手機出",
-        "source": "TechOrange"
-      },
-      {
-        "title": "美國四州起訴 OpenAI 等中美 9 家 AI 公司，要求高風險模型過第三方驗證才能訓練、發布",
-        "link": "https://techorange.com/2026/12/17/us-states-sue-ai-companies-abnormally-dangerous/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 17 Dec 2026 14:18:20 +0800",
-        "description": "跨黨派的美國新墨西哥、羅德島、肯塔基、新罕布夏四州總檢察長，美國時間 12/16 在羅德島聯邦地方法院提告，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX 等 5 家美國公司，以及阿里巴巴、DeepSeek、月之暗面（Moonshot AI）、智譜（Z.ai）4 家中國 AI 公司。四州主張，開發高風險 AI 屬於「異常危險活動（abnormally dangerous activity）」，要求法院下令這類模型在獨立第三方確認合理安全之前，停止訓練與發布。 四",
-        "source": "TechOrange"
-      },
-      {
         "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
         "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Sat, 19 Dec 2026 06:29:00 +0800",
         "description": "世界經濟論壇（World Economic Forum，簡稱 WEF）旗下新經濟與社會中心，發布《2027 未來工作報告》（Future of Jobs Report 2027）。報告彙整了全球 55 個經濟體、28 個產業、超過 1,500 家大型雇主的調查資料。這些受訪企業合計僱用逾 2,400 萬名員工，占全球股市總市值約 20%，可作為了解大型正規企業 2027 至 2032 年人力規劃的實證依據。 報告內容提前描繪未來 5 年職位增減、技能重塑與人機分工的輪廓，讓企業、教育機構與決策者",
+        "source": "TechOrange"
+      },
+      {
+        "title": "停用盜版書，模型就會退步？Meta 內部文件揭露買書掃描計畫，2025 年 10 月底已購 239 萬本",
+        "link": "https://techorange.com/2026/12/21/meta-project-vellum-book-scanning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 21 Dec 2026 08:10:00 +0800",
+        "description": "「從盜版網站取得書籍訓練：不可以；買書、切掉書背、掃描內頁：可以。」這是 Meta 一份內部簡報上的文字。《Politico》於 12/14 率先報導、《404 Media》隨後公開的法庭文件顯示，Meta 決定停用盜版書籍資料集後，內部評估模型會在 STEM 與推理測試上退步，於是援引美國法院在 Anthropic 案的判決，推動代號「Project Vellum」的買書掃描計畫。 這些文件出自作者與出版商對 Meta 提起的多起著作權訴訟，文件頁首的案號屬於 Kadrey v. Meta 案",
+        "source": "TechOrange"
+      },
+      {
+        "title": "拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們",
+        "link": "https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 +0800",
+        "description": "財富管理業長期爭搶少數頂尖顧問。據《CNBC》於 2026 年 12 月 17 日的獨家報導，摩根大通（JPMorgan Chase）正嘗試用一套全新的 AI 平台，讓一般顧問也能用上頂尖顧問的做法，降低對明星業務的依賴。 摩根大通正替旗下私人銀行與分行財富管理部門的 10,893 名財富管理顧問，每人配備 25 個以上的專業 AI 代理人。私人銀行服務的是高資產與超高資產的個人和家族。根據公司第三季財報，截至 9 月，這兩個部門管理的客戶資產合計達 5.01 兆美元，較一年前增加 15%。這套",
+        "source": "TechOrange"
+      },
+      {
+        "title": "SAP 高層：供應鏈韌性不再拼庫存，而是讓 AI 代理在授權範圍內即時行動",
+        "link": "https://techorange.com/2026/12/21/sap-supply-chain-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 21 Dec 2026 06:00:00 +0800",
+        "description": "文／SAP 亞太區供應鏈管理首席營收長 Abhishek Sahay 數十年來，供應鏈管理領域始終以提升效率為核心，包含精實庫存、及時補貨和成本導向的全球採購，這種模式創造的巨大價值，是基於「供應鏈異常終會回歸正常」的假設。不過到了 2026 年，這項假設已不再成立。地緣政治動盪、貿易重組、法規監管、極端氣候、勞力短缺和經濟的不確定性交織，使供應鏈韌性不只是因應危機，更必須融入日常營運。 因應此變革，業界領袖通常會在「及時生產（just-in-time）」與「以防萬一（just-in-case）",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】NVIDIA 傳 GPU 租金每小時先收 5 美元！美國出口管制新增台灣 10 家企業",
+        "link": "https://techorange.com/2026/12/21/nvidia-gpu-rental-us-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 21 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊NVIDIA 傳 GPU 租金每小時先收 5 美元！擴大算力服務商審查責任 NVIDIA 日前宣布，將針對海外區域型雲端業者推動 AI 運算設備租賃模式，由 NVIDIA 保留設備所有權。據《Bloomberg》12 月 17 日報導，NVIDIA 已提出新一代 Vera Rubin 200 晶片的多年期租賃分潤方案，以每顆 GPU 每小時租金 8 美元為例，前約 5 美元歸 NVIDIA，其餘約 3 美元歸雲端業者，超過 8 美元的部分再由雙",
         "source": "TechOrange"
       },
       {
@@ -485,17 +485,17 @@
         "source": "TechCrunch"
       },
       {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
+        "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "source": "TechCrunch"
+      },
+      {
         "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
         "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
         "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
         "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-        "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-        "pubDate": "Fri, 18 Dec 2026 22:30:13 +0000",
-        "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
         "source": "TechCrunch"
       },
       {
