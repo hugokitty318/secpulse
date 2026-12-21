@@ -1,12 +1,75 @@
 {
-  "ts": "2026-12-21T07:52:11.041208Z",
+  "ts": "2026-12-21T17:51:46.160581Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "GitLab支援後量子SSH金鑰，開發者可用於身分驗證及程式碼簽章",
+        "link": "https://www.ithome.com.tw/news/181534",
+        "pubDate": "2026-12-21 18:13",
+        "description": "GitLab新增混合式後量子SSH金鑰支援，防範未來攻擊者利用量子電腦冒用開發者身分推送程式碼，免費版也能使用，開發者須搭配OpenSSH 10.6以上版本",
+        "source": "iThome資安"
+      },
+      {
+        "title": "W3C加速Web技術標準的後量子密碼學轉型，Web Crypto擬納入兩項PQC演算法",
+        "link": "https://www.ithome.com.tw/news/181536",
+        "pubDate": "2026-12-21 17:55",
+        "description": "因應近期橢圓曲線密碼學的安全疑慮，W3C正盤點旗下各項Web技術標準對密碼演算法的相依關係，並協調相關工作小組加速後量子密碼學（PQC）相關標準的制定。其中，Web Crypto擬納入ML-KEM及ML-DSA兩項PQC演算法，可驗證憑證工作小組也已決議，要求在1個月內加速完成多項密碼技術規格的跨領域審查",
+        "source": "iThome資安"
+      },
+      {
+        "title": "臺灣30天內面臨3,300萬次網路攻擊，Fortinet點出2026年4大資安威脅變局",
+        "link": "https://www.ithome.com.tw/news/181528",
+        "pubDate": "2026-12-21 17:23",
+        "description": "近一個月來，科技業與教育產業是近期臺灣網路攻擊的兩大主要目標，縱觀2026年資安威脅態勢，AI加速網路犯罪經濟活動、遭竊存取權限的價值提高、第三方與供應鏈曝險範圍擴大，以及網路攻擊從數位世界延伸至實體世界，是值得關注的4大變化",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AWS強化雲端帳號自動化管理，新增Terraform供應鏈安全控管",
+        "link": "https://www.ithome.com.tw/news/181527",
+        "pubDate": "2026-12-21 17:20",
+        "description": "AWS更新雲端帳號建置工具AFT（Account Factory for Terraform），企業可在執行Terraform前驗證工具完整性，並鎖定外掛版本，降低軟體供應鏈風險，建立新帳號時也可自動配置虛擬網路",
+        "source": "iThome資安"
+      },
+      {
+        "title": "冒牌Meta Muse應用程式上架蘋果App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
+        "link": "https://www.ithome.com.tw/news/181532",
+        "pubDate": "2026-12-21 17:01",
+        "description": "蘋果App Store出現假冒AI代理工具Meta Muse的iOS應用程式，攻擊者利用遠端設定切換應用程式介面，誘使使用者透過內嵌瀏覽器登入臉書，再竊取完成身分驗證後的登入連線階段（Session）。由於攻擊者取得的是通過身分驗證的工作階段，即使帳號啟用雙因素驗證（2FA），仍可能遭到接管",
+        "source": "iThome資安"
+      },
+      {
+        "title": "資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
+        "link": "https://www.ithome.com.tw/news/181531",
+        "pubDate": "2026-12-21 16:51",
+        "description": "資安署近期揭露一起委外廠商遭駭事件，攻擊者先入侵廠商人員的電腦，再盜用廠商在公務通訊軟體上的客服帳號，以社交工程手法誘使機關人員執行夾帶惡意DLL的檢測工具，所幸機關人員察覺異狀，未讓攻擊者得逞。資安署對機關及廠商提出三項防禦建議，並特別呼籲廠商將客服電腦列為資安重點防護對象",
+        "source": "iThome資安"
+      },
+      {
+        "title": "日本遊戲大廠Konami揭露資料外洩事故，影響逾20年網路商店用戶個資",
+        "link": "https://www.ithome.com.tw/news/181530",
+        "pubDate": "2026-12-21 16:34",
+        "description": "日本遊戲大廠Konami證實旗下線上商店Konami Style遭到未經授權存取，可能有多達224萬筆會員註冊資料及600萬筆配送交易紀錄外洩。受影響資料涵蓋2003年至2026年間的交易紀錄，包括姓名、生日、電話、地址及電子郵件等個人資訊，但不包含密碼與信用卡資料",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SonicWall SMA 1000管理API存在重大身分驗證繞過漏洞，已出現嘗試利用活動",
+        "link": "https://www.ithome.com.tw/news/181526",
+        "pubDate": "2026-12-21 15:53",
+        "description": "SonicWall揭露SMA 1000系列身分驗證繞過漏洞CVE-2026-152654，未經身分驗證的攻擊者，只要能連線至設備管理介面，就可能讀取設備組態及竄改安全設定，值得留意的是，SonicWall已掌握疑似利用活動，管理者應儘速更新韌體並檢查設備是否遭入侵",
+        "source": "iThome資安"
+      },
       {
         "title": "硬體及半導體漏洞管理面臨挑戰，美國NIST研議CPE 3.0、檢視CVSS適用性，HBOM自動產生能力待強化",
         "link": "https://www.ithome.com.tw/news/181524",
         "pubDate": "2026-12-21 15:50",
         "description": "硬體及半導體產品日益複雜，但相關漏洞管理能力仍落後於軟體。美國NIST研議將CPE大幅改版至3.0，擬改變產品識別碼的設計方式。NIST公布的研討會成果報告也點出多項有待克服的挑戰，包括硬體漏洞掃描及硬體物料清單（HBOM）自動產生能力不足，異質整合及3D封裝可能衍生新的漏洞，以及CVSS 4.0對部分硬體漏洞的適用性有限",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+        "link": "https://www.ithome.com.tw/news/181523",
+        "pubDate": "2026-12-21 15:11",
+        "description": "國泰世華銀行不少客戶在周日反映收到非本人發起的身分驗證簡訊，也有客戶發現網銀遭境外IP位址嘗試登入，國泰金控12月21日代子公司國泰世華銀行發布重大訊息，指出銀行已成功阻擋攻擊，並委請第三方資安業者及專家展開調查。國泰世華透露，攻擊者不僅嘗試直接登入網銀，也試圖利用智能助理阿發重新設定網銀帳密，目前攻擊規模及相關客戶資訊的來源仍有待釐清",
         "source": "iThome資安"
       },
       {
@@ -45,73 +108,17 @@
         "source": "iThome資安"
       },
       {
-        "title": "GitHub證實遭駭客竊取4,300個內部儲存庫，部分含有客戶資訊",
-        "link": "https://www.ithome.com.tw/news/181506",
-        "pubDate": "2026-12-21 13:00",
-        "description": "GitHub針對今年5月儲存庫遭入侵事件完成進一步鑑識，指出遭竊儲存庫數量較初步調查增加約500個，部分內部檔案含客戶姓名及商務聯絡資料",
-        "source": "iThome資安"
+        "title": "不只挑便宜的AI模型，五倍學院創辦人揭3大AI省錢術",
+        "link": "https://www.ithome.com.tw/news/181533",
+        "pubDate": "2026-12-21  05:12:53",
+        "description": "如何用一樣的錢，讓AI做更多的事？五倍學院創辦人、Anthropic社群大使高見龍9月16日在一場醫療IT相關演講中，以AI開發工具Claude Code為例，揭露3大節省AI使用成本的做法，包括善用提示詞快取（Prompt Caching）、依任務難度選擇模型，以及控制每次送給AI的上下文（Context）資料量。他也分享如何透過子代理（Subagent）機制，讓不同價位的模型分工執行任務。",
+        "source": "iThome"
       },
       {
-        "title": "OpenAI揭AI動態漏洞利用新手法，過去難以利用的記憶體安全漏洞恐面臨更高風險",
-        "link": "https://www.ithome.com.tw/news/181505",
-        "pubDate": "2026-12-21 12:35",
-        "description": "為了探究AI能否提高記憶體安全漏洞的利用成功率，OpenAI針對NGINX的Heap溢位漏洞進行實驗，發現透過AI推理模型在漏洞利用過程中，依據目標系統的即時狀態調整攻擊手法，可克服傳統漏洞利用程式的限制。OpenAI呼籲，防禦方重新評估漏洞的可利用性及修補優先順序",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Acronis修補cPanel與WHM備份外掛程式兩個已遭實際利用的權限提升漏洞",
-        "link": "https://www.ithome.com.tw/news/181504",
-        "pubDate": "2026-12-21 12:25",
-        "description": "CISA已將Acronis備份外掛程式漏洞CVE-2026-152070與CVE-2026-152079列入KEV，攻擊者可利用漏洞提升權限",
-        "source": "iThome資安"
-      },
-      {
-        "title": "AWS首度揭露與自主AI代理攻擊交手的情況，用戶外洩憑證是入侵受害組織主要管道",
-        "link": "https://www.ithome.com.tw/news/181502",
-        "pubDate": "2026-12-21 12:14",
-        "description": "AWS揭露AI代理攻擊框架（AOF）的入侵活動觀察，指出攻擊者主要利用外洩的長效存取金鑰及遭竊的EC2執行個體角色憑證入侵雲端環境。AWS客戶事件應變團隊自2026年8月以來處理的相關事件中，近半數涉及外洩金鑰，另約三分之一涉及EC2角色憑證遭竊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
-        "link": "https://www.ithome.com.tw/news/181500",
-        "pubDate": "2026-12-21 11:56",
-        "description": "國泰世華銀行不少客戶在周日反映收到非本人發起的身分驗證簡訊，也有客戶發現網銀遭境外IP位址嘗試登入，國泰金控12月21日代子公司國泰世華銀行發布重大訊息，指出銀行已成功阻擋攻擊，並委請第三方資安業者及專家展開調查。國泰世華透露，攻擊者不僅嘗試直接登入網銀，也試圖利用智能助理阿發重新設定網銀帳密，目前攻擊規模及相關客戶資訊的來源仍有待釐清",
-        "source": "iThome資安"
-      },
-      {
-        "title": "微軟揭露Azure儲存大規模服務中斷原因，內部安全掃描觸發主機代理程式潛藏缺陷",
-        "link": "https://www.ithome.com.tw/news/181501",
-        "pubDate": "2026-12-21 11:38",
-        "description": "微軟指出主機代理程式發生異常後，Azure為保護客戶資料自動停用受影響伺服器，事故波及26項雲端服務，預計2027年4月完成永久修正",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Google為Chrome 159修補16個漏洞，其中包含FileAPI重大弱點",
-        "link": "https://www.ithome.com.tw/news/181495",
-        "pubDate": "2026-12-21 10:43",
-        "description": "Google於12月17日釋出Chrome穩定版安全更新，總共修補16個安全漏洞，其中包括重大漏洞CVE-2026-155242，此弱點存在於FileAPI，屬於記憶體釋放後再存取使用（Use After Free）問題",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰",
-        "link": "https://www.ithome.com.tw/news/181492",
-        "pubDate": "2026-12-21 10:03",
-        "description": "因應AI時代的軟體安全挑戰，連程式語言的設計都要重新思考！Anthropic著眼於未來大部分程式碼可能由AI撰寫的發展趨勢，自行開發並開源具備記憶體安全機制的程式語言Rattle，將形式化驗證納入語言及編譯工具鏈的設計，不僅能驗證程式的功能正確性，更將驗證範圍延伸至機器碼層級。目前Rattle仍屬研究性質，卻也展現AI業者對於安全軟體開發的新思維。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學",
-        "link": "https://www.ithome.com.tw/news/181491",
-        "pubDate": "2026-12-21 09:15",
-        "description": "微軟宣布將旗下關鍵產品及服務部署後量子密碼學（PQC）的時程由2029年提前至2027年底，也將推出新功能，協助企業盤點現有的密碼學技術，找出需要更新或汰換的項目",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Google開源程式碼圖譜工具SpannerCG，AI程式開發代理人Token用量最多減半",
-        "link": "https://www.ithome.com.tw/news/181494",
-        "pubDate": "2026-12-21  12:12:16",
-        "description": "Google Cloud於12月19日推出開源程式碼圖譜工具Spanner Code Graph（SpannerCG），透過旗下資料庫Spanner的圖形功能Spanner Graph，將程式碼之間的相依關係建成圖譜，減少AI程式開發代理人反覆搜尋及讀",
+        "title": "紐西蘭政府測試AI代理人結合數位憑證及跨機關資料交換，簡化民眾申辦程序",
+        "link": "https://www.ithome.com.tw/news/181529",
+        "pubDate": "2026-12-21  04:12:59",
+        "description": "紐西蘭政府數位服務機構（Government Digital Delivery Agency，GDDA）上周公布政府導入AI代理人（AI Agent）的概念驗證（PoC）進展，利用數位憑證、安全的跨機關資料交換機制，以及可供不同政府機關共用的服務元件，測試如何由AI助理引導民眾完成政府服務申辦程序，並在取得合法授權的情況下，自動驗證申辦所需的資料及資格，減少民眾重複提供政府已掌握的資料。目前已建立政府服務目錄原型，但尚未使用真實申請人的資料進行測試。",
         "source": "iThome"
       },
       {
@@ -129,17 +136,10 @@
         "source": "iThome"
       },
       {
-        "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
-        "link": "https://www.ithome.com.tw/news/181503",
-        "pubDate": "2026-12-21  01:12:20",
-        "description": "Anthropic於12月18日宣布，自下一款Claude Opus模型起，將封鎖使用者利用Claude進行大型語言模型（LLM）預訓練的研究工作。該公司也已調整公開模型的訓練方式，兩項措施目的都在於避免公開模型的LLM研發能力大幅超越Claude Opus 5.5。",
-        "source": "iThome"
-      },
-      {
-        "title": "Perplexity推出跨模型程式設計代理人，搶攻GitHub Copilot及Cursor市場",
-        "link": "https://www.ithome.com.tw/news/181507",
-        "pubDate": "2026-12-21  01:12:00",
-        "description": "美國AI新創Perplexity周四（12/17）宣布推出專為軟體工程師打造的程式設計代理人Perplexity for Engineering，主打跨模型協作、跨裝置運算及持續型代理人，搶攻GitHub Copilot及Cursor所在的AI程式開發市場。",
+        "title": "借鏡晶圓代工產業分工，數發部要以AI Token Factory打造臺灣主權AI生態系",
+        "link": "https://www.ithome.com.tw/news/181525",
+        "pubDate": "2026-12-21  03:12:09",
+        "description": "1980年代，臺灣發展晶圓代工產業，中小企業不必自己蓋晶圓廠，也能投入IC設計。40多年後，數發部希望借鏡這套產業分工模式，來發展主權AI。數發部部長林宜敬今（12月21日）就指出，臺灣AI詞元工廠（Taiwan AI Token Factory，TATF）是數發部現階段的重要政策，要讓AI新創業者不必自行興建AI資料中心（AIDC）、訓練大型語言模型（LLM），就能取得開發AI應用所需的模型推論服務。目前已有3個大型科技集團表達高度興趣，並著手規畫，其中，緯謙科技今日宣布主權AI算力平臺WiM",
         "source": "iThome"
       }
     ],
@@ -152,10 +152,10 @@
         "source": "TechOrange"
       },
       {
-        "title": "台達攜手泰金寶導入 DIAEAP+，串接上百支機械手臂，打造跨廠複製管理架構",
-        "link": "https://techorange.com/2026/12/21/delta-diaeap-ccet/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 14:42:07 +0800",
-        "description": "製造業持續提高自動化程度，機械手臂與自動化設備大量進入產線。當設備數量增加，且分布於不同產線與工作站，企業必須更有效率整合設備資訊，掌握整體運作狀況，設備管理因此需要更高的即時性、依據需求提供不同的資訊顆粒度。金寶集團旗下重要製造基地泰金寶，同樣面臨設備規模擴大後的管理問題。為改善設備資料分散、異常掌握不易等情況，泰金寶與台達合作導入設備聯網與管理方案，集中蒐集設備狀態、生產與異常資訊，協助現場人員與管理者以更即時、一致的資訊掌握產線運作，同時為後續設備管理與數據應用建立基礎。 可視化 X 異常",
+        "title": "美參院一致同意通過晶片出口管制三法：強化國會把關、驗證晶片去向、要求盟友限售設備",
+        "link": "https://techorange.com/2026/12/21/senate-passes-three-chip-export-bills/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 21 Dec 2026 15:55:41 +0800",
+        "description": "美國參議院於美東時間 12 月 20 日凌晨，以「一致同意」（unanimous consent）的跨黨派加速程序，通過一套整合多項法案的晶片出口管制包裹法案（法案編號 S.6088）。其中三項核心法案原本預計搭上年度必過法案《國防授權法》（NDAA）闖關，但因國防法案涉及伊朗戰爭條文而在國會卡關，六十多年來首度未能通過；參議員於是趕在休會過節前，將這三項法案打包表決通過。 法案接下來送交眾議院，預計於美東時間 12 月 21 日採「暫停議事規則」（suspension of the rules",
         "source": "TechOrange"
       },
       {
@@ -252,20 +252,6 @@
     ],
     "en_sec": [
       {
-        "title": "Booking.com warns of third-party breach exposing ID verification data",
-        "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-        "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500",
-        "description": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Redis suffers security breach exposing customer database backups",
-        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-        "pubDate": "Thu, 17 Dec 2026 14:24:00 -0500",
-        "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
         "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
         "pubDate": "Sun, 20 Dec 2026 22:53:54 -0500",
@@ -315,11 +301,81 @@
         "source": "BleepingComputer"
       },
       {
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+        "pubDate": "Mon, 21 Dec 2026 20:40:41 +0530",
+        "description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "pubDate": "Mon, 21 Dec 2026 17:59:54 +0530",
+        "description": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "pubDate": "Mon, 21 Dec 2026 17:51:36 +0530",
+        "description": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "pubDate": "Mon, 21 Dec 2026 17:00:25 +0530",
+        "description": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and D",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Your Post-Quantum Migration Needs Five Deadlines",
+        "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "pubDate": "Mon, 21 Dec 2026 17:00:00 +0530",
+        "description": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
         "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
         "pubDate": "Mon, 21 Dec 2026 12:57:23 +0530",
         "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) empl",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "LastPass warns of new phishing attacks targeting master passwords",
+        "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500",
+        "description": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Coinbase data breach exposes customer KYC verification information",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500",
+        "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+        "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "pubDate": "Mon, 21 Dec 2026 10:01:11 -0500",
+        "description": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Nestlé data breach exposed information of 1 million accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "pubDate": "Mon, 21 Dec 2026 07:56:24 -0500",
+        "description": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "European railway operator Eurostar discloses data breach",
+        "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "pubDate": "Mon, 21 Dec 2026 06:38:02 -0500",
+        "description": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -334,62 +390,6 @@
         "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
         "description": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-        "pubDate": "Fri, 18 Dec 2026 17:41:27 -0500",
-        "description": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-        "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-        "pubDate": "Fri, 18 Dec 2026 17:32:23 +0530",
-        "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-        "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-        "pubDate": "Fri, 18 Dec 2026 17:07:38 +0530",
-        "description": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows,",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-        "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-        "pubDate": "Fri, 18 Dec 2026 16:55:19 +0530",
-        "description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-        "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-        "pubDate": "Fri, 18 Dec 2026 16:43:35 +0530",
-        "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the pro",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "FreshBooks takes accounting platform offline after security threat",
-        "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-        "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500",
-        "description": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-        "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500",
-        "description": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Side-channel attack could leak 1Password vault data to any site",
-        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-        "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500",
-        "description": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
@@ -450,38 +450,45 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
-        "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
+        "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
         "source": "TechCrunch"
       },
       {
-        "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-        "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-        "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-        "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+        "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
+        "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
         "source": "TechCrunch"
       },
       {
-        "title": "The best gadgets to make traveling easier this holiday season",
-        "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-        "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
-        "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+        "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
+        "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
         "source": "TechCrunch"
       },
       {
-        "title": "Cybersecurity leaders are not alright",
-        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
-        "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+        "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+        "pubDate": "Mon, 21 Dec 2026 14:56:40 +0000",
+        "description": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
         "source": "TechCrunch"
       },
       {
-        "title": "What Colossal didn’t say about its dire wolves",
-        "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-        "pubDate": "Sat, 19 Dec 2026 01:10:18 +0000",
-        "description": "The dire wolf story is coming apart.",
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
+        "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
+        "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
         "source": "TechCrunch"
       },
       {
@@ -492,45 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
-        "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "pubDate": "2026-12-20T21:03:04-05:00",
-        "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun priori",
+        "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+        "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+        "pubDate": "2026-12-21T12:22:16-05:00",
+        "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customer",
         "source": "TheVerge"
       },
       {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "pubDate": "2026-12-20T13:00:00-05:00",
-        "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just ",
+        "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+        "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+        "pubDate": "2026-12-21T10:45:26-05:00",
+        "description": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multi",
         "source": "TheVerge"
       },
       {
-        "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-        "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-        "pubDate": "2026-12-20T09:00:00-05:00",
-        "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their bi",
+        "title": "The AirPods Max 2 are still down to their lowest price",
+        "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+        "pubDate": "2026-12-21T10:42:24-05:00",
+        "description": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are ",
         "source": "TheVerge"
       },
       {
-        "title": "The US is supercharging car dependency",
-        "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-        "pubDate": "2026-12-20T08:00:00-05:00",
-        "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The St",
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "pubDate": "2026-12-21T10:00:00-05:00",
+        "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intre",
         "source": "TheVerge"
       },
       {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "pubDate": "2026-12-20T06:59:15-05:00",
-        "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements tha",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "pubDate": "2026-12-21T09:00:00-05:00",
+        "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amaz",
         "source": "TheVerge"
       }
     ],
