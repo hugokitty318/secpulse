@@ -1,7 +1,28 @@
 {
-  "ts": "2026-12-21T17:51:46.160581Z",
+  "ts": "2026-12-22T00:26:49.944968Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+        "link": "https://www.ithome.com.tw/news/181509",
+        "pubDate": "2026-12-22 08:00",
+        "description": "Clutch Security專注於AI代理及非人類身分安全，能追蹤AI代理使用的工具、憑證及實際存取權限。Palo Alto Networks計畫將相關技術納入AI安全平臺Prisma AIRS，並與身分安全平臺Idira整合，強化企業對AI代理的風險評估、威脅偵測及存取權限控管能力",
+        "source": "iThome資安"
+      },
+      {
+        "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
+        "link": "https://www.ithome.com.tw/news/181490",
+        "pubDate": "2026-12-22 08:00",
+        "description": "Check Point預測，2027年AI可能使漏洞從公開到遭駭客利用的時間由數週縮短至數小時。AI代理即使未遭駭客操控，也可能因操作偏離原本的任務要求，造成資料外洩或營運中斷。此外，部分勒索軟體集團可能從加密資料轉向暗中竄改資料，使企業更難判斷哪些備份資料仍然可信",
+        "source": "iThome資安"
+      },
+      {
+        "title": "法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
+        "link": "https://www.ithome.com.tw/news/181493",
+        "pubDate": "2026-12-22 08:00",
+        "description": "歐盟理事會宣布制裁伊朗伊斯蘭革命衛隊旗下網路攻擊單位Shahid Kaveh及3名軍方人員，指控該單位對法國及其他國家的工業控制系統發動大規模破壞性網路攻擊。歐盟凍結這些制裁對象的資產，並禁止這3名軍方人員入境或過境歐盟",
+        "source": "iThome資安"
+      },
       {
         "title": "GitLab支援後量子SSH金鑰，開發者可用於身分驗證及程式碼簽章",
         "link": "https://www.ithome.com.tw/news/181534",
@@ -87,27 +108,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "韓國擴大推動軟體供應鏈資安，協助醫療、汽車、國防等產業因應國際監管要求",
-        "link": "https://www.ithome.com.tw/news/181518",
-        "pubDate": "2026-12-21 14:32",
-        "description": "南韓網際網路振興院（KISA）於12月18日公布今年度軟體供應鏈資安輔導成果，不僅將輔導對象從軟體開發及供應商擴大至軟體導入及營運企業，更涵蓋醫療、汽車、國防、電力及資安等5大領域，共8項計畫，協助企業建立以SBOM為基礎的供應鏈資安管理機制，因應各國日益嚴格的資安法規、認證及供貨要求",
-        "source": "iThome資安"
-      },
-      {
-        "title": "日本全家便利商店網路列印服務遭駭，逾36萬筆列印資訊恐外洩",
-        "link": "https://www.ithome.com.tw/news/181510",
-        "pubDate": "2026-12-21 13:53",
-        "description": "日本全家便利商店於12月17日緊急暫停網路列印App服務，隔日與提供該服務基礎架構的夏普旗下公司Sharp Marketing Japan聯合揭露資安事故，指出可能有逾36萬筆列印資訊外洩。值得注意的是，使用者上傳文件及圖片的預覽縮圖也包含在內，當中可能涉及個資及其他敏感資訊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "全球加密貨幣遭竊金額突破100億美元，創歷史新高",
-        "link": "https://www.ithome.com.tw/news/181508",
-        "pubDate": "2026-12-21 13:13",
-        "description": "區塊鏈分析業者Chainalysis指出，截至2026年12月初，全球加密貨幣遭竊金額已突破100億美元，是去年全年的兩倍以上，其中近80億美元疑似遭北韓駭客竊取",
-        "source": "iThome資安"
-      },
-      {
         "title": "不只挑便宜的AI模型，五倍學院創辦人揭3大AI省錢術",
         "link": "https://www.ithome.com.tw/news/181533",
         "pubDate": "2026-12-21  05:12:53",
@@ -122,20 +122,6 @@
         "source": "iThome"
       },
       {
-        "title": "Bun 1.5支援將JavaScript預先編譯成機器碼，Claude Code記憶體用量減少4成",
-        "link": "https://www.ithome.com.tw/news/181512",
-        "pubDate": "2026-12-21  03:12:32",
-        "description": "JavaScript執行環境Bun開發團隊於12月18日發布Bun 1.5，新增預先編譯（Ahead-of-Time Compilation，AOT）功能，開發者可在建置階段將JavaScript及TypeScript程式碼編譯成機器碼，縮短程式啟動時間並降低運算資源用量。Bun團隊指出，Anthropic旗下AI程式開發工具Claude Code採用AOT編譯器後，相較於原本使用的Bun即時編譯器（Just-in-Time Compiler，JIT），CPU及記憶體用量均減少40%，啟動速度提",
-        "source": "iThome"
-      },
-      {
-        "title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
-        "link": "https://www.ithome.com.tw/news/181521",
-        "pubDate": "2026-12-21  03:12:19",
-        "description": "緯創旗下緯謙科技今天（12/21）宣布國家主權AI算力平臺WiMaaS正式上線，緯謙利用國研院國網中心臺南機房部署自有GPU運算叢集，以模型即服務（Model as a Service，MaaS）模式，提供政府機關、企業及AI應用開發業者境內AI模型服務，首波鎖定政府、金融、醫療等對資料安全及法規遵循有較高要求的市場。不同於以GPU使用時間計費的算力租賃服務，WiMaaS採Token儲值制，使用者可依實際模型使用量付費。",
-        "source": "iThome"
-      },
-      {
         "title": "借鏡晶圓代工產業分工，數發部要以AI Token Factory打造臺灣主權AI生態系",
         "link": "https://www.ithome.com.tw/news/181525",
         "pubDate": "2026-12-21  03:12:09",
@@ -144,6 +130,20 @@
       }
     ],
     "cn_tech": [
+      {
+        "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？",
+        "link": "https://techorange.com/2026/12/22/e-l-f-beauty-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 06:00:00 +0800",
+        "description": "美國平價美妝品牌 e.l.f. Beauty 近期透過兩項 AI 應用，分別切入消費者的虛擬試妝體驗與社群互動。一方面，品牌與 AI 穿搭平台 Alta 展開為期一年的獨家合作，讓彩妝產品融入虛擬造型與購物流程；另一方面，則開發內部 AI 工具 E.l.fluencer，協助社群團隊處理大量消費者留言，將社群回覆率提升至 80% 以上。 76% 用戶想在虛擬分身試妝，e.l.f. 搶進 AI 穿搭平台 e.l.f. Beauty 與 AI 造型平台 Alta 展開合作，起點源自平台用戶對美妝功能",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元",
+        "link": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元 中央銀行 12 月 17 日公布報告指出，鴻海（Hon Hai）、廣達（Quanta）、聯發科（MediaTek）等 12 家 AI 伺服器組裝及客製化晶片（ASIC）設計業者，今年前三季合計營收年增 51%，營業利益成長 54.7%。然而，營業活動現金流由去年同期新台幣 330 億元轉為負 6,760 億元，扣除資本支出後，自由現金流由負 1,607 億元擴大至負 9",
+        "source": "TechOrange"
+      },
       {
         "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
         "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -234,23 +234,23 @@
         "pubDate": "Mon, 21 Dec 2026 05:30:00 +0800",
         "description": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊NVIDIA 傳 GPU 租金每小時先收 5 美元！擴大算力服務商審查責任 NVIDIA 日前宣布，將針對海外區域型雲端業者推動 AI 運算設備租賃模式，由 NVIDIA 保留設備所有權。據《Bloomberg》12 月 17 日報導，NVIDIA 已提出新一代 Vera Rubin 200 晶片的多年期租賃分潤方案，以每顆 GPU 每小時租金 8 美元為例，前約 5 美元歸 NVIDIA，其餘約 3 美元歸雲端業者，超過 8 美元的部分再由雙",
         "source": "TechOrange"
-      },
-      {
-        "title": "AI 做 80%、設計師收尾 20%：Best Buy 如何重新分配內容產線的人機分工",
-        "link": "https://techorange.com/2026/12/18/best-buy-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 18 Dec 2026 18:12:57 +0800",
-        "description": "過去一年，北美最大消費性電子零售商 Best Buy 新增了近 35 萬件數位素材，系統內的資產總量更突破 140 萬件。當素材必須同時流向實體門市、電商、零售媒體、第三方市集與企業業務等通路，最大的瓶頸早已不是「做不夠快」，而是分散在 22 套系統裡的檔案彼此孤立、權限混亂，缺少共通的標註與分類，素材越多，誤用與重工的風險就越高。 為了解決這個問題，Best Buy 整合 Adobe Experience Manager Assets、Adobe Workfront 與 Adobe Firef",
-        "source": "TechOrange"
-      },
-      {
-        "title": "Claude 新增跨 App 語音擬稿功能，主打不截圖、讀取文字須經授權，和 Skydive 有何不同？",
-        "link": "https://techorange.com/2026/12/18/claude-voice-quick-write-cross-app/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 18 Dec 2026 15:57:11 +0800",
-        "description": "Anthropic 於美國時間 12/17 更新 Claude 的語音功能，讓語音不再只能在 Claude 視窗裡使用。Mac、Windows 與 Linux 桌面版新增測試版的快速撰寫（Quick write），使用者在電腦上幾乎任何 App 或網站按住快捷鍵說話，就能把口語整理成文字，或請 Claude 代擬回覆；語音模式則能用語音交辦 Claude 製作簡報、撰寫文件或更新試算表。 《TechCrunch》指出，各家 AI 公司都在搶年底假期前推出語音功能與模型，OpenAI 美國時間 1",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "pubDate": "Tue, 22 Dec 2026 00:23:31 +0530",
+        "description": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+        "pubDate": "Tue, 22 Dec 2026 00:03:29 +0530",
+        "description": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.\n\nThey named the targets for the first tim",
+        "source": "TheHackerNews"
+      },
       {
         "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
         "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -301,11 +301,32 @@
         "source": "BleepingComputer"
       },
       {
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "pubDate": "Mon, 21 Dec 2026 23:39:44 +0530",
+        "description": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "pubDate": "Mon, 21 Dec 2026 23:26:57 +0530",
+        "description": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
         "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
         "pubDate": "Mon, 21 Dec 2026 20:40:41 +0530",
         "description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "pubDate": "Mon, 21 Dec 2026 18:00:16 -0500",
+        "description": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -336,117 +357,89 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+        "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "pubDate": "Mon, 21 Dec 2026 16:02:55 -0500",
+        "description": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "pubDate": "Mon, 21 Dec 2026 14:02:59 -0500",
+        "description": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
         "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
         "pubDate": "Mon, 21 Dec 2026 12:57:23 +0530",
         "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) empl",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "LastPass warns of new phishing attacks targeting master passwords",
-        "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-        "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500",
-        "description": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Coinbase data breach exposes customer KYC verification information",
-        "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-        "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500",
-        "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-        "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-        "pubDate": "Mon, 21 Dec 2026 10:01:11 -0500",
-        "description": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Nestlé data breach exposed information of 1 million accounts",
-        "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-        "pubDate": "Mon, 21 Dec 2026 07:56:24 -0500",
-        "description": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "European railway operator Eurostar discloses data breach",
-        "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-        "pubDate": "Mon, 21 Dec 2026 06:38:02 -0500",
-        "description": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-        "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-        "pubDate": "Fri, 18 Dec 2026 23:15:31 +0530",
-        "description": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-        "pubDate": "Fri, 18 Dec 2026 23:14:35 +0530",
-        "description": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\n",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
       {
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-        "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
-        "description": "\"If it replaces human creativity, then there's a problem.\"",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+        "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
         "source": "TechCrunch"
       },
       {
-        "title": "US Senate passes new chip export controls",
-        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "pubDate": "Sun, 20 Dec 2026 21:05:06 +0000",
-        "description": "The House could take up the bill on Monday.",
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+        "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
+        "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
         "source": "TechCrunch"
       },
       {
-        "title": "The underrated pleasures of an internet radio",
-        "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-        "pubDate": "Sun, 20 Dec 2026 18:34:00 +0000",
-        "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "pubDate": "Mon, 21 Dec 2026 21:41:00 +0000",
+        "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
         "source": "TechCrunch"
       },
       {
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-        "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
-        "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+        "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "source": "TechCrunch"
       },
       {
-        "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-        "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-        "pubDate": "Sun, 20 Dec 2026 17:05:00 +0000",
-        "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
+        "description": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
         "source": "TechCrunch"
       },
       {
-        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-        "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-        "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
-        "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+        "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
         "source": "TechCrunch"
       },
       {
-        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-        "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
-        "description": "NYC passed a separate ban on December 12.",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
+        "description": "Pricing will remain the same for both models.",
         "source": "TechCrunch"
       },
       {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
-        "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
+        "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
+        "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
         "source": "TechCrunch"
       },
       {
@@ -457,14 +450,14 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
         "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
         "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
-        "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
         "source": "TechCrunch"
       },
       {
-        "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
         "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
         "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
         "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
@@ -481,56 +474,49 @@
         "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
         "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
         "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
-        "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+        "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
         "source": "TechCrunch"
       },
       {
-        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
         "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
         "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
         "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
         "source": "TechCrunch"
       },
       {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
-        "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-        "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-        "pubDate": "2026-12-21T12:22:16-05:00",
-        "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customer",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "pubDate": "2026-12-21T18:05:26-05:00",
+        "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includ",
         "source": "TheVerge"
       },
       {
-        "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-        "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-        "pubDate": "2026-12-21T10:45:26-05:00",
-        "description": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multi",
+        "title": "Congress approves warrantless surveillance — but swears change is coming",
+        "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+        "pubDate": "2026-12-21T17:37:01-05:00",
+        "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' commun",
         "source": "TheVerge"
       },
       {
-        "title": "The AirPods Max 2 are still down to their lowest price",
-        "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-        "pubDate": "2026-12-21T10:42:24-05:00",
-        "description": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are ",
+        "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+        "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+        "pubDate": "2026-12-21T16:42:20-05:00",
+        "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support f",
         "source": "TheVerge"
       },
       {
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-        "pubDate": "2026-12-21T10:00:00-05:00",
-        "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intre",
+        "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+        "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+        "pubDate": "2026-12-21T15:50:41-05:00",
+        "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white ",
         "source": "TheVerge"
       },
       {
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-        "pubDate": "2026-12-21T09:00:00-05:00",
-        "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amaz",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "pubDate": "2026-12-21T14:00:00-05:00",
+        "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days befor",
         "source": "TheVerge"
       }
     ],
