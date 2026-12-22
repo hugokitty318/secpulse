@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T14:56:45.205348Z",
+  "ts": "2026-12-22T20:49:11.996734Z",
   "tabs": {
     "cn_sec": [
       {
@@ -252,6 +252,27 @@
     ],
     "en_sec": [
       {
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "pubDate": "Tue, 22 Dec 2026 23:12:41 +0530",
+        "description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said y",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+        "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530",
+        "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nT",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530",
+        "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecur",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
         "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
         "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
@@ -273,11 +294,32 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "German police investigate teen behind AI-built Prime Market drug platform",
+        "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+        "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500",
+        "description": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
         "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
         "pubDate": "Tue, 22 Dec 2026 13:03:08 +0530",
         "description": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "pubDate": "Tue, 22 Dec 2026 11:32:08 -0500",
+        "description": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "pubDate": "Tue, 22 Dec 2026 10:36:47 -0500",
+        "description": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -343,56 +385,63 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-        "pubDate": "Sun, 20 Dec 2026 22:53:54 -0500",
-        "description": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authen",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-        "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-        "pubDate": "Sun, 20 Dec 2026 10:26:44 -0500",
-        "description": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-        "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-        "pubDate": "Sat, 19 Dec 2026 10:26:32 -0500",
-        "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
         "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
         "pubDate": "Mon, 21 Dec 2026 23:39:44 +0530",
         "description": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-        "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-        "pubDate": "Mon, 21 Dec 2026 23:26:57 +0530",
-        "description": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-        "pubDate": "Mon, 21 Dec 2026 20:40:41 +0530",
-        "description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Yazio data breach exposes personal data of 26.5 million users",
-        "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-        "pubDate": "Mon, 21 Dec 2026 18:00:16 -0500",
-        "description": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
+        "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "pubDate": "Tue, 22 Dec 2026 20:30:12 +0000",
+        "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "pubDate": "Tue, 22 Dec 2026 17:21:13 +0000",
+        "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
+        "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "pubDate": "Tue, 22 Dec 2026 16:36:21 +0000",
+        "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
+        "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Are we in the middle of the next crypto war?",
+        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+        "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+        "source": "TechCrunch"
+      },
       {
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -450,87 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Another AI employee leaves Google over frontier pacing concerns",
-        "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-        "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
-        "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-        "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-        "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
-        "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Proton takes on Google Translate with a privacy-focused translation service",
-        "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-        "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
-        "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Earendil releases Pi Roam, an open source agentic operating system",
-        "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-        "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
-        "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-        "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-        "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
-        "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-        "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-        "pubDate": "Mon, 21 Dec 2026 14:56:40 +0000",
-        "description": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-        "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
-        "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Cheap stuff that doesn’t suck, take 4",
-        "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-        "pubDate": "2026-12-22T09:44:11-05:00",
-        "description": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our va",
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "pubDate": "2026-12-22T14:43:10-05:00",
+        "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have",
         "source": "TheVerge"
       },
       {
-        "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-        "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-        "pubDate": "2026-12-22T09:09:36-05:00",
-        "description": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "pubDate": "2026-12-22T08:27:18-05:00",
-        "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtabl",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Xbox is down, stopping users from signing in and playing games",
+        "title": "Xbox service is ‘back to normal’ after this morning’s outage",
         "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-        "pubDate": "2026-12-22T08:07:33-05:00",
-        "description": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggestin",
+        "pubDate": "2026-12-22T14:33:44-05:00",
+        "description": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacte",
         "source": "TheVerge"
       },
       {
-        "title": "The Arc browser is dead. It’s also everywhere",
-        "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-        "pubDate": "2026-12-22T08:00:00-05:00",
-        "description": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about",
+        "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+        "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+        "pubDate": "2026-12-22T12:49:44-05:00",
+        "description": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, includin",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Amazon is now knocking more than 80 percent off select streaming services",
+        "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+        "pubDate": "2026-12-22T11:00:00-05:00",
+        "description": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add",
+        "source": "TheVerge"
+      },
+      {
+        "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+        "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+        "pubDate": "2026-12-22T10:19:40-05:00",
+        "description": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' persona",
         "source": "TheVerge"
       }
     ],
