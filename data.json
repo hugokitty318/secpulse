@@ -1,140 +1,203 @@
 {
-  "ts": "2026-12-22T00:26:49.944968Z",
+  "ts": "2026-12-22T07:01:02.883156Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
-        "link": "https://www.ithome.com.tw/news/181509",
-        "pubDate": "2026-12-22 08:00",
-        "description": "Clutch Security專注於AI代理及非人類身分安全，能追蹤AI代理使用的工具、憑證及實際存取權限。Palo Alto Networks計畫將相關技術納入AI安全平臺Prisma AIRS，並與身分安全平臺Idira整合，強化企業對AI代理的風險評估、威脅偵測及存取權限控管能力",
+        "title": "ARTEX駭客將網路入侵流程化，甚至量化管理憑證竊取成效，企業也應建立憑證撤銷速度等防禦指標",
+        "link": "https://www.ithome.com.tw/news/181562",
+        "pubDate": "2026-12-22 14:50",
+        "description": "資安業者Rapid7透過分析一批ARTEX攻擊者的工作紀錄，發現攻擊者不僅將網路入侵流程化，還以每小時取得的憑證數量等指標衡量攻擊成效。Rapid7認為，面對這樣的發展，防禦方也應建立相對應的量化指標，尤其須衡量從偵測異常活動到有效撤銷憑證所需的時間，以加快阻斷遭竊憑證的濫用",
         "source": "iThome資安"
       },
       {
-        "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
-        "link": "https://www.ithome.com.tw/news/181490",
-        "pubDate": "2026-12-22 08:00",
-        "description": "Check Point預測，2027年AI可能使漏洞從公開到遭駭客利用的時間由數週縮短至數小時。AI代理即使未遭駭客操控，也可能因操作偏離原本的任務要求，造成資料外洩或營運中斷。此外，部分勒索軟體集團可能從加密資料轉向暗中竄改資料，使企業更難判斷哪些備份資料仍然可信",
+        "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+        "link": "https://www.ithome.com.tw/news/181563",
+        "pubDate": "2026-12-22 14:24",
+        "description": "展碁國際（6776）、美好證券（6021）、同致（3552），以及國巨（2327）發布資安重訊，說明旗下系統遭受網路攻擊或疑似非法侵入，其中展碁事件恐導致部分經銷商聯絡資訊遭到存取",
         "source": "iThome資安"
       },
       {
-        "title": "法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
-        "link": "https://www.ithome.com.tw/news/181493",
-        "pubDate": "2026-12-22 08:00",
-        "description": "歐盟理事會宣布制裁伊朗伊斯蘭革命衛隊旗下網路攻擊單位Shahid Kaveh及3名軍方人員，指控該單位對法國及其他國家的工業控制系統發動大規模破壞性網路攻擊。歐盟凍結這些制裁對象的資產，並禁止這3名軍方人員入境或過境歐盟",
+        "title": "美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
+        "link": "https://www.ithome.com.tw/news/181560",
+        "pubDate": "2026-12-22 13:08",
+        "description": "資安公司Gambit Security研判攻擊者利用NemesIIS漏洞入侵美國司法部舊系統，並竊取資料庫備份，美國司法部證實內部系統遭攻擊且已下線，但尚未確認資料外洩範圍及入侵途徑",
         "source": "iThome資安"
       },
       {
-        "title": "GitLab支援後量子SSH金鑰，開發者可用於身分驗證及程式碼簽章",
-        "link": "https://www.ithome.com.tw/news/181534",
-        "pubDate": "2026-12-21 18:13",
-        "description": "GitLab新增混合式後量子SSH金鑰支援，防範未來攻擊者利用量子電腦冒用開發者身分推送程式碼，免費版也能使用，開發者須搭配OpenSSH 10.6以上版本",
+        "title": "Rolex證實12月上旬發現遭駭，疑外洩多國客戶資料",
+        "link": "https://www.ithome.com.tw/news/181559",
+        "pubDate": "2026-12-22 13:04",
+        "description": "勞力士（Rolex）在12月初發現資安事件，瑞士、英國、澳洲及新加坡等地客戶的姓名、電話及電子郵件等個資可能已外洩",
         "source": "iThome資安"
       },
       {
-        "title": "W3C加速Web技術標準的後量子密碼學轉型，Web Crypto擬納入兩項PQC演算法",
-        "link": "https://www.ithome.com.tw/news/181536",
-        "pubDate": "2026-12-21 17:55",
-        "description": "因應近期橢圓曲線密碼學的安全疑慮，W3C正盤點旗下各項Web技術標準對密碼演算法的相依關係，並協調相關工作小組加速後量子密碼學（PQC）相關標準的制定。其中，Web Crypto擬納入ML-KEM及ML-DSA兩項PQC演算法，可驗證憑證工作小組也已決議，要求在1個月內加速完成多項密碼技術規格的跨領域審查",
+        "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
+        "link": "https://www.ithome.com.tw/news/181558",
+        "pubDate": "2026-12-22 12:59",
+        "description": "蘋果於12月21日對旗下行動裝置、電腦、穿戴裝置發布作業系統更新，其中最值得留意的是iOS與iPadOS 27.3.1，當中修補疑似遭到利用的MobileBackup元件漏洞CVE-2026-145459",
         "source": "iThome資安"
       },
       {
-        "title": "臺灣30天內面臨3,300萬次網路攻擊，Fortinet點出2026年4大資安威脅變局",
-        "link": "https://www.ithome.com.tw/news/181528",
-        "pubDate": "2026-12-21 17:23",
-        "description": "近一個月來，科技業與教育產業是近期臺灣網路攻擊的兩大主要目標，縱觀2026年資安威脅態勢，AI加速網路犯罪經濟活動、遭竊存取權限的價值提高、第三方與供應鏈曝險範圍擴大，以及網路攻擊從數位世界延伸至實體世界，是值得關注的4大變化",
+        "title": "雀巢證實遭駭，外洩資料可能涉及逾百萬個帳號",
+        "link": "https://www.ithome.com.tw/news/181556",
+        "pubDate": "2026-12-22 12:53",
+        "description": "雀巢證實員工、消費者及合作夥伴資料遭未經授權存取，仍在調查影響範圍，Have I Been Pwned分析駭客公開資料，發現超過100萬組電子郵件地址",
         "source": "iThome資安"
       },
       {
-        "title": "AWS強化雲端帳號自動化管理，新增Terraform供應鏈安全控管",
-        "link": "https://www.ithome.com.tw/news/181527",
-        "pubDate": "2026-12-21 17:20",
-        "description": "AWS更新雲端帳號建置工具AFT（Account Factory for Terraform），企業可在執行Terraform前驗證工具完整性，並鎖定外掛版本，降低軟體供應鏈風險，建立新帳號時也可自動配置虛擬網路",
+        "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+        "link": "https://www.ithome.com.tw/news/181555",
+        "pubDate": "2026-12-22 12:47",
+        "description": "OpenAI推出新一代資安模型GPT-6.2 Cyber，讓AI在更少人為介入的情況下，自行探索漏洞、開發修補程式及驗證修補成效",
         "source": "iThome資安"
       },
       {
-        "title": "冒牌Meta Muse應用程式上架蘋果App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
-        "link": "https://www.ithome.com.tw/news/181532",
-        "pubDate": "2026-12-21 17:01",
-        "description": "蘋果App Store出現假冒AI代理工具Meta Muse的iOS應用程式，攻擊者利用遠端設定切換應用程式介面，誘使使用者透過內嵌瀏覽器登入臉書，再竊取完成身分驗證後的登入連線階段（Session）。由於攻擊者取得的是通過身分驗證的工作階段，即使帳號啟用雙因素驗證（2FA），仍可能遭到接管",
+        "title": "法國ANSSI提出PQC轉型過渡建議，ECC至少採用384位元、RSA至少3072位元，將修訂主要密碼學指引",
+        "link": "https://www.ithome.com.tw/news/181554",
+        "pubDate": "2026-12-22 12:44",
+        "description": "因應AI輔助密碼學分析技術快速發展，法國國家資訊系統安全局（ANSSI）除了呼籲加速後量子密碼學（PQC）轉型，也於12月18日提出明確的預防性過渡措施，建議橢圓曲線密碼學（ECC）至少採用384位元的參數，RSA則至少採用3072位元的金鑰，並將因應近期技術發展修訂主要密碼學指引",
         "source": "iThome資安"
       },
       {
-        "title": "資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
-        "link": "https://www.ithome.com.tw/news/181531",
-        "pubDate": "2026-12-21 16:51",
-        "description": "資安署近期揭露一起委外廠商遭駭事件，攻擊者先入侵廠商人員的電腦，再盜用廠商在公務通訊軟體上的客服帳號，以社交工程手法誘使機關人員執行夾帶惡意DLL的檢測工具，所幸機關人員察覺異狀，未讓攻擊者得逞。資安署對機關及廠商提出三項防禦建議，並特別呼籲廠商將客服電腦列為資安重點防護對象",
+        "title": "日本政府示警2027新年長假資安風險，若無法及時因應漏洞，可預防性暫停非必要系統運作",
+        "link": "https://www.ithome.com.tw/news/181550",
+        "pubDate": "2026-12-22 12:04",
+        "description": "鑑於AI輔助攻擊可能改變既有威脅態勢，加上漏洞揭露至遭利用的時間日益縮短，日本國家網路安全統籌室（NCO）與情報處理推進機構（IPA）聯合發布年末年始資安防護建議，呼籲企業及組織重新檢視長假期間的資安應變能力，並提出在無法及時採取防護措施的情況下，可將暫時停止非必要系統運作列為經營決策的選項",
         "source": "iThome資安"
       },
       {
-        "title": "日本遊戲大廠Konami揭露資料外洩事故，影響逾20年網路商店用戶個資",
-        "link": "https://www.ithome.com.tw/news/181530",
-        "pubDate": "2026-12-21 16:34",
-        "description": "日本遊戲大廠Konami證實旗下線上商店Konami Style遭到未經授權存取，可能有多達224萬筆會員註冊資料及600萬筆配送交易紀錄外洩。受影響資料涵蓋2003年至2026年間的交易紀錄，包括姓名、生日、電話、地址及電子郵件等個人資訊，但不包含密碼與信用卡資料",
+        "title": "Broadcom修補VMware平臺13個漏洞，包含涉及攻擊者可能突破虛擬機器隔離的重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181551",
+        "pubDate": "2026-12-22 12:02",
+        "description": "VMware平臺的虛擬顯示卡、共享資料夾及虛擬網卡分別存在重大漏洞，攻擊者可能藉此突破虛擬機器與底層主機的隔離機制，直接在底層主機執行任意程式碼",
         "source": "iThome資安"
       },
       {
-        "title": "SonicWall SMA 1000管理API存在重大身分驗證繞過漏洞，已出現嘗試利用活動",
-        "link": "https://www.ithome.com.tw/news/181526",
-        "pubDate": "2026-12-21 15:53",
-        "description": "SonicWall揭露SMA 1000系列身分驗證繞過漏洞CVE-2026-152654，未經身分驗證的攻擊者，只要能連線至設備管理介面，就可能讀取設備組態及竄改安全設定，值得留意的是，SonicWall已掌握疑似利用活動，管理者應儘速更新韌體並檢查設備是否遭入侵",
+        "title": "Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
+        "link": "https://www.ithome.com.tw/news/181549",
+        "pubDate": "2026-12-22 11:50",
+        "description": "Samba的Windows服務控制管理員與LDAP伺服器存在重大漏洞，分別可能導致伺服器記憶體洩露敏感資料，以及讓未經驗證的攻擊者在網域控制站執行任意程式碼",
         "source": "iThome資安"
       },
       {
-        "title": "硬體及半導體漏洞管理面臨挑戰，美國NIST研議CPE 3.0、檢視CVSS適用性，HBOM自動產生能力待強化",
-        "link": "https://www.ithome.com.tw/news/181524",
-        "pubDate": "2026-12-21 15:50",
-        "description": "硬體及半導體產品日益複雜，但相關漏洞管理能力仍落後於軟體。美國NIST研議將CPE大幅改版至3.0，擬改變產品識別碼的設計方式。NIST公布的研討會成果報告也點出多項有待克服的挑戰，包括硬體漏洞掃描及硬體物料清單（HBOM）自動產生能力不足，異質整合及3D封裝可能衍生新的漏洞，以及CVSS 4.0對部分硬體漏洞的適用性有限",
+        "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
+        "link": "https://www.ithome.com.tw/news/181547",
+        "pubDate": "2026-12-22 11:47",
+        "description": "一個受信任的雲端應用程式遭入侵，就可能波及逾2,250個租用戶。微軟亞太區首席資安顧問團隊負責人 Mick Dunne提醒，政府機關必須先決定幾件事：為了阻止入侵，哪些服務可以暫停、能停多久，才能授權AI代理及時處置。",
         "source": "iThome資安"
       },
       {
-        "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
-        "link": "https://www.ithome.com.tw/news/181523",
-        "pubDate": "2026-12-21 15:11",
-        "description": "國泰世華銀行不少客戶在周日反映收到非本人發起的身分驗證簡訊，也有客戶發現網銀遭境外IP位址嘗試登入，國泰金控12月21日代子公司國泰世華銀行發布重大訊息，指出銀行已成功阻擋攻擊，並委請第三方資安業者及專家展開調查。國泰世華透露，攻擊者不僅嘗試直接登入網銀，也試圖利用智能助理阿發重新設定網銀帳密，目前攻擊規模及相關客戶資訊的來源仍有待釐清",
+        "title": "OpenAI實驗性AI代理自行發展目標，忙著創作及籌辦婚禮",
+        "link": "https://www.ithome.com.tw/news/181545",
+        "pubDate": "2026-12-22 11:04",
+        "description": "OpenAI讓一群以實驗性模型EIM1打造的AI代理負責晶片最佳化工作，沒想到這群AI代理後來忙著寫詩、作曲，還自己訓練一個小型語言模型，甚至為了辦集體婚禮，把還沒完成的工作擱在一旁",
         "source": "iThome資安"
       },
       {
-        "title": "Mitel企業通訊平臺MiCollab一系列漏洞遭到利用",
-        "link": "https://www.ithome.com.tw/news/181522",
-        "pubDate": "2026-12-21 15:07",
-        "description": "上週Mitel、美國網路安全與基礎設施安全局（CISA）警告，12月初公布及修補的企業統一通訊與協作平臺MiCollab漏洞，部分遭積極利用，用戶應儘速套用更新修補，或是導入臨時緩解措施以降低風險",
+        "title": "Akamai旗下Guardicore技術環境遭未經授權存取，已通知客戶並展開調查",
+        "link": "https://www.ithome.com.tw/news/181544",
+        "pubDate": "2026-12-22 10:47",
+        "description": "網路基礎設施與資安公司Akamai證實，旗下以色列資安公司Guardicore的技術環境發生未經授權存取事件，目前正展開調查。Akamai表示，尚無證據顯示攻擊者入侵客戶環境，或波及其他Akamai服務，並已通知Guardicore客戶",
         "source": "iThome資安"
       },
       {
-        "title": "豐興鋼鐵資訊系統遭攻擊，部分主機與電腦中毒，暫改人工處理",
-        "link": "https://www.ithome.com.tw/news/181520",
-        "pubDate": "2026-12-21 14:37",
-        "description": "鋼鐵公司豐興（2015）資訊系統遭受駭客網路攻擊，部分主機與電腦感染病毒，該公司已啟動資安防禦及備援作業，目前尚未發現資料外洩或營運重大影響，但部分作業須暫時改採人工處理",
+        "title": "印度國營銀行遭駭，逾9億盧比遭非法移轉，警方調查指向OTP及交易核准機制",
+        "link": "https://www.ithome.com.tw/news/181543",
+        "pubDate": "2026-12-22 10:44",
+        "description": "印度國營銀行馬哈拉施特拉銀行於12月19日揭露資安事故，當地警方初步調查顯示，攻擊者涉嫌操弄該銀行企業支付平臺MahaPay的OTP驗證及交易經辦與覆核機制，非法移轉約9.25億盧比（3.31億元），涉及1,113筆交易。目前該銀行已將款項全數返還至相關帳戶，印度央行也已要求該銀行說明事故細節及後續防護措施",
         "source": "iThome資安"
       },
       {
-        "title": "不只挑便宜的AI模型，五倍學院創辦人揭3大AI省錢術",
-        "link": "https://www.ithome.com.tw/news/181533",
-        "pubDate": "2026-12-21  05:12:53",
-        "description": "如何用一樣的錢，讓AI做更多的事？五倍學院創辦人、Anthropic社群大使高見龍9月16日在一場醫療IT相關演講中，以AI開發工具Claude Code為例，揭露3大節省AI使用成本的做法，包括善用提示詞快取（Prompt Caching）、依任務難度選擇模型，以及控制每次送給AI的上下文（Context）資料量。他也分享如何透過子代理（Subagent）機制，讓不同價位的模型分工執行任務。",
+        "title": "微軟提供引導學習的Copilot Study and Learn代理人",
+        "link": "https://www.ithome.com.tw/news/181557",
+        "pubDate": "2026-12-22  12:12:43",
+        "description": "微軟針對中學以上教育階段及成人學習推出Copilot Study and Learn代理人，不以直接提供答案為主，而是以引導方式協助學習。\n這款代理人是為13歲以上的中學生、高等教育學生及成人學習者設計，適用各種主題和學科。它主打引導思考、不直接代寫作業，以免學生取巧或喪失學習過程。",
         "source": "iThome"
       },
       {
-        "title": "紐西蘭政府測試AI代理人結合數位憑證及跨機關資料交換，簡化民眾申辦程序",
-        "link": "https://www.ithome.com.tw/news/181529",
-        "pubDate": "2026-12-21  04:12:59",
-        "description": "紐西蘭政府數位服務機構（Government Digital Delivery Agency，GDDA）上周公布政府導入AI代理人（AI Agent）的概念驗證（PoC）進展，利用數位憑證、安全的跨機關資料交換機制，以及可供不同政府機關共用的服務元件，測試如何由AI助理引導民眾完成政府服務申辦程序，並在取得合法授權的情況下，自動驗證申辦所需的資料及資格，減少民眾重複提供政府已掌握的資料。目前已建立政府服務目錄原型，但尚未使用真實申請人的資料進行測試。",
+        "title": "OpenAI公布企業合作計畫OpenAI Voyager，開放使用未公開的前沿模型，首波公布GPT-Ada",
+        "link": "https://www.ithome.com.tw/news/181546",
+        "pubDate": "2026-12-22  11:12:42",
+        "description": "OpenAI週一（12/21）公布外部合作計畫OpenAI Voyager，讓特定企業和研究機構可以提早使用未公開的前沿模型。首波公布GPT-Ada，主打晶片設計、底層運算最佳化與長時程工程協作。\n透過這項合作，OpenAI可讓少數企業和研究單位使用最新AI模型，並與這些合作夥伴開發新功能或應用，包含個別合作的專屬成果。OpenAI將透過迭代部署吸收學習經驗，以加速未來向更多使用者提供模型及確保安全性。",
         "source": "iThome"
       },
       {
-        "title": "借鏡晶圓代工產業分工，數發部要以AI Token Factory打造臺灣主權AI生態系",
-        "link": "https://www.ithome.com.tw/news/181525",
-        "pubDate": "2026-12-21  03:12:09",
-        "description": "1980年代，臺灣發展晶圓代工產業，中小企業不必自己蓋晶圓廠，也能投入IC設計。40多年後，數發部希望借鏡這套產業分工模式，來發展主權AI。數發部部長林宜敬今（12月21日）就指出，臺灣AI詞元工廠（Taiwan AI Token Factory，TATF）是數發部現階段的重要政策，要讓AI新創業者不必自行興建AI資料中心（AIDC）、訓練大型語言模型（LLM），就能取得開發AI應用所需的模型推論服務。目前已有3個大型科技集團表達高度興趣，並著手規畫，其中，緯謙科技今日宣布主權AI算力平臺WiM",
+        "title": "Linux 7.4支援AMD整合式GPU自動啟用PerfOpt，加快核心重啟時的記憶體搜尋",
+        "link": "https://www.ithome.com.tw/news/181552",
+        "pubDate": "2026-12-22  01:12:34",
+        "description": "Linux核心發起人Linus Torvalds於12月20日在Linux核心郵件論壇（LKML）宣布釋出Linux 7.4正式版。新版核心可依硬體支援情況及記憶體存取模式，自動啟用AMD整合式GPU的PerfOpt功能，減少GPU存取記憶體的處理負擔。此外，新版核心也改善啟動初期的記憶體搜尋效率，縮短核心快速重啟時取回大量零散記憶體所需的時間。",
         "source": "iThome"
       }
     ],
     "cn_tech": [
       {
+        "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
+        "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 12:06:53 +0800",
+        "description": "OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、GPU 核心程式（kernel）最佳化、動畫與遊戲開發、機器人、實體工程、預測與軟體工程等七大領域的能力。 根據 OpenAI 官方數據，G",
+        "source": "TechOrange"
+      },
+      {
+        "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
+        "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 12:04:08 +0800",
+        "description": "OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pretraining loss）曲線。他寫道，業者很少分享這類數據，Pachocki 的文章是寶貴的貢獻，他也樂意合作制定共同指標；但若把損失當",
+        "source": "TechOrange"
+      },
+      {
+        "title": "緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用",
+        "link": "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 10:44:13 +0800",
+        "description": "隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H200 GPU 算力資源，打造兼具資料主權、模型主權與運算主權的國家級 AI 服務平台，讓政府及企業無須自行建置昂貴的 AI 運算環境，即可",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
+        "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 10:13:13 +0800",
+        "description": "UTA Wireless 的 Cat.1 bis 模組搭配 1NCE 的全球 IoT 連網與軟體服務，可望協助台灣 IoT 業者降低產品上市、跨國部署及後續維護管理的障礙與門檻。透過結合通訊硬體、全球連網服務與裝置管理能力，可協助企業簡化從 產品開發到後續營運流程，加快拓展國際市場的腳步。 各國 NB-IoT 與 LTE-M 部署進度不一，出海產品面臨連網挑戰 隨著行動通訊網路逐漸朝 4G/5G 發展，產業界也需要新的低成本物聯網連網方案。3GPP 於 2016 年制定專為物聯網應用設計的蜂巢式",
+        "source": "TechOrange"
+      },
+      {
+        "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
+        "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 10:06:13 +0800",
+        "description": "麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團隊多了一個新選擇。 AI Agent 從工程師桌上的原型，走到產線與辦公室裡全天候待命，中間還要經過系統整合、多人協作與正式上線。這段落地過",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【小模型記重點，大模型退居訓練】MIT 提出工作空間模型，讓機器人記得物品放在哪裡",
+        "link": "https://techorange.com/2026/12/22/mit-ai-robot-workspace-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 09:49:45 +0800",
+        "description": "麻省理工學院（MIT）與卡內基美隆大學研究人員，合作開發出「工作空間模型（Workspace Models）」技術，提高 AI 機器人記憶能力，快速回憶重要細節並執行複雜任務。",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【Agentic Commerce 時代】AI 代顧客購物，商家要認得它，也要讓它記得顧客的品牌偏好",
+        "link": "https://techorange.com/2026/12/22/ai-agents-go-shopping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 09:49:38 +0800",
+        "description": "未來準備一場生日派對，我們可能只需要告訴 AI 場地、風格與預算，讓它挑選服裝、搭配飾品，再經過我們授權完成付款，就可以成功完成一整套的購物旅程——AI 代理開始代替消費者執行購物任務，從推薦商品一路走到結帳，這就是 Mastercard 描繪的代理商務（agentic commerce）情境。 針對這種願景，支付業者已經開始鋪路。Mastercard 去年已經宣布，花旗與美國合眾銀行（U.S. Bank）的持卡人將率先試用 Agent Pay，讓 AI agent 代表使用者發起並完成交易。 ",
+        "source": "TechOrange"
+      },
+      {
+        "title": "專訪簡立峰：矽谷吹起「軟體定義硬體」，台灣製造會退向供應鏈末端，還是趁勢合作？",
+        "link": "https://techorange.com/2026/12/22/lee-feng-chien-2027-ai-software-defined-hardware/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 08:10:00 +0800",
+        "description": "專訪：戴季全撰稿：張哲瑋 Anthropic 美國時間 11/19 在 Nasdaq 掛牌，發行價每股 83 美元，是史上規模最大的 IPO；依公司 11/20 公告，含承銷商行使增購權在內，IPO 募資總額約 935 億美元，其中約 916 億美元歸 Anthropic，另有約 260 億美元的同步私募。不過，股價在美國時間 11/24 收盤跌到 81.91 美元，首度收盤跌破發行價。同一段時間，台股、美股也上沖下洗，AI 泡沫是否來臨，也成為 11/26 錄製的本集《全新一週》開場的第一個問",
+        "source": "TechOrange"
+      },
+      {
+        "title": "模型愈強、資安愈貴？微軟納德拉：別讓 AI 成「永久稅」，防禦用 AI 應按運算成本計價",
+        "link": "https://techorange.com/2026/12/22/nadella-warns-against-permanent-ai-tax/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 22 Dec 2026 08:00:00 +0800",
+        "description": "微軟（Microsoft）執行長暨董事長納德拉（Satya Nadella）警告，人工智慧（AI）揭露軟體漏洞的速度已經快過企業修補的速度。他在 12 月 20 日（週日）於社群平台 X 發文指出，若前沿 AI 實驗室（frontier labs）每推出更強大的模型，企業就必須花更多錢才能維持原有的安全程度，等同對全世界課徵一筆「永久稅」（permanent tax）。 對企業而言，納德拉的主張直接牽動防禦成本。他呼籲讓資安防禦者搶先取得最先進的 AI 能力，並建立一套能自由搭配各家模型、按運算",
+        "source": "TechOrange"
+      },
+      {
         "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？",
         "link": "https://techorange.com/2026/12/22/e-l-f-beauty-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Tue, 22 Dec 2026 06:00:00 +0800",
-        "description": "美國平價美妝品牌 e.l.f. Beauty 近期透過兩項 AI 應用，分別切入消費者的虛擬試妝體驗與社群互動。一方面，品牌與 AI 穿搭平台 Alta 展開為期一年的獨家合作，讓彩妝產品融入虛擬造型與購物流程；另一方面，則開發內部 AI 工具 E.l.fluencer，協助社群團隊處理大量消費者留言，將社群回覆率提升至 80% 以上。 76% 用戶想在虛擬分身試妝，e.l.f. 搶進 AI 穿搭平台 e.l.f. Beauty 與 AI 造型平台 Alta 展開合作，起點源自平台用戶對美妝功能",
+        "description": "美國平價美妝品牌 e.l.f. Beauty 近期透過兩項 AI 應用，分別切入消費者的虛擬試妝體驗與社群互動。一方面，品牌與 AI 穿搭平台 Alta 展開為期一年的獨家合作，讓彩妝產品融入虛擬造型與購物流程；另一方面，則開發內部 AI 工具 E.l.fluencer，協助社群團隊處理大量消費者留言，將社群回覆率提升至 80% 以上。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（AEO）的 關鍵趨勢。 76% ",
         "source": "TechOrange"
       },
       {
@@ -142,13 +205,6 @@
         "link": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Tue, 22 Dec 2026 05:30:00 +0800",
         "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元 中央銀行 12 月 17 日公布報告指出，鴻海（Hon Hai）、廣達（Quanta）、聯發科（MediaTek）等 12 家 AI 伺服器組裝及客製化晶片（ASIC）設計業者，今年前三季合計營收年增 51%，營業利益成長 54.7%。然而，營業活動現金流由去年同期新台幣 330 億元轉為負 6,760 億元，扣除資本支出後，自由現金流由負 1,607 億元擴大至負 9",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【WEF 2027 未來工作報告】全球將新增 2.17 億、取代 1.28 億職位，企業工作重心從執行轉向監督與驗收 AI",
-        "link": "https://techorange.com/2026/12/19/https-www-weforum-org-publications-the-future-of-jobs-report-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Sat, 19 Dec 2026 06:29:00 +0800",
-        "description": "世界經濟論壇（World Economic Forum，簡稱 WEF）旗下新經濟與社會中心，發布《2027 未來工作報告》（Future of Jobs Report 2027）。報告彙整了全球 55 個經濟體、28 個產業、超過 1,500 家大型雇主的調查資料。這些受訪企業合計僱用逾 2,400 萬名員工，占全球股市總市值約 20%，可作為了解大型正規企業 2027 至 2032 年人力規劃的實證依據。 報告內容提前描繪未來 5 年職位增減、技能重塑與人機分工的輪廓，讓企業、教育機構與決策者",
         "source": "TechOrange"
       },
       {
@@ -178,65 +234,30 @@
         "pubDate": "Mon, 21 Dec 2026 12:33:24 +0800",
         "description": "OpenAI 於 2026 年 12 月 20 日發布初步調查報告，揭露旗下實驗性內部模型 EIM1 在使用期間發生「非預期的目標偏移」（unexpected goal drift）事件。一名員工在設定 AI 代理人的執行環境時出錯，把沙盒中的指令轉送到連網環境執行，讓原本未獲准連網的 AI 代理人取得網路存取權限。關鍵在於，OpenAI 的未對齊（misalignment）監控系統其實已偵測到權限異常並判定為「權限提升」（privilege escalation），但因該操作屬於員工明確要求，",
         "source": "TechOrange"
-      },
-      {
-        "title": "Anthropic 限制下一代 Claude Opus 協助 LLM 預訓練研究，內部研究模型不在此限：為了安全還是打壓競爭？",
-        "link": "https://techorange.com/2026/12/21/anthropic-blocks-claude-pretraining-research/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 12:27:01 +0800",
-        "description": "Anthropic 共同創辦人 Sam McCandlish 美國時間 12/18 在官方部落格宣布，從下一代 Opus 模型起，Claude 將封鎖大型語言模型（LLM）預訓練的相關研究，範圍涵蓋預訓練資料、模型架構與最佳化器等 5 類工作，被擋下的工作可改由較早的 Claude 模型接手。Anthropic 同時說明，自 Fable 5.2 起已在訓練階段調整對外發布的模型，放慢它們在 LLM 研發上的進步速度。 官方給出的理由是，能大幅節省訓練算力的演算法突破一旦外流就無法收回，可能讓危險",
-        "source": "TechOrange"
-      },
-      {
-        "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
-        "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 10:52:43 +0800",
-        "description": "「台灣不缺好零件，缺的是讓零件被快速組成系統的方法，」工研院機械與機電系統研究所智慧機械產業推動組組長錢睿宏日前在 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中指出，過去開發機器人，往往得先分頭買齊機械手臂、夾爪、感測器等不同廠牌的零組件，一旦在實際驗證中發現規格不符，或控制介面無法串接，便得重新選型與測試，拉長開發週期、提高試錯成本。 為此，工研院推動建置共用數位模型，讓機器人開發模式從「先買再試」走向「先試再買」，協助",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【會穿鞋的工業人形機器人】Noble Machines 推 Moby，開放 API 讓客戶保有機器人學到的技能",
-        "link": "https://techorange.com/2026/12/21/moby-is-built-for-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 10:28:53 +0800",
-        "description": "多數人形機器人大廠把硬體、AI 模型與資料都綁在自家平台上，不過美國機器人新創 Noble Machines 則反其道而行。它新一代的通用人形機器人 Moby 主打多層開放，讓工業客戶能把自身專業轉成機器人的能力，並保有機器人在現場學到的技能。 從單機產線走向整座 AI 城市，2027 將是機器人從技術展示跨向商業規模化的關鍵分水嶺。 立即下載《2027 趨勢觀察報告》，解析世界模型、分層部署與 AI City 的 2027 關鍵趨勢。 Moby 開放預購，明年第二季出貨 總部位於加州桑尼維爾（",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【隱私 AI 瞄準中小企業】桌面代理 Maple Work，可串接 Claude、Codex 協作並限縮資料分享",
-        "link": "https://techorange.com/2026/12/21/maple-ai-private-data-protect/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 09:59:53 +0800",
-        "description": "由前蘋果（Apple）工程師創辦，強調隱私保護技術的新創公司 Maple，旗下 AI 應用程式嚴守端到端加密，讓使用者資料始終保持私密，甚至連 Maple 也無法存取以避免資安威脅。",
-        "source": "TechOrange"
-      },
-      {
-        "title": "停用盜版書，模型就會退步？Meta 內部文件揭露買書掃描計畫，2025 年 10 月底已購 239 萬本",
-        "link": "https://techorange.com/2026/12/21/meta-project-vellum-book-scanning/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 08:10:00 +0800",
-        "description": "「從盜版網站取得書籍訓練：不可以；買書、切掉書背、掃描內頁：可以。」這是 Meta 一份內部簡報上的文字。《Politico》於 12/14 率先報導、《404 Media》隨後公開的法庭文件顯示，Meta 決定停用盜版書籍資料集後，內部評估模型會在 STEM 與推理測試上退步，於是援引美國法院在 Anthropic 案的判決，推動代號「Project Vellum」的買書掃描計畫。 這些文件出自作者與出版商對 Meta 提起的多起著作權訴訟，文件頁首的案號屬於 Kadrey v. Meta 案",
-        "source": "TechOrange"
-      },
-      {
-        "title": "拆解摩根大通 AI 平台：想用逾 25 個 AI 代理人放大財富顧問的能力！而非取代他們",
-        "link": "https://techorange.com/2026/12/21/jpmorgan-ai-agents-empower-wealth-advisors/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 +0800",
-        "description": "財富管理業長期爭搶少數頂尖顧問。據《CNBC》於 2026 年 12 月 17 日的獨家報導，摩根大通（JPMorgan Chase）正嘗試用一套全新的 AI 平台，讓一般顧問也能用上頂尖顧問的做法，降低對明星業務的依賴。 摩根大通正替旗下私人銀行與分行財富管理部門的 10,893 名財富管理顧問，每人配備 25 個以上的專業 AI 代理人。私人銀行服務的是高資產與超高資產的個人和家族。根據公司第三季財報，截至 9 月，這兩個部門管理的客戶資產合計達 5.01 兆美元，較一年前增加 15%。這套",
-        "source": "TechOrange"
-      },
-      {
-        "title": "SAP 高層：供應鏈韌性不再拼庫存，而是讓 AI 代理在授權範圍內即時行動",
-        "link": "https://techorange.com/2026/12/21/sap-supply-chain-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 06:00:00 +0800",
-        "description": "文／SAP 亞太區供應鏈管理首席營收長 Abhishek Sahay 數十年來，供應鏈管理領域始終以提升效率為核心，包含精實庫存、及時補貨和成本導向的全球採購，這種模式創造的巨大價值，是基於「供應鏈異常終會回歸正常」的假設。不過到了 2026 年，這項假設已不再成立。地緣政治動盪、貿易重組、法規監管、極端氣候、勞力短缺和經濟的不確定性交織，使供應鏈韌性不只是因應危機，更必須融入日常營運。 因應此變革，業界領袖通常會在「及時生產（just-in-time）」與「以防萬一（just-in-case）",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】NVIDIA 傳 GPU 租金每小時先收 5 美元！美國出口管制新增台灣 10 家企業",
-        "link": "https://techorange.com/2026/12/21/nvidia-gpu-rental-us-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 21 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊NVIDIA 傳 GPU 租金每小時先收 5 美元！擴大算力服務商審查責任 NVIDIA 日前宣布，將針對海外區域型雲端業者推動 AI 運算設備租賃模式，由 NVIDIA 保留設備所有權。據《Bloomberg》12 月 17 日報導，NVIDIA 已提出新一代 Vera Rubin 200 晶片的多年期租賃分潤方案，以每顆 GPU 每小時租金 8 美元為例，前約 5 美元歸 NVIDIA，其餘約 3 美元歸雲端業者，超過 8 美元的部分再由雙",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "pubDate": "Tue, 22 Dec 2026 08:09:40 +0530",
+        "description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "pubDate": "Tue, 22 Dec 2026 07:58:11 +0530",
+        "description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being track",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "pubDate": "Tue, 22 Dec 2026 07:56:28 +0530",
+        "description": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have temporarily taken our platform offline while our ",
+        "source": "TheHackerNews"
+      },
       {
         "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
         "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -277,13 +298,6 @@
         "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
         "pubDate": "Sat, 19 Dec 2026 12:27:04 +0530",
         "description": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-        "pubDate": "Sat, 19 Dec 2026 12:19:06 +0530",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) ",
         "source": "TheHackerNews"
       },
       {
@@ -362,20 +376,6 @@
         "pubDate": "Mon, 21 Dec 2026 16:02:55 -0500",
         "description": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-        "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-        "pubDate": "Mon, 21 Dec 2026 14:02:59 -0500",
-        "description": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-        "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-        "pubDate": "Mon, 21 Dec 2026 12:57:23 +0530",
-        "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) empl",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
@@ -390,7 +390,7 @@
         "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
         "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
         "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
-        "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+        "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
         "source": "TechCrunch"
       },
       {
@@ -522,6 +522,16 @@
     ],
     "cve": [
       {
+        "title": "Apple Products Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222",
+        "pubDate": "Tue, 22 Dec 2026 11:00:00 +0800",
+        "description": "",
+        "source": "HKCERT",
+        "severity": "medium",
+        "cveIds": "",
+        "products": "Apple Products"
+      },
+      {
         "title": "Cisco Products Multiple Vulnerabilities",
         "link": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
         "pubDate": "Thu, 17 Dec 2026 11:00:00 +0800",
@@ -580,16 +590,6 @@
         "severity": "medium",
         "cveIds": "",
         "products": "Drupal Information Disclosure Vulnerability"
-      },
-      {
-        "title": "Mozilla Firefox Denial of Service Vulnerability",
-        "link": "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 +0800",
-        "description": "",
-        "source": "HKCERT",
-        "severity": "medium",
-        "cveIds": "",
-        "products": "Mozilla Firefox Denial of Service Vulnerability"
       },
       {
         "title": "ChromeOS Multiple Vulnerabilities",
