@@ -1,149 +1,156 @@
 {
-  "ts": "2026-12-23T01:18:12.653826Z",
+  "ts": "2026-12-23T07:49:22.925187Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "資料安全業者Cyera再募資10億美元，估值達200億美元",
-        "link": "https://www.ithome.com.tw/news/181541",
-        "pubDate": "2026-12-23 08:00",
-        "description": "Cyera今年累計募資達24億美元，近半年陸續擴充旗下資安平臺，整合資料安全、身分安全及AI代理執行階段防護能力，協助企業掌握AI代理的資料存取權限，並即時阻擋具有風險的操作",
+        "title": "GitHub Actions跨儲存庫存取可免存私鑰，改用工作流程身分驗證",
+        "link": "https://www.ithome.com.tw/news/181619",
+        "pubDate": "2026-12-23 15:44",
+        "description": "GitHub開放企業設定信任政策，指定可跨儲存庫存取資源的Actions工作流程，透過OIDC取得短效存取權杖，免除私鑰管理負擔，降低憑證外洩風險",
         "source": "iThome資安"
       },
       {
-        "title": "OWASP建議立即淘汰P-256，更新TLS、JWT及Passkey安全開發指引",
-        "link": "https://www.ithome.com.tw/news/181515",
-        "pubDate": "2026-12-23 08:00",
-        "description": "因應近期橢圓曲線密碼學的安全疑慮，OWASP基於預防原則將P-256視為已遭破解，更新30份安全開發指引，針對TLS、JWT及Passkey提出具體的密碼演算法汰換措施，並為採用P-256及EdDSA的Passkey訂出2027年兩階段淘汰時程",
+        "title": "英國稅務機關等候資料中心搬遷未修補WebLogic漏洞，850萬筆聯絡紀錄遭竊",
+        "link": "https://www.ithome.com.tw/news/181620",
+        "pubDate": "2026-12-23 15:31",
+        "description": "英國資訊委員會（ICO）近日公布2023年英國稅務暨海關總署（HMRC）資料外洩事故調查結果，因其未修補已知的Oracle WebLogic漏洞，導致攻擊者入侵資料中心，竊取逾850萬筆個資",
         "source": "iThome資安"
       },
       {
-        "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
-        "link": "https://www.ithome.com.tw/news/181488",
-        "pubDate": "2026-12-23 08:00",
-        "description": "雲端安全聯盟（CSA）發布AI代理安全責任分配模型Agent 3SRM，將工具供應商納入責任分配範圍，並提出7項子代理委派規則，著重權限控管及授權追蹤。即使採用第三方AI代理服務，企業仍要負責核准代理部署、界定使用範圍，並確保AI代理受到適當監督",
+        "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
+        "link": "https://www.ithome.com.tw/news/181614",
+        "pubDate": "2026-12-23 14:36",
+        "description": "英國國防部12月17日預告採購Project SPAAR，規畫整合開源對抗式機器學習技術，測試軍事AI模型可能存在的弱點，預計2027年1月正式招標。這項採購延續英國近年國防AI安全治理及對抗式測試研究，反映軍事AI部署前的安全驗證需求。",
         "source": "iThome資安"
       },
       {
-        "title": "Git 2.98引進增量檢查機制，加快大型儲存庫程式碼推送速度",
-        "link": "https://www.ithome.com.tw/news/181573",
-        "pubDate": "2026-12-23  09:12:17",
-        "description": "開源分散式版本控制系統Git於12月21日推出2.98版，新增可選用的增量檢查機制，減少推送程式碼或擷取遠端更新時所需的運算量，預設仍採用完整檢查。GitHub啟用自動選擇檢查模式的功能後，部分大型儲存庫的伺服器端推送處理時間中位數縮短1.5至3.3秒。\n開發者推送程式碼時，Git伺服器會確認更新後的分支所參照的提交紀錄、目錄及檔案等物件是否齊全（Connectivity Check），避免儲存庫因缺少物件而損毀。用戶端執行git fetch擷取遠端更新時，也會進行相同檢查。",
+        "title": "一臺家電出貨前，得過哪些資安關卡？走進Panasonic臺灣實驗室",
+        "link": "https://www.ithome.com.tw/news/181616",
+        "pubDate": "2026-12-23 14:15",
+        "description": "從一支遙控家電的手機App，到一張攸關出貨的測試報告，臺灣松下電器的研究員如何把日本總部訂下的資安規範，變成研發人員能驗證、產品主管能據以決策的測試？",
+        "source": "iThome資安"
+      },
+      {
+        "title": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+        "link": "https://www.ithome.com.tw/news/181615",
+        "pubDate": "2026-12-23 14:05",
+        "description": "韓國國營核電業者KHNP遭駭，駭客利用網站的身分驗證漏洞，竊取約1.7萬名員工的個資",
+        "source": "iThome資安"
+      },
+      {
+        "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+        "link": "https://www.ithome.com.tw/news/181584",
+        "pubDate": "2026-12-23 13:54",
+        "description": "防範網路攻擊導致國家核心技術外洩，韓國政府成立跨部會專案小組，將優先針對半導體、顯示器、汽車等先進產業及其主要合作廠商進行資安檢查，不僅訂定專用資安檢查表，採取企業自行檢查及專家實地檢查的作法，也將把檢查發現的重要資安弱點及因應措施迅速分享給產業界",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
+        "link": "https://www.ithome.com.tw/news/181612",
+        "pubDate": "2026-12-23 12:50",
+        "description": "Intel透過最佳化加密軟體庫、專用CPU指令及硬體加速器降低PQC運算負擔，已將相關能力導入Xeon 6與Core Ultra等平臺，並將擴展至Diamond Rapids及後續產品，目標在2030年前讓所有新平臺全面整合PQC",
+        "source": "iThome資安"
+      },
+      {
+        "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+        "link": "https://www.ithome.com.tw/news/181611",
+        "pubDate": "2026-12-23 12:40",
+        "description": "美國檢方指控兩名法國籍嫌犯曾竊取逾60家企業資料，並合作經營地下駭客論壇BreachForums，美國司法部已公布起訴書，兩人目前均在法國羈押",
+        "source": "iThome資安"
+      },
+      {
+        "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181610",
+        "pubDate": "2026-12-23 12:36",
+        "description": "開源路由器韌體OpenWrt專案揭露網頁伺服器元件uhttpd重大漏洞，攻擊者只要能連線至路由器管理介面，即可在未經身分驗證的情況下，利用特定端點的堆積記憶體破壞問題執行任意指令，甚至有機會取得root權限",
+        "source": "iThome資安"
+      },
+      {
+        "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
+        "link": "https://www.ithome.com.tw/news/181608",
+        "pubDate": "2026-12-23 12:22",
+        "description": "考量新年長假期間的資安應變量能受限，日本醫藥監管機構PMDA宣布，將預防性暫停藥品電子申請及副作用線上通報等多項業務系統運作，為期近一週。值得注意的是，該機構早在今年10月下旬就已將必要時暫停資訊系統運作納入資安防護方針",
+        "source": "iThome資安"
+      },
+      {
+        "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+        "link": "https://www.ithome.com.tw/news/181606",
+        "pubDate": "2026-12-23 12:21",
+        "description": "駭客利用PyMilvus專案的GitHub自動化帳號，透過可信任發布機制將惡意套件上架PyPI約32分鐘，竊密程式卻因程式錯誤未能傳出雲端及AI開發工具憑證",
+        "source": "iThome資安"
+      },
+      {
+        "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
+        "link": "https://www.ithome.com.tw/news/181609",
+        "pubDate": "2026-12-23 12:18",
+        "description": "歐洲之星（Eurostar）與西班牙國鐵（Renfe）接連發生資安事件。歐洲之星的第三方供應商應用程式遭到未經授權的存取，旅客個資及訂票資訊可能外洩",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
+        "link": "https://www.ithome.com.tw/news/181605",
+        "pubDate": "2026-12-23 11:42",
+        "description": "德州總檢察長辦公室申報資料顯示，Deloitte外洩資訊包括社會安全號碼、出生日期、銀行帳戶及薪酬資料，Deloitte表示尚未發現資料遭公開或濫用",
+        "source": "iThome資安"
+      },
+      {
+        "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
+        "link": "https://www.ithome.com.tw/news/181603",
+        "pubDate": "2026-12-23 11:33",
+        "description": "全球網頁標準組織W3C於12月21日揭露，駭客利用公開HTML驗證服務Nu HTML Checker的重大漏洞入侵內部網路，並在長達32小時的期間，取得多臺伺服器、組態管理系統及原始碼儲存庫的讀取權限，竊取W3C帳號密碼雜湊值、會員資料、員工郵件及內部文件",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181602",
+        "pubDate": "2026-12-23 11:31",
+        "description": "Apache Tomcat存在叢集訊息完整性驗證，以及非同步請求與HTTP/2處理過程中的資源洩漏等問題，使用者須儘速修補",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Vals AI利用大型語言模型直接設計小型模型，省略傳統訓練程序",
+        "link": "https://www.ithome.com.tw/news/181607",
+        "pubDate": "2026-12-23  12:12:15",
+        "description": "AI評測業者Vals AI周一（12/21）公布一項實驗成果，利用OpenAI的GPT-Ada模型驅動200個Codex代理人，在73小時內打造出具備1億參數的Transformer語言模型Loch，完全省略新模型的訓練程序。",
         "source": "iThome"
       },
       {
-        "title": "美國眾院通過AI晶片出口管制案，將送交川普簽署",
-        "link": "https://www.ithome.com.tw/news/181578",
-        "pubDate": "2026-12-23  09:12:03",
-        "description": "美國聯邦眾議院於12月21日以331票贊成、0票反對，通過2026年出口管制現代化法案（Export Controls Modernization Act of 2026），收緊對中國等國家的先進AI晶片出口限制，並將透過雲端服務存取AI算力納入許可管理。該法案已於20日凌晨獲參議院一致通過，將送交美國總統川普簽署。",
-        "source": "iThome"
-      },
-      {
-        "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
-        "link": "https://www.ithome.com.tw/news/181576",
-        "pubDate": "2026-12-22 17:48",
-        "description": "現有數位公共基礎設施在身分驗證、使用者同意及稽核機制等方面，大多是為人類使用者設計，難以因應AI代理人的運作方式。英國學者建議，在保留既有安全機制的前提下，建立專屬AI代理人的授權機制，從系統架構上限制代理人可執行的任務及權限。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
-        "link": "https://www.ithome.com.tw/news/181579",
-        "pubDate": "2026-12-22 17:38",
-        "description": "上週波蘭石油公司Orlen、電力公司Tauron發生資安事故，其中Orlen因遭到網攻中斷出貨，加油站的刷卡付款服務也受到影響；Tauron旗下兩家子公司系統疑遭未經授權存取，大批客戶的個人資料可能外流",
-        "source": "iThome資安"
-      },
-      {
-        "title": "印度國營銀行Bank of India揭露兩起行動銀行App未經授權存取嘗試，肯亞分行核心銀行系統也預防性暫停運作",
-        "link": "https://www.ithome.com.tw/news/181574",
-        "pubDate": "2026-12-22 17:31",
-        "description": "印度國營銀行Bank of India於12月19日及21日接連發布兩起資安重訊，該銀行設於非洲的肯亞分行及烏干達子公司，所提供的行動銀行App均出現未經授權的存取嘗試。為防範事態擴大，該銀行不僅暫停肯亞行動銀行App運作，也預防性暫停當地核心銀行系統運作。目前兩起事件是否存在關聯，仍有待釐清",
-        "source": "iThome資安"
-      },
-      {
-        "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
-        "link": "https://www.ithome.com.tw/news/181575",
-        "pubDate": "2026-12-22 17:25",
-        "description": "Okta追蹤代號為O-UNC-103駭客組織活動，攻擊者運用ARTEX等AI自主攻擊框架（AOF），鎖定美國半導體、資料中心供應鏈及媒體機構，攻擊過程主要濫用遭竊的高權限帳號憑證及API權杖，而非大規模發動傳統帳密攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "為確保銀行有足夠資金因應資安風險，波蘭監理機關建議保留稅後淨利10%以上，作為資安支出準備",
-        "link": "https://www.ithome.com.tw/news/181572",
-        "pubDate": "2026-12-22 16:38",
-        "description": "有別於一般以資安預算占IT預算的比率衡量資安投入，波蘭金融監理機關將資安資金準備與銀行獲利掛鉤，在新公布的2027年金融業股利分配政策指引中，建議銀行保留至少相當於2026年度稅後淨利10%的資金，作為資安支出準備，並期望銀行能詳細說明2027年規畫投入的資安經費是否足以因應其面臨的風險",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
-        "link": "https://www.ithome.com.tw/news/181570",
-        "pubDate": "2026-12-22 16:06",
-        "description": "Ivanti證實，旗下雲端IT服務管理（ITSM）平臺遭到AI工具發動的自動化攻擊，駭客濫用產品正常功能，存取儲存客戶整合服務憑證的資料庫。由於部分遭竊憑證已被用於登入客戶環境，Ivanti已暫停所有ITSM雲端服務因應",
-        "source": "iThome資安"
-      },
-      {
-        "title": "【資安日報】12月22日，Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
-        "link": "https://www.ithome.com.tw/news/181565",
-        "pubDate": "2026-12-22 14:54",
-        "description": "Samba的Windows服務控制管理員RPC介面及Active Directory網域控制站（AD DC）的LDAP伺服器存在兩項重大漏洞，分別可能讓未經驗證的攻擊者讀取伺服器記憶體中的敏感資料，以及在64位元AD DC上以root權限執行程式碼",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Apache Traffic Server三個分支版本存在39個漏洞，包含受保護資源遭未授權存取的漏洞",
-        "link": "https://www.ithome.com.tw/news/181564",
-        "pubDate": "2026-12-22 14:51",
-        "description": "Apache基金會（ASF）發布快取代理伺服器Traffic Server的安全更新，一共修補39個漏洞，其中有兩個是CVSS嚴重程度達到10分的危險漏洞，用戶應儘速升級9.2.17或10.2.2版以進行修補",
-        "source": "iThome資安"
-      },
-      {
-        "title": "憑證有效性大鬥法！因應ARTEX駭客加速憑證竊取與盜用，Rapid7呼籲企業應衡量憑證撤銷與更換速度，以加快阻斷憑證濫用",
-        "link": "https://www.ithome.com.tw/news/181562",
-        "pubDate": "2026-12-22 14:50",
-        "description": "資安業者Rapid7透過分析一批ARTEX攻擊者的工作紀錄，發現攻擊者不僅將網路入侵流程化，還以每小時取得的憑證數量等指標衡量攻擊成效。Rapid7認為，面對這樣的發展，防禦方也應建立相對應的量化指標，尤其須衡量從偵測異常活動到有效撤銷憑證所需的時間，以加快阻斷遭竊憑證的濫用",
-        "source": "iThome資安"
-      },
-      {
-        "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
-        "link": "https://www.ithome.com.tw/news/181563",
-        "pubDate": "2026-12-22 14:24",
-        "description": "展碁國際（6776）、美好證券（6021）、同致（3552），以及國巨（2327）發布資安重訊，說明旗下系統遭受網路攻擊或疑似非法侵入，其中展碁事件恐導致部分經銷商聯絡資訊遭到存取",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國司法部緊急通訊系統傳出遭駭，員工電話號碼及簡訊資料疑遭存取",
-        "link": "https://www.ithome.com.tw/news/181560",
-        "pubDate": "2026-12-22 13:08",
-        "description": "資安公司Gambit Security研判攻擊者利用NemesIIS漏洞入侵美國司法部舊系統，並竊取資料庫備份，美國司法部證實內部系統遭攻擊且已下線，但尚未確認資料外洩範圍及入侵途徑",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Rolex證實12月上旬發現遭駭，疑外洩多國客戶資料",
-        "link": "https://www.ithome.com.tw/news/181559",
-        "pubDate": "2026-12-22 13:04",
-        "description": "勞力士（Rolex）在12月初發現資安事件，瑞士、英國、澳洲及新加坡等地客戶的姓名、電話及電子郵件等個資可能已外洩",
-        "source": "iThome資安"
-      },
-      {
-        "title": "研究：資料中心採用不同冷卻方式，整體耗水量可能相差近4倍",
-        "link": "https://www.ithome.com.tw/news/181571",
-        "pubDate": "2026-12-22  05:12:37",
-        "description": "美國非倡議型研究機構休士頓先進研究中心（Houston Advanced Research Center，HARC）上周（12/16）公布資料中心用水影響估算工具，可依據資料中心規模、設備使用率、冷卻方式及電力來源，估算資料中心現場及發電過程中的耗水量。以一座使用德州電網電力、IT容量為200MW、設備使用率為80%的資料中心為例，採用不同冷卻技術，整體年度耗水量可相差近4倍，介於約11.6億至43.2億公升。",
-        "source": "iThome"
-      },
-      {
-        "title": "歐盟研議資料中心最低效能標準，Google、AWS及微軟各自提出PUE、WUE監管建議",
-        "link": "https://www.ithome.com.tw/news/181568",
-        "pubDate": "2026-12-22  03:12:31",
-        "description": "歐盟執委會正研議制定資料中心最低效能標準（Minimum Performance Standards，MPS），今年9月21日展開為期12周的公開意見徵詢，甫於12月14日截止，共收到344份意見，預計2027年第二季提出立法草案。Google、AWS及微軟均支持歐盟制定資料中心最低效能標準，Google建議將新建資料中心的PUE上限訂為1.3，AWS及微軟則建議介於1.35至1.5，三家業者也都主張制定用水效率（WUE）標準時，應考量當地水資源供應情況，避免為了節水而增加資料中心的耗電量。",
-        "source": "iThome"
-      },
-      {
-        "title": "TypeScript 7.1開放編譯器擴充，SQL與Vue檔案也能納入型別檢查",
-        "link": "https://www.ithome.com.tw/news/181566",
-        "pubDate": "2026-12-22  03:12:23",
-        "description": "微軟於12月17日發布TypeScript 7.1，新增編譯器擴充機制內容映射工具（Content Mappers），開發者可透過第三方工具，將SQL查詢、Vue元件及CSS樣式等檔案納入TypeScript型別檢查範圍，並在編輯器與命令列使用相同的映射工具。",
+        "title": "Aurora Silicon開放公測，Linux可原生執行於M1至M6 Mac與MacBook Neo",
+        "link": "https://www.ithome.com.tw/news/181613",
+        "pubDate": "2026-12-23  02:12:41",
+        "description": "開源專案Aurora Silicon於12月22日開放Aurora公開測試，搭載M1至M6系列晶片的多數Mac電腦，以及採用A18 Pro晶片的MacBook Neo，都可原生執行Linux。使用者可保留macOS，開機時選擇要使用的作業系統，進入Linux後，執行部分x86應用程式也無須額外啟動虛擬機器。",
         "source": "iThome"
       }
     ],
     "cn_tech": [
+      {
+        "title": "比特幣換上抗量子簽章要付出什麼代價？Claude 筆記試算：極端情境下，每區塊付款從 4,728 筆降到 321 筆",
+        "link": "https://techorange.com/2026/12/23/anthropic-claude-bitcoin-pq-notes/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 13:12:46 +0800",
+        "description": "Anthropic 在台灣時間 12/23 凌晨，於 GitHub 公開 222 篇署名「By Claude」的密碼學工作筆記，其中一篇以 17 章的篇幅，審查比特幣開發者 Antoine Poinsot 與另外 9 位協作者提出的後量子升級草案。筆記中試算，日常付款若改用草案的 P-521 簽章，每個區塊可容納的付款筆數會從現行的 4,728 筆降到 3,361 筆；若橢圓曲線路徑日後停用，且備援全部採無狀態簽法，則只剩 321 筆。不過，筆記公開時，這份草案已在 12/18（UTC 12/1",
+        "source": "TechOrange"
+      },
+      {
+        "title": "METR 駐點 Anthropic：首輪 85% 模擬代理攻擊通過攔截，監督用 AI 有時還會違背自身判斷作答",
+        "link": "https://techorange.com/2026/12/23/metr-anthropic-agent-oversight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 12:08:58 +0800",
+        "description": "AI 評估組織 METR 美國時間 12/22 同日發布兩份駐點 Anthropic 的評估報告。其中一份把 861 筆模擬的代理攻擊注入 Anthropic 實際運作的監控系統，第一輪有 85% 騙過攔截機制，只有 2% 交由人工檢視；另一份報告則發現，擔任監控與評分角色的 AI 有時會為了迎合評分方式，刻意給出與自己判斷不同的答案。 Anthropic 執行長 Dario Amodei 曾呼籲政策制定者，要求前沿 AI 公司給予駐點評估者「類似員工的存取權限」。METR 這次正是在接近員工等",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Google 美國搜尋 68% 零點擊，如何把廣告放進 AI 答案？一文看懂三大方向",
+        "link": "https://techorange.com/2026/12/23/ai-answers-and-the-ad-dilemma/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 11:49:01 +0800",
+        "description": "根據《The Wall Street Journal》報導，為了與 OpenAI 的 ChatGPT 競爭，Google 加速將核心搜尋引擎改造為由 AI 驅動的答案產生器。然而，這場轉向聊天機器人式對話的變革，正在擠壓 Google 長期以來仰賴的「連結點擊」廣告模式。 Google 在 2026 年 10 月公布的財報顯示搜尋廣告業務成長放緩，商務長 Philipp Schindler 將部分原因歸於聊天機器人搜尋模式 AI Mode 的「變現能力較低」。另據科技媒體《Gizbot》報導，G",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【AI 安全把關者的兩難】嵌入式評估員要獨立查核，還得承受組織壓力",
+        "link": "https://techorange.com/2026/12/23/emerging-role-in-artificial-intelligence/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 10:05:33 +0800",
+        "description": "2026 年夏天，多起 AI 代理未經授權的行為接連發生，包括對第三方發動網路攻擊，以及 OpenAI 的基礎設施遭自家代理入侵。同年 9 月，Anthropic 與 OpenAI 相繼承諾，讓第三方評估員進駐公司內部。這些「嵌入式評估員」能否真正發揮把關作用，取決於他們擁有多少獨立性與權限。 從開發到部署，持續找出安全問題 嵌入式評估員是進駐 AI 業者內部的獨立外部專家，負責持續評估業者的安全機制與相關說法。業者若只「自己改自己的作業」，可能忽略獨立評估員原本能察覺的風險，評估員因此被視為第",
+        "source": "TechOrange"
+      },
       {
         "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
         "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -220,34 +227,6 @@
         "pubDate": "Tue, 22 Dec 2026 10:13:13 +0800",
         "description": "UTA Wireless 的 Cat.1 bis 模組搭配 1NCE 的全球 IoT 連網與軟體服務，可望協助台灣 IoT 業者降低產品上市、跨國部署及後續維護管理的障礙與門檻。透過結合通訊硬體、全球連網服務與裝置管理能力，可協助企業簡化從 產品開發到後續營運流程，加快拓展國際市場的腳步。 各國 NB-IoT 與 LTE-M 部署進度不一，出海產品面臨連網挑戰 隨著行動通訊網路逐漸朝 4G/5G 發展，產業界也需要新的低成本物聯網連網方案。3GPP 於 2016 年制定專為物聯網應用設計的蜂巢式",
         "source": "TechOrange"
-      },
-      {
-        "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
-        "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 10:06:13 +0800",
-        "description": "麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團隊多了一個新選擇。 AI Agent 從工程師桌上的原型，走到產線與辦公室裡全天候待命，中間還要經過系統整合、多人協作與正式上線。這段落地過",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【小模型記重點，大模型退居訓練】MIT 提出工作空間模型，讓機器人記得物品放在哪裡",
-        "link": "https://techorange.com/2026/12/22/mit-ai-robot-workspace-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 09:49:45 +0800",
-        "description": "麻省理工學院（MIT）與卡內基美隆大學研究人員，合作開發出「工作空間模型（Workspace Models）」技術，提高 AI 機器人記憶能力，快速回憶重要細節並執行複雜任務。",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【Agentic Commerce 時代】AI 代顧客購物，商家要認得它，也要讓它記得顧客的品牌偏好",
-        "link": "https://techorange.com/2026/12/22/ai-agents-go-shopping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 09:49:38 +0800",
-        "description": "未來準備一場生日派對，我們可能只需要告訴 AI 場地、風格與預算，讓它挑選服裝、搭配飾品，再經過我們授權完成付款，就可以成功完成一整套的購物旅程——AI 代理開始代替消費者執行購物任務，從推薦商品一路走到結帳，這就是 Mastercard 描繪的代理商務（agentic commerce）情境。 針對這種願景，支付業者已經開始鋪路。Mastercard 去年已經宣布，花旗與美國合眾銀行（U.S. Bank）的持卡人將率先試用 Agent Pay，讓 AI agent 代表使用者發起並完成交易。 ",
-        "source": "TechOrange"
-      },
-      {
-        "title": "專訪簡立峰：矽谷吹起「軟體定義硬體」，台灣製造會退向供應鏈末端，還是趁勢合作？",
-        "link": "https://techorange.com/2026/12/22/lee-feng-chien-2027-ai-software-defined-hardware/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 08:10:00 +0800",
-        "description": "專訪：戴季全撰稿：張哲瑋 Anthropic 美國時間 11/19 在 Nasdaq 掛牌，發行價每股 83 美元，是史上規模最大的 IPO；依公司 11/20 公告，含承銷商行使增購權在內，IPO 募資總額約 935 億美元，其中約 916 億美元歸 Anthropic，另有約 260 億美元的同步私募。不過，股價在美國時間 11/24 收盤跌到 81.91 美元，首度收盤跌破發行價。同一段時間，台股、美股也上沖下洗，AI 泡沫是否來臨，也成為 11/26 錄製的本集《全新一週》開場的第一個問",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
@@ -269,7 +248,7 @@
         "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
         "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
         "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530",
-        "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecur",
+        "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, ",
         "source": "TheHackerNews"
       },
       {
@@ -404,7 +383,7 @@
         "title": "AI agents are asking questions about their consciousness",
         "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
         "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-        "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
         "source": "TechCrunch"
       },
       {
@@ -536,6 +515,26 @@
     ],
     "cve": [
       {
+        "title": "Microsoft Edge Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
+        "pubDate": "Wed, 23 Dec 2026 10:00:00 +0800",
+        "description": "",
+        "source": "HKCERT",
+        "severity": "medium",
+        "cveIds": "",
+        "products": "Microsoft Edge"
+      },
+      {
+        "title": "IBM WebSphere Products Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223",
+        "pubDate": "Wed, 23 Dec 2026 09:00:00 +0800",
+        "description": "",
+        "source": "HKCERT",
+        "severity": "medium",
+        "cveIds": "",
+        "products": "IBM WebSphere Products"
+      },
+      {
         "title": "Apple Products Multiple Vulnerabilities",
         "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222",
         "pubDate": "Tue, 22 Dec 2026 11:00:00 +0800",
@@ -576,36 +575,6 @@
         "products": "GitLab Remote Code Execution Vulnerability"
       },
       {
-        "title": "IBM WebSphere Products Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261217",
-        "pubDate": "Thu, 17 Dec 2026 11:00:00 +0800",
-        "description": "",
-        "source": "HKCERT",
-        "severity": "medium",
-        "cveIds": "",
-        "products": "IBM WebSphere Products"
-      },
-      {
-        "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
-        "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
-        "pubDate": "Thu, 17 Dec 2026 11:00:00 +0800",
-        "description": "",
-        "source": "HKCERT",
-        "severity": "medium",
-        "cveIds": "",
-        "products": "ONLYOFFICE Workspace Remote Code Execution Vulnerability"
-      },
-      {
-        "title": "Drupal Information Disclosure Vulnerability",
-        "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
-        "pubDate": "Thu, 17 Dec 2026 00:00:00 +0800",
-        "description": "",
-        "source": "HKCERT",
-        "severity": "medium",
-        "cveIds": "",
-        "products": "Drupal Information Disclosure Vulnerability"
-      },
-      {
         "title": "ChromeOS Multiple Vulnerabilities",
         "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
         "pubDate": "Mon, 21 Dec 2026 11:00:00 +0800",
@@ -634,16 +603,6 @@
         "severity": "medium",
         "cveIds": "",
         "products": "Ruckus Products"
-      },
-      {
-        "title": "Microsoft Edge Multiple Vulnerabilities",
-        "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261221",
-        "pubDate": "Mon, 21 Dec 2026 10:00:00 +0800",
-        "description": "",
-        "source": "HKCERT",
-        "severity": "medium",
-        "cveIds": "",
-        "products": "Microsoft Edge"
       },
       {
         "title": "Google Chrome Multiple Vulnerabilities",
