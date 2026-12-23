@@ -1,7 +1,42 @@
 {
-  "ts": "2026-12-22T20:49:11.996734Z",
+  "ts": "2026-12-23T01:18:12.653826Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "資料安全業者Cyera再募資10億美元，估值達200億美元",
+        "link": "https://www.ithome.com.tw/news/181541",
+        "pubDate": "2026-12-23 08:00",
+        "description": "Cyera今年累計募資達24億美元，近半年陸續擴充旗下資安平臺，整合資料安全、身分安全及AI代理執行階段防護能力，協助企業掌握AI代理的資料存取權限，並即時阻擋具有風險的操作",
+        "source": "iThome資安"
+      },
+      {
+        "title": "OWASP建議立即淘汰P-256，更新TLS、JWT及Passkey安全開發指引",
+        "link": "https://www.ithome.com.tw/news/181515",
+        "pubDate": "2026-12-23 08:00",
+        "description": "因應近期橢圓曲線密碼學的安全疑慮，OWASP基於預防原則將P-256視為已遭破解，更新30份安全開發指引，針對TLS、JWT及Passkey提出具體的密碼演算法汰換措施，並為採用P-256及EdDSA的Passkey訂出2027年兩階段淘汰時程",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型",
+        "link": "https://www.ithome.com.tw/news/181488",
+        "pubDate": "2026-12-23 08:00",
+        "description": "雲端安全聯盟（CSA）發布AI代理安全責任分配模型Agent 3SRM，將工具供應商納入責任分配範圍，並提出7項子代理委派規則，著重權限控管及授權追蹤。即使採用第三方AI代理服務，企業仍要負責核准代理部署、界定使用範圍，並確保AI代理受到適當監督",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Git 2.98引進增量檢查機制，加快大型儲存庫程式碼推送速度",
+        "link": "https://www.ithome.com.tw/news/181573",
+        "pubDate": "2026-12-23  09:12:17",
+        "description": "開源分散式版本控制系統Git於12月21日推出2.98版，新增可選用的增量檢查機制，減少推送程式碼或擷取遠端更新時所需的運算量，預設仍採用完整檢查。GitHub啟用自動選擇檢查模式的功能後，部分大型儲存庫的伺服器端推送處理時間中位數縮短1.5至3.3秒。\n開發者推送程式碼時，Git伺服器會確認更新後的分支所參照的提交紀錄、目錄及檔案等物件是否齊全（Connectivity Check），避免儲存庫因缺少物件而損毀。用戶端執行git fetch擷取遠端更新時，也會進行相同檢查。",
+        "source": "iThome"
+      },
+      {
+        "title": "美國眾院通過AI晶片出口管制案，將送交川普簽署",
+        "link": "https://www.ithome.com.tw/news/181578",
+        "pubDate": "2026-12-23  09:12:03",
+        "description": "美國聯邦眾議院於12月21日以331票贊成、0票反對，通過2026年出口管制現代化法案（Export Controls Modernization Act of 2026），收緊對中國等國家的先進AI晶片出口限制，並將透過雲端服務存取AI算力納入許可管理。該法案已於20日凌晨獲參議院一致通過，將送交美國總統川普簽署。",
+        "source": "iThome"
+      },
       {
         "title": "現行數位身分驗證機制難以因應AI代理人，英學者建議建立專屬代理授權機制",
         "link": "https://www.ithome.com.tw/news/181576",
@@ -87,27 +122,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
-        "link": "https://www.ithome.com.tw/news/181558",
-        "pubDate": "2026-12-22 12:59",
-        "description": "蘋果於12月21日對旗下行動裝置、電腦、穿戴裝置發布作業系統更新，其中最值得留意的是iOS與iPadOS 27.3.1，當中修補疑似遭到利用的MobileBackup元件漏洞CVE-2026-145459",
-        "source": "iThome資安"
-      },
-      {
-        "title": "雀巢證實遭駭，外洩資料可能包含逾百萬組電子郵件地址",
-        "link": "https://www.ithome.com.tw/news/181556",
-        "pubDate": "2026-12-22 12:53",
-        "description": "雀巢證實員工、消費者及合作夥伴資料遭未經授權存取，仍在調查影響範圍，Have I Been Pwned分析駭客公開資料，發現超過100萬組電子郵件地址",
-        "source": "iThome資安"
-      },
-      {
-        "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-        "link": "https://www.ithome.com.tw/news/181555",
-        "pubDate": "2026-12-22 12:47",
-        "description": "OpenAI推出新一代資安模型GPT-6.2 Cyber，讓AI在更少人為介入的情況下，自行探索漏洞、開發修補程式及驗證修補成效",
-        "source": "iThome資安"
-      },
-      {
         "title": "研究：資料中心採用不同冷卻方式，整體耗水量可能相差近4倍",
         "link": "https://www.ithome.com.tw/news/181571",
         "pubDate": "2026-12-22  05:12:37",
@@ -127,23 +141,30 @@
         "pubDate": "2026-12-22  03:12:23",
         "description": "微軟於12月17日發布TypeScript 7.1，新增編譯器擴充機制內容映射工具（Content Mappers），開發者可透過第三方工具，將SQL查詢、Vue元件及CSS樣式等檔案納入TypeScript型別檢查範圍，並在編輯器與命令列使用相同的映射工具。",
         "source": "iThome"
-      },
-      {
-        "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
-        "link": "https://www.ithome.com.tw/news/181561",
-        "pubDate": "2026-12-22  03:12:14",
-        "description": "Google於12月21日推出AI代理人開發平臺Antigravity的Android及iOS原生應用程式，開發者可透過手機指派AI代理人撰寫程式、追蹤開發進度及審查程式碼，也能在手機上核准或拒絕代理人執行終端機指令，管理在開發者電腦及雲端執行的開發任務。",
-        "source": "iThome"
-      },
-      {
-        "title": "Amazon打破封鎖政策，首度與第三方AI購物代理人合作",
-        "link": "https://www.ithome.com.tw/news/181567",
-        "pubDate": "2026-12-22  03:12:05",
-        "description": "Amazon周一（12/21）宣布與個人AI助理Instinct合作，透過旗下AI購物助理Alexa for Shopping，讓Instinct使用者可直接取得Amazon商城的商品推薦。這是Amazon首度正式與第三方AI購物代理人合作，一改過去封鎖外部AI代理人存取其電商平臺的政策。目前已開放給所有美國Instinct用戶使用。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
+      {
+        "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
+        "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 08:10:00 +0800",
+        "description": "Anthropic 在美國時間 12/15 公布新一期經濟指數（Economic Index）資料，涵蓋到 2026 年 10 月，並宣布此後按月發布。依這份資料集計算，台灣的「Anthropic AI 使用指數（Anthropic AI Usage Index）」（下稱使用指數）從 2024 年 4 月的 4.23、全球第 7 名，降到 2026 年 10 月的 1.84、第 36 名；台灣占全球 Claude 用量的比例，也從 1.45% 減半到 0.72%。 然而，微軟 AI 經濟研究所（",
+        "source": "TechOrange"
+      },
+      {
+        "title": "封鎖 Muse、ChatGPT 後，亞馬遜開放 AI 代理 Instinct 推薦商品，為何結帳仍留自家？",
+        "link": "https://techorange.com/2026/12/23/amazon-lets-instinct-recommend-products/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 08:00:00 +0800",
+        "description": "越來越多人開始用 AI 代理處理日常事務，但一碰到「買東西」，電商巨頭亞馬遜（Amazon）的態度向來非常強硬——不僅封鎖 Meta 的 Muse、OpenAI 的 ChatGPT 等外部 AI 代理，不讓它們爬取網站，還曾對 AI 新創 Perplexity 提告。沒想到就在 2026 年 12 月 21 日，亞馬遜罕見點頭，宣布與個人 AI 助理新創 Instinct 展開購物合作。據《CNBC》報導，這是亞馬遜首次與外部 AI 平台建立購物合作關係；《The Verge》也指出，Insti",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】三星 HBM 出貨量 2027 年有望超越 SK 海力士！現代汽車 AI 資料中心投資規模增至近 74 億美元",
+        "link": "https://techorange.com/2026/12/23/samsung-hbm-2027-hyundai-ai-data-center/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 23 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊三星明年 HBM 出貨市占率有望達 40%，超越 SK 海力士 市調機構 Counterpoint Research 12 月 21 日發布最新預測，三星電子（Samsung Electronics）2027 年在全球高頻寬記憶體（HBM）的出貨市占率將由今年估計的 31% 升至 40%，有望超越 SK 海力士（SK hynix）的 37%，美光（Micron）則估占 23%。三大廠商今年第 3 季均已開始取得具一定規模的 HBM4 營收，新世",
+        "source": "TechOrange"
+      },
       {
         "title": "空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力",
         "link": "https://techorange.com/2026/12/22/nvidia-agentic-edge-ai-hackathon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -227,27 +248,6 @@
         "pubDate": "Tue, 22 Dec 2026 08:10:00 +0800",
         "description": "專訪：戴季全撰稿：張哲瑋 Anthropic 美國時間 11/19 在 Nasdaq 掛牌，發行價每股 83 美元，是史上規模最大的 IPO；依公司 11/20 公告，含承銷商行使增購權在內，IPO 募資總額約 935 億美元，其中約 916 億美元歸 Anthropic，另有約 260 億美元的同步私募。不過，股價在美國時間 11/24 收盤跌到 81.91 美元，首度收盤跌破發行價。同一段時間，台股、美股也上沖下洗，AI 泡沫是否來臨，也成為 11/26 錄製的本集《全新一週》開場的第一個問",
         "source": "TechOrange"
-      },
-      {
-        "title": "模型愈強、資安愈貴？微軟納德拉：別讓 AI 成「永久稅」，防禦用 AI 應按運算成本計價",
-        "link": "https://techorange.com/2026/12/22/nadella-warns-against-permanent-ai-tax/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 08:00:00 +0800",
-        "description": "微軟（Microsoft）執行長暨董事長納德拉（Satya Nadella）警告，人工智慧（AI）揭露軟體漏洞的速度已經快過企業修補的速度。他在 12 月 20 日（週日）於社群平台 X 發文指出，若前沿 AI 實驗室（frontier labs）每推出更強大的模型，企業就必須花更多錢才能維持原有的安全程度，等同對全世界課徵一筆「永久稅」（permanent tax）。 對企業而言，納德拉的主張直接牽動防禦成本。他呼籲讓資安防禦者搶先取得最先進的 AI 能力，並建立一套能自由搭配各家模型、按運算",
-        "source": "TechOrange"
-      },
-      {
-        "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？",
-        "link": "https://techorange.com/2026/12/22/e-l-f-beauty-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 06:00:00 +0800",
-        "description": "美國平價美妝品牌 e.l.f. Beauty 近期透過兩項 AI 應用，分別切入消費者的虛擬試妝體驗與社群互動。一方面，品牌與 AI 穿搭平台 Alta 展開為期一年的獨家合作，讓彩妝產品融入虛擬造型與購物流程；另一方面，則開發內部 AI 工具 E.l.fluencer，協助社群團隊處理大量消費者留言，將社群回覆率提升至 80% 以上。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（AEO）的 關鍵趨勢。 76% ",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元",
-        "link": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元 中央銀行 12 月 17 日公布報告指出，鴻海（Hon Hai）、廣達（Quanta）、聯發科（MediaTek）等 12 家 AI 伺服器組裝及客製化晶片（ASIC）設計業者，今年前三季合計營收年增 51%，營業利益成長 54.7%。然而，營業活動現金流由去年同期新台幣 330 億元轉為負 6,760 億元，扣除資本支出後，自由現金流由負 1,607 億元擴大至負 9",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
@@ -273,6 +273,13 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500",
+        "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
         "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
         "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530",
@@ -285,6 +292,13 @@
         "pubDate": "Tue, 22 Dec 2026 17:30:00 +0530",
         "description": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for of",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "pubDate": "Tue, 22 Dec 2026 16:25:12 -0500",
+        "description": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
@@ -376,23 +390,16 @@
         "pubDate": "Tue, 22 Dec 2026 00:23:31 +0530",
         "description": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory.\n\nCredentials harvested in the attack have ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-        "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-        "pubDate": "Tue, 22 Dec 2026 00:03:29 +0530",
-        "description": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members.\n\nThey named the targets for the first tim",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-        "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-        "pubDate": "Mon, 21 Dec 2026 23:39:44 +0530",
-        "description": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug ",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
+        "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "source": "TechCrunch"
+      },
       {
         "title": "AI agents are asking questions about their consciousness",
         "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -492,11 +499,11 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-        "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
-        "description": "Pricing will remain the same for both models.",
-        "source": "TechCrunch"
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "pubDate": "2026-12-22T17:54:35-05:00",
+        "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed th",
+        "source": "TheVerge"
       },
       {
         "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -524,13 +531,6 @@
         "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
         "pubDate": "2026-12-22T11:00:00-05:00",
         "description": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add",
-        "source": "TheVerge"
-      },
-      {
-        "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-        "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-        "pubDate": "2026-12-22T10:19:40-05:00",
-        "description": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' persona",
         "source": "TheVerge"
       }
     ],
