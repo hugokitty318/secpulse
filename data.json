@@ -1,7 +1,49 @@
 {
-  "ts": "2026-12-24T08:45:17.085944Z",
+  "ts": "2026-12-24T16:25:50.512526Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
+        "link": "https://www.ithome.com.tw/news/181660",
+        "pubDate": "2026-12-24 18:51",
+        "description": "資安院12月24日公布今年實地訪視30家國內企業的成果，發現73%的企業尚未將產品漏洞處理程序文件化、58%未建立正式的漏洞揭露流程，另有38%未明確界定應變小組權責。為協助業者改善這些管理缺口，資安院發布《企業產品資安漏洞管理實務》電子書，彙整PSIRT建置、SBOM管理、供應鏈協作及歐盟CRA通報等實務建議，並設計8個模擬案例，協助企業因應不同情境下的產品漏洞管理挑戰",
+        "source": "iThome資安"
+      },
+      {
+        "title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
+        "link": "https://www.ithome.com.tw/news/181662",
+        "pubDate": "2026-12-24 18:37",
+        "description": "GitHub推送保護新增8類憑證攔截規則，可在程式碼寫入遠端儲存庫前，攔截CI/CD工作管線觸發權杖及雲端服務金鑰，降低憑證外洩導致部署作業遭濫用的風險",
+        "source": "iThome資安"
+      },
+      {
+        "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+        "link": "https://www.ithome.com.tw/news/181659",
+        "pubDate": "2026-12-24 17:32",
+        "description": "TWNIC證實，刑事局打詐封鎖AWS CloudFront共用網域，波及合法網路服務，再度凸顯政府運用DNS RPZ進行網路治理的技術把關問題。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "2027年政府共契將鼓勵廠商揭露PSIRT機制，資安署從採購帶動產品資安",
+        "link": "https://www.ithome.com.tw/news/181661",
+        "pubDate": "2026-12-24 17:18",
+        "description": "資安署與資安院今年訪視30家企業，發現73％尚未將漏洞處理程序文件化，58％未建立漏洞揭露流程。面對AI加速漏洞挖掘及攻擊，資安署將先鼓勵共契廠商導入及揭露PSIRT，待制度成熟後再考慮強制要求。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日本政府建議長假非必要系統預防性停機",
+        "link": "https://www.ithome.com.tw/news/181655",
+        "pubDate": "2026-12-24 17:10",
+        "description": "回顧2026年12月第四週的資安動態，金融領域備受關注，臺灣國泰世華銀行遭駭客嘗試登入客戶帳戶、印度銀行發生鉅額資金盜轉、葡萄牙國營銀行因網攻暫停多項服務。此外，日本政府建議企業在新年長假期間預防性暫停非必要系統，也讓主動降低系統曝險成為值得關注的資安防禦策略",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+        "link": "https://www.ithome.com.tw/news/181652",
+        "pubDate": "2026-12-24 14:53",
+        "description": "資安公司JFrog發現攻擊者大量建立假冒熱門工具的AI技能，疑似藉由灌高安裝數推升排行榜排名，再利用技能安裝流程誘使AI程式開發代理執行惡意程式，竊取Windows使用者的瀏覽器密碼、Cookie及加密貨幣錢包資料",
+        "source": "iThome資安"
+      },
       {
         "title": "卡內基美隆大學開源GHOSTS框架，可模擬企業員工日常操作供資安演練",
         "link": "https://www.ithome.com.tw/news/181649",
@@ -45,7 +87,7 @@
         "source": "iThome資安"
       },
       {
-        "title": "近萬項惡意AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+        "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
         "link": "https://www.ithome.com.tw/news/181638",
         "pubDate": "2026-12-24 11:34",
         "description": "資安公司JFrog發現攻擊者大量建立假冒熱門工具的AI技能，透過灌高安裝數推升排行榜排名，再利用技能安裝流程誘使AI程式開發代理執行惡意程式，竊取Windows使用者的瀏覽器密碼、Cookie及加密貨幣錢包資料",
@@ -66,80 +108,38 @@
         "source": "iThome資安"
       },
       {
-        "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
-        "link": "https://www.ithome.com.tw/news/181634",
-        "pubDate": "2026-12-24 10:13",
-        "description": "公開資訊觀測站於12月23日晚間有3家上市櫃公司資安重訊，分別為揚秦（2755）、宜鼎（5289），以及研華（2395）發出。其中，揚秦部分會員資料遭未經授權存取，宜鼎部分履歷及員工聯絡資料外洩，研華進行帳號停用、憑證更換及惡意程式清除等措施因應網路攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
-        "link": "https://www.ithome.com.tw/news/181632",
-        "pubDate": "2026-12-24 09:46",
-        "description": "企業加速導入AI代理，但資安治理與問責機制仍未跟上。資安公司Gravitee發布2026年AI代理資安調查，訪問英美約900名科技主管，指出雖然過去一年已有逾半企業遭遇或懷疑發生AI代理資安事故，但近九成企業未正式指定專人負責AI代理行為，且只有6%能在1小時內撤銷失控代理的系統存取權限。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "OpenAI模型入侵Hugging Face後，全面加強AI研究安全審查",
-        "link": "https://www.ithome.com.tw/news/181631",
-        "pubDate": "2026-12-24 09:27",
-        "description": "Hugging Face遭入侵後，OpenAI將所有涉及AI推論的研究作業納入安全審查，由Control Room自動核對執行權限，3個月內至少暫停模型輸出41次",
-        "source": "iThome資安"
-      },
-      {
-        "title": "AWS強化根使用者權限控管，變更管理帳號主要信箱可要求多人核准",
-        "link": "https://www.ithome.com.tw/news/181627",
-        "pubDate": "2026-12-24 09:21",
-        "description": "AWS Organizations新增管理帳號主要信箱的多人核准機制，企業啟用後，根使用者也須取得指定團隊同意，若24小時內未達核准門檻，原有信箱維持不變",
-        "source": "iThome資安"
-      },
-      {
-        "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
-        "link": "https://www.ithome.com.tw/news/181585",
-        "pubDate": "2026-12-24 08:00",
-        "description": "即使AI加速發現資安漏洞，企業仍難以改善老舊設備的曝險問題，且只有不到兩成的組織會允許AI代理不經人工批准，自行隔離正式營運環境中的主機或封鎖帳號。隨著AI代理及開放權重AI模型逐漸普及，AI代理過度授權、工具供應鏈安全及既有網路邊界防護不足也將成為企業面臨的資安挑戰",
-        "source": "iThome資安"
-      },
-      {
-        "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
-        "link": "https://www.ithome.com.tw/news/181617",
-        "pubDate": "2026-12-24 08:00",
-        "description": "LiteLLM開發商BerriAI於12月18日公布多項資安漏洞及修補資訊。即使攻擊者持有的金鑰僅能存取單一AI模型，仍可利用其中風險最高的漏洞竊取API金鑰並取得閘道器管理權限，進而透過竄改模型回應操控AI代理",
-        "source": "iThome資安"
-      },
-      {
-        "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元",
-        "link": "https://www.ithome.com.tw/news/181645",
-        "pubDate": "2026-12-24  12:12:59",
-        "description": "德國ERP大廠SAP宣佈和法國AI企業規劃平臺Pigment的股東展開排他性收購談判，計畫讓AI代理人串聯企業ERP、CRM、HR等系統加速決策。",
+        "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
+        "link": "https://www.ithome.com.tw/news/181669",
+        "pubDate": "2026-12-24  07:12:20",
+        "description": "重點新聞（1218～1224）",
         "source": "iThome"
       },
       {
-        "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
-        "link": "https://www.ithome.com.tw/news/181641",
-        "pubDate": "2026-12-24  12:12:37",
-        "description": "OpenAI於12月18日公布全雙工（full-duplex）模型GPT-Live-1.2，不但能在互動中聽、說，也能察看螢幕或鏡頭拍攝到的人事物，做出即時回應，特別適合視訊互動。OpenAI也針對免費ChatGPT用戶提供支援純語音互動的GPT-Live-1.2 Quip。",
+        "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
+        "link": "https://www.ithome.com.tw/news/181667",
+        "pubDate": "2026-12-24  06:12:41",
+        "description": "要訓練一款臺灣保險業共用的大語言模型，各家保險公司的算力資源，是模型選型的關鍵考量。\n國泰人壽首席數據分析師黃喬敬透露，根據同業初步調查結果，臺灣保險大語言模型（InsurLLM）專案將以20B等級模型為發展主力。\n雖然80B等級模型也是選項，但有不少保險業者反映，自家算力不見得能負荷這麼大型的模型。黃喬敬希望，專案能產出一大一小兩種規模的模型，小模型約為20B至30B，大模型的參數規模則視屆時可取得的基礎模型而定。",
         "source": "iThome"
       },
       {
-        "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
-        "link": "https://www.ithome.com.tw/news/181647",
-        "pubDate": "2026-12-24  12:12:09",
-        "description": "Google Research於12月18日揭示正在開發的實驗性自主代理人系統（Experimental Autonomous Agent System）Model Specializer，協助缺乏機器學習工程背景的醫療、法務、政策等領域專家以自有資料透過自動化工具來調校LLM。",
+        "title": "網站如何與使用者的AI Agent打交道？OpenAI用一次預約，拆解dot與WebMCP的協作方法",
+        "link": "https://www.ithome.com.tw/news/181663",
+        "pubDate": "2026-12-24  06:12:19",
+        "description": "想像一下，未來使用者不再自己逛網站，而是派AI Agent來預約，網站該如何因應？OpenAI在12月21日發布一篇開發者部落格文章，以一次「第一次沒約到、第二次才成功」的預約情境為例，來說明未來網站的AI Agent，如何與自家AI助理dot合作，把事情辦完。",
         "source": "iThome"
       },
       {
-        "title": "Linux 7.5新增PCIe裝置狀態保留機制，更新核心期間可維持硬體運作",
-        "link": "https://www.ithome.com.tw/news/181654",
-        "pubDate": "2026-12-24  03:12:54",
-        "description": "Linux核心開發團隊於12月22日將PCI裝置狀態保留機制併入Linux 7.5開發主線。搭配支援該功能的驅動程式，伺服器切換至新版核心期間，指定的PCI及PCIe裝置可繼續運作，並透過直接記憶體存取（DMA）讀寫系統記憶體。",
+        "title": "AWS Systems Manager Quick Setup新增15個支援區域，臺北也入列",
+        "link": "https://www.ithome.com.tw/news/181658",
+        "pubDate": "2026-12-24  06:12:18",
+        "description": "AWS於12月23日宣布，旗下系統管理服務AWS Systems Manager的快速設定功能Quick Setup，新增臺北在內的15個支援區域。企業可跨帳號及區域統一設定雲端服務，在臺北與海外區域的EC2主機上，採用相同的軟體盤點及修補程式掃描排程。",
         "source": "iThome"
       },
       {
-        "title": "資料中心用電需求快速成長，美國PJM電網估2029至2030年度電力容量缺口達16.3GW",
-        "link": "https://www.ithome.com.tw/news/181653",
-        "pubDate": "2026-12-24  03:12:37",
-        "description": "隨著資料中心快速擴張，美國部分地區的電力供應已面臨挑戰。負責美國東部及中西部13州與華盛頓特區電網營運的PJM Interconnection在周二（12/22）公布2029至2030年度電力容量拍賣結果，顯示已取得的電力容量與維持電網供電可靠度所需的容量之間，存在16.3GW的缺口，較前一次拍賣的6.8GW增加逾一倍。PJM指出，資料中心及電氣化帶來的新增用電需求，其成長速度已是電力基礎設施建置速度的2倍。",
+        "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
+        "link": "https://www.ithome.com.tw/news/181657",
+        "pubDate": "2026-12-24  04:12:28",
+        "description": "臺北市政府今天（12/24）公布新版《臺北市政府使用人工智慧作業指引》，因應AI代理人（AI Agent）逐漸具備自主規畫任務、調用工具及操作資訊系統的能力，新增代理式AI使用規範，涵蓋專屬帳號、最小權限、人工確認、操作紀錄及緊急停止等機制。",
         "source": "iThome"
       }
     ],
@@ -187,17 +187,17 @@
         "source": "TechOrange"
       },
       {
-        "title": "台灣 Claude 使用指數兩年半從全球第 7 跌到第 36，微軟統計 AI 普及率則升到 33.8%",
-        "link": "https://techorange.com/2026/12/23/anthropic-economic-index-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 23 Dec 2026 08:10:00 +0800",
-        "description": "Anthropic 在美國時間 12/15 公布新一期經濟指數（Economic Index）資料，涵蓋到 2026 年 10 月，並宣布此後按月發布。依這份資料集計算，台灣的「Anthropic AI 使用指數（Anthropic AI Usage Index）」（下稱使用指數）從 2024 年 4 月的 4.23、全球第 7 名，降到 2026 年 10 月的 1.84、第 36 名；台灣占全球 Claude 用量的比例，也從 1.45% 減半到 0.72%。 然而，微軟 AI 經濟研究所（",
+        "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
+        "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 17:22:29 +0800",
+        "description": "美國時間 12/17、12/18，Meta 與 OpenAI 接連透過 API 開放新的語音模型。Meta 的 Muse Realtime Voice 與 OpenAI 的 GPT-Live-1.2，都讓語音模型負責和使用者對話，需要深入推理時再交給後端模型。《CNBC》指出，OpenAI、Anthropic 與 Meta 近幾週都推出能用說話完成任務的產品或功能，顯示各家都想在新興的語音 AI 市場分一杯羹。 Gartner 指出，在許多企業中，語音是互動量最大的溝通方式，自動化程度卻一直居於",
         "source": "TechOrange"
       },
       {
-        "title": "封鎖 Muse、ChatGPT 後，亞馬遜開放 AI 代理 Instinct 推薦商品，為何結帳仍留自家？",
-        "link": "https://techorange.com/2026/12/23/amazon-lets-instinct-recommend-products/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 23 Dec 2026 08:00:00 +0800",
-        "description": "越來越多人開始用 AI 代理處理日常事務，但一碰到「買東西」，電商巨頭亞馬遜（Amazon）的態度向來非常強硬——不僅封鎖 Meta 的 Muse、OpenAI 的 ChatGPT 等外部 AI 代理，不讓它們爬取網站，還曾對 AI 新創 Perplexity 提告。沒想到就在 2026 年 12 月 21 日，亞馬遜罕見點頭，宣布與個人 AI 助理新創 Instinct 展開購物合作。據《CNBC》報導，這是亞馬遜首次與外部 AI 平台建立購物合作關係；《The Verge》也指出，Insti",
+        "title": "麥肯錫 token 支出增至約 6 倍，仍不設硬性上限：靠自動路由、用量儀表板控 AI 成本",
+        "link": "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 17:19:34 +0800",
+        "description": "企業持續導入 AI，帳單飆升與推動創新的兩難浮上檯面。《金融時報》（Financial Times）引述知情人士報導，頂尖顧問公司麥肯錫（McKinsey & Company）今年 1 月至 9 月間，token 用量增至 30 倍、支出增至約 6 倍。本文依此推算，每 token 平均支出約降至原本的五分之一。不過，麥肯錫並未一刀切設下「硬性上限」，而是透過技術架構與行為介入控制成本。 Uber 與 Walmart 已限制員工使用部分 AI 工具，Amazon 也取消了鼓勵消耗 token 的",
         "source": "TechOrange"
       },
       {
@@ -301,20 +301,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Why Helpdesk Verification Has to Work Both Ways",
-        "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-        "pubDate": "Wed, 23 Dec 2026 17:13:04 +0530",
-        "description": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter t",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-        "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-        "pubDate": "Wed, 23 Dec 2026 17:11:17 +0530",
-        "description": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's la",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
         "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
         "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -322,32 +308,11 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-        "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-        "pubDate": "Wed, 23 Dec 2026 15:30:46 +0530",
-        "description": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to inves",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Australian agencies pause online services over holidays to thwart hackers",
         "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
         "pubDate": "Wed, 23 Dec 2026 15:19:22 -0500",
         "description": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-        "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-        "pubDate": "Wed, 23 Dec 2026 13:51:46 +0530",
-        "description": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withs",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-        "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-        "pubDate": "Wed, 23 Dec 2026 13:36:55 +0530",
-        "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stole",
-        "source": "TheHackerNews"
       },
       {
         "title": "W3C resets all account passwords after hackers breach its systems",
@@ -390,6 +355,41 @@
         "pubDate": "Wed, 23 Dec 2026 04:34:17 -0500",
         "description": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
         "source": "BleepingComputer"
+      },
+      {
+        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+        "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "pubDate": "Wed, 23 Dec 2026 03:30:49 -0500",
+        "description": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500",
+        "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "pubDate": "Tue, 22 Dec 2026 16:25:12 -0500",
+        "description": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
+        "description": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software company said it has been made aware of \"complex AI-g",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530",
+        "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, wh",
+        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
@@ -471,66 +471,66 @@
         "source": "TechCrunch"
       },
       {
-        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-        "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-        "pubDate": "Tue, 22 Dec 2026 16:36:21 +0000",
-        "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+        "title": "Why tech made us feel insane this year",
+        "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "pubDate": "Thu, 24 Dec 2026 16:01:28 +0000",
+        "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
         "source": "TechCrunch"
       },
       {
-        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-        "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
-        "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "pubDate": "Thu, 24 Dec 2026 15:40:17 +0000",
+        "description": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
         "source": "TechCrunch"
       },
       {
-        "title": "Are we in the middle of the next crypto war?",
-        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-        "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-        "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
+        "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
         "source": "TechCrunch"
       },
       {
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-        "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
-        "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
+        "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
         "source": "TechCrunch"
       },
       {
-        "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-        "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-        "pubDate": "2026-12-23T16:40:44-05:00",
-        "description": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slow",
+        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+        "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+        "pubDate": "2026-12-24T10:30:00-05:00",
+        "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end ",
         "source": "TheVerge"
       },
       {
-        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-        "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-        "pubDate": "2026-12-23T16:09:22-05:00",
-        "description": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "pubDate": "2026-12-24T08:08:03-05:00",
+        "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their ",
         "source": "TheVerge"
       },
       {
-        "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-        "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-        "pubDate": "2026-12-23T13:47:35-05:00",
-        "description": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is availabl",
+        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "pubDate": "2026-12-24T08:00:00-05:00",
+        "description": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited sh",
         "source": "TheVerge"
       },
       {
-        "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-        "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-        "pubDate": "2026-12-23T11:46:55-05:00",
-        "description": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop ",
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "pubDate": "2026-12-24T07:34:55-05:00",
+        "description": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while proc",
         "source": "TheVerge"
       },
       {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-        "pubDate": "2026-12-23T11:07:21-05:00",
-        "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one",
+        "title": "The night sky is not your server farm",
+        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "pubDate": "2026-12-24T07:00:00-05:00",
+        "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Prob",
         "source": "TheVerge"
       }
     ],
