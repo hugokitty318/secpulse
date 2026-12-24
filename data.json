@@ -1,7 +1,56 @@
 {
-  "ts": "2026-12-23T21:17:12.462267Z",
+  "ts": "2026-12-24T01:52:58.958118Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
+        "link": "https://www.ithome.com.tw/news/181632",
+        "pubDate": "2026-12-24 09:46",
+        "description": "企業加速導入AI代理，但資安治理與問責機制仍未跟上。資安公司Gravitee發布2026年AI代理資安調查，訪問英美900名科技主管，指出雖然過去一年已有逾半企業遭遇或懷疑發生AI代理資安事故，但近九成企業未正式指定專人負責AI代理行為，且只有6%能在1小時內撤銷失控代理的系統存取權限。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "OpenAI模型入侵Hugging Face後，全面加強AI研究安全審查",
+        "link": "https://www.ithome.com.tw/news/181631",
+        "pubDate": "2026-12-24 09:27",
+        "description": "Hugging Face遭入侵後，OpenAI將所有涉及AI推論的研究作業納入安全審查，由Control Room自動核對執行權限，3個月內至少暫停模型輸出41次",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AWS強化根使用者權限控管，變更管理帳號主要信箱可要求多人核准",
+        "link": "https://www.ithome.com.tw/news/181627",
+        "pubDate": "2026-12-24 09:21",
+        "description": "AWS Organizations新增管理帳號主要信箱的多人核准機制，企業啟用後，根使用者也須取得指定團隊同意，若24小時內未達核准門檻，原有信箱維持不變",
+        "source": "iThome資安"
+      },
+      {
+        "title": "開放安全AI聯盟通過SAFE 1.0治理文件，建立跨組織AI資安事件通報與共享機制",
+        "link": "https://www.ithome.com.tw/news/181537",
+        "pubDate": "2026-12-24 08:00",
+        "description": "開放安全AI聯盟通過AI資安事件共享機制（SAFE）1.0版治理文件，要求參與組織在規定時限內通報AI資安事件、保存鑑識證據並分享調查成果。即使企業及時阻止事件造成損害，只要有具體跡象顯示事件可能造成實質影響，仍須通報",
+        "source": "iThome資安"
+      },
+      {
+        "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
+        "link": "https://www.ithome.com.tw/news/181585",
+        "pubDate": "2026-12-24 08:00",
+        "description": "即使AI加速發現資安漏洞，企業仍難以改善老舊設備的曝險問題，且只有不到兩成的組織會允許AI代理不經人工批准，自行隔離正式營運環境中的主機或封鎖帳號。隨著AI代理及開放權重AI模型逐漸普及，AI代理過度授權、工具供應鏈安全及既有網路邊界防護不足也將成為企業面臨的資安挑戰",
+        "source": "iThome資安"
+      },
+      {
+        "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+        "link": "https://www.ithome.com.tw/news/181617",
+        "pubDate": "2026-12-24 08:00",
+        "description": "LiteLLM開發商BerriAI於12月18日公布多項資安漏洞及修補資訊。即使攻擊者持有的金鑰僅能存取單一AI模型，仍可利用其中風險最高的漏洞竊取API金鑰並取得閘道器管理權限，進而透過竄改模型回應操控AI代理",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片",
+        "link": "https://www.ithome.com.tw/news/181633",
+        "pubDate": "2026-12-24  09:12:05",
+        "description": "一名新創公司研究人員以AI代理人揭露，中國AI暨網際網路巨擘阿里巴巴的文件中，將美國禁止出口至中國的Nvidia B300等晶片以假名顯示，可能企圖遮掩。",
+        "source": "iThome"
+      },
       {
         "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
         "link": "https://www.ithome.com.tw/news/181626",
@@ -66,48 +115,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
-        "link": "https://www.ithome.com.tw/news/181584",
-        "pubDate": "2026-12-23 13:54",
-        "description": "防範網路攻擊導致國家核心技術外洩，韓國政府成立跨部會專案小組，將優先針對半導體、顯示器、汽車等先進產業及其主要合作廠商進行資安檢查，不僅訂定專用資安檢查表，採取企業自行檢查及專家實地檢查的作法，也將把檢查發現的重要資安弱點及因應措施迅速分享給產業界",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Intel揭露自家產品PQC最新發展布局，強調Xeon 6已導入後量子防護，預定2030年完成全面整合",
-        "link": "https://www.ithome.com.tw/news/181612",
-        "pubDate": "2026-12-23 12:50",
-        "description": "Intel透過最佳化加密軟體庫、專用CPU指令及硬體加速器降低PQC運算負擔，已將相關能力導入Xeon 6與Core Ultra等平臺，並將擴展至Diamond Rapids及後續產品，目標在2030年前讓所有新平臺全面整合PQC",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
-        "link": "https://www.ithome.com.tw/news/181611",
-        "pubDate": "2026-12-23 12:40",
-        "description": "美國檢方指控兩名法國籍嫌犯曾竊取逾60家企業資料，並合作經營地下駭客論壇BreachForums，美國司法部已公布起訴書，兩人目前均在法國羈押",
-        "source": "iThome資安"
-      },
-      {
-        "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181610",
-        "pubDate": "2026-12-23 12:36",
-        "description": "開源路由器韌體OpenWrt專案揭露網頁伺服器元件uhttpd重大漏洞，攻擊者只要能連線至路由器管理介面，即可在未經身分驗證的情況下，利用特定端點的堆積記憶體破壞問題執行任意指令，甚至有機會取得root權限",
-        "source": "iThome資安"
-      },
-      {
-        "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
-        "link": "https://www.ithome.com.tw/news/181608",
-        "pubDate": "2026-12-23 12:22",
-        "description": "考量新年長假期間的資安應變量能受限，日本醫藥監管機構PMDA宣布，將預防性暫停藥品電子申請及副作用線上通報等多項業務系統運作，為期近一週。值得注意的是，該機構早在今年10月下旬就已將必要時暫停資訊系統運作納入資安防護方針",
-        "source": "iThome資安"
-      },
-      {
-        "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
-        "link": "https://www.ithome.com.tw/news/181606",
-        "pubDate": "2026-12-23 12:21",
-        "description": "駭客利用PyMilvus專案的GitHub自動化帳號，透過可信任發布機制將惡意套件上架PyPI約32分鐘，竊密程式卻因程式錯誤未能傳出雲端及AI開發工具憑證",
-        "source": "iThome資安"
-      },
-      {
         "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM",
         "link": "https://www.ithome.com.tw/news/181629",
         "pubDate": "2026-12-23  08:12:47",
@@ -126,13 +133,6 @@
         "link": "https://www.ithome.com.tw/news/181621",
         "pubDate": "2026-12-23  03:12:37",
         "description": "隨著企業推動數位及淨零雙軸轉型，國內兼具AI及永續能力的人才需求快速成長。環境部國家環境研究院（簡稱國環院）與104人力銀行近日共同發布《2026下半年綠領人才就業趨勢報告》，今年1月至10月，國內AI綠領工作機會平均每月達4,450個，較去年同期成長71.2％，創2022年以來最大增幅。在產業分布方面，電子資訊、軟體及半導體業平均每月釋出7,579個綠領工作機會，居各產業之首。",
-        "source": "iThome"
-      },
-      {
-        "title": "Aurora Silicon開放公測，Linux可原生執行於M1至M6 Mac與MacBook Neo",
-        "link": "https://www.ithome.com.tw/news/181613",
-        "pubDate": "2026-12-23  02:12:41",
-        "description": "開源專案Aurora Silicon於12月22日開放Aurora公開測試，搭載M1至M6系列晶片的多數Mac電腦，以及採用A18 Pro晶片的MacBook Neo，都可原生執行Linux。使用者可保留macOS，開機時選擇要使用的作業系統，進入Linux後，執行部分x86應用程式也無須額外啟動虛擬機器。",
         "source": "iThome"
       }
     ],
@@ -215,31 +215,31 @@
         "source": "TechOrange"
       },
       {
-        "title": "Claude Opus 5.6、Sonnet 5.6 登場！新功能「3D Builds」描述需求就能建模，還能 3D 列印",
-        "link": "https://techorange.com/2026/12/22/claude-opus-sonnet-5-6-launch/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 15:37:42 +0800",
-        "description": "AI 公司 Anthropic 於 2026 年 12 月 21 日正式發布兩款新一代模型 Claude Opus 5.6 與 Claude Sonnet 5.6，每 token 定價均與前代維持相同。本次更新的主要亮點，是兩款模型在視覺與空間感知能力的明顯進步，並同步推出新功能「Claude 3D Builds」；兩款模型也將陸續登上 Anthropic 為日常工作打造的主動式代理 Claude Duet。 本次新增的「Claude 3D Builds」是一種新的 artifact 類型。ar",
+        "title": "日本營建業人力較高峰少三成，軟銀、大和房屋教人形機器人裝地板支柱，先不進工地",
+        "link": "https://techorange.com/2026/12/24/softbank-daiwa-humanoid-construction/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 08:10:00 +0800",
+        "description": "軟銀（SoftBank Corp.）與日本住宅建商大和房屋工業（Daiwa House Industry）12/22 宣布，合作開發營建業專用的實體 AI（physical AI），也就是讓 AI 透過機器人等實體系統感知環境、做出判斷並採取行動的技術。第一步是讓日本國產人形機器人學習一道室內裝修工序：替支撐地板面板的支柱塗上接著劑並安裝。不過，這台機器人暫時不會進到工地，兩家公司要先在虛擬空間與模擬實際作業的試驗環境中蒐集資料、訓練 AI 模型。 兩家公司表示，合作是為了解決營建業人力短缺、技",
         "source": "TechOrange"
       },
       {
-        "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
-        "link": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 14:10:28 +0800",
-        "description": "美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國 AI 模型過去靠著開放權重（open-weight，公開模型權重供外界下載使用）、價格便宜與能力夠用，在全球獲得採用，連美國企業都是用戶；",
+        "title": "AI 駭客攻擊激增，資安公司量能滿載：有企業早已預付費用，仍被拒於門外",
+        "link": "https://techorange.com/2026/12/24/ai-cyberattacks-overwhelm-security-firms/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 08:00:00 +0800",
+        "description": "過去資安專家一再警告，人工智慧（AI）將讓駭客以前所未見的速度與規模掀起攻擊浪潮，如今這個時刻已經到來。AI 攻擊工具大幅加快入侵速度並降低犯罪門檻，全球各地（包括亞太區）的資安事件應變公司正陷入量能吃緊的局面，甚至連一些已支付高額預付費用的企業客戶，也被拒於門外。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 求助電話暴增，有資安業者每天工作 14 至 16 小時 根據《Bloomb",
         "source": "TechOrange"
       },
       {
-        "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
-        "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 12:06:53 +0800",
-        "description": "OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、GPU 核心程式（kernel）最佳化、動畫與遊戲開發、機器人、實體工程、預測與軟體工程等七大領域的能力。 根據 OpenAI 官方數據，G",
+        "title": "2027 行銷新挑戰：當 AI 開始替人類購物，品牌為何更需要「真人感」？",
+        "link": "https://techorange.com/2026/12/24/2027-digital-marketing-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 06:00:00 +0800",
+        "description": "過去十多年，數位行銷高度仰賴 Cookie 追蹤、關鍵字投放與轉換數據，企業將廣告預算集中在能夠立即帶來點擊和訂單的成效行銷（Performance Marketing）。 然而，當 AI 搜尋與購物代理逐漸介入消費決策，這套以人類瀏覽行為為基礎的行銷模式正面臨轉變。根據 Google 的研究，品牌行銷與成效行銷維持相對均衡時，廣告投資報酬率最高。原因在於，成效廣告主要接觸已經準備購買的消費者，品牌行銷則能持續影響尚未產生購買需求的潛在客群。 邁入 2027 年，企業必須同時應對兩種截然不同的決",
         "source": "TechOrange"
       },
       {
-        "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
-        "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 22 Dec 2026 12:04:08 +0800",
-        "description": "OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pretraining loss）曲線。他寫道，業者很少分享這類數據，Pachocki 的文章是寶貴的貢獻，他也樂意合作制定共同指標；但若把損失當",
+        "title": "【科技早餐】英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾！鴻海攜川崎重工在台布局 AI 機器人",
+        "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 24 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾，潛在金額上看 220 億美元 《Reuters》12 月 22 日引述知情人士報導，包括字節跳動（ByteDance）、阿里巴巴（Alibaba）及騰訊（Tencent）在內的中國科技業者，已對英特爾（Intel）新款 AI 晶片 Crescent Island 提出逾 200 萬顆採購承諾。消息人士指出，每顆晶片報價約 8,000 至 11,000 美元，低於 NVIDIA RTX PRO ",
         "source": "TechOrange"
       }
     ],
@@ -387,6 +387,13 @@
     ],
     "en_tech": [
       {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+        "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "source": "TechCrunch"
+      },
+      {
         "title": "Tesla delivers its first Cybercab to a private customer",
         "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
         "pubDate": "Wed, 23 Dec 2026 19:27:01 +0000",
@@ -397,7 +404,7 @@
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-        "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
         "source": "TechCrunch"
       },
       {
@@ -485,11 +492,11 @@
         "source": "TechCrunch"
       },
       {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-        "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-        "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-        "source": "TechCrunch"
+        "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+        "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+        "pubDate": "2026-12-23T16:40:44-05:00",
+        "description": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slow",
+        "source": "TheVerge"
       },
       {
         "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
@@ -517,13 +524,6 @@
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
         "pubDate": "2026-12-23T11:07:21-05:00",
         "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one",
-        "source": "TheVerge"
-      },
-      {
-        "title": "2026, shipped",
-        "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-        "pubDate": "2026-12-23T11:00:00-05:00",
-        "description": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product ",
         "source": "TheVerge"
       }
     ],
