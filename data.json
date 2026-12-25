@@ -1,7 +1,21 @@
 {
-  "ts": "2026-12-25T08:56:06.871218Z",
+  "ts": "2026-12-25T16:30:36.272817Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+        "link": "https://www.ithome.com.tw/news/181677",
+        "pubDate": "2026-12-25 17:08",
+        "description": "駭客利用AI串連多個漏洞攻擊PaperCut NG及MF列印管理伺服器，即使已依12月10日公告更新，仍須再次升級。原廠呼籲企業在完成修補前封鎖來自網際網路的連線",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+        "link": "https://www.ithome.com.tw/news/181678",
+        "pubDate": "2026-12-25 17:01",
+        "description": "Google DeepMind開發安全監督代理人，首波導入Google Antigravity及Gemini app。測試結果顯示，相較於單一AI監控機制，這項技術可將攻擊成功率降至原本的四分之一",
+        "source": "iThome資安"
+      },
       {
         "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
         "link": "https://www.ithome.com.tw/news/181674",
@@ -38,6 +52,13 @@
         "source": "iThome資安"
       },
       {
+        "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
+        "link": "https://www.ithome.com.tw/news/181679",
+        "pubDate": "2026-12-25  06:12:10",
+        "description": "GitHub於12月24日公布旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。",
+        "source": "iThome"
+      },
+      {
         "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
         "link": "https://www.ithome.com.tw/news/181676",
         "pubDate": "2026-12-25  03:12:28",
@@ -55,7 +76,7 @@
         "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
         "link": "https://www.ithome.com.tw/news/181660",
         "pubDate": "2026-12-24 18:51",
-        "description": "資安署與資安院12月24日公布今年實地訪視30家國內企業的成果，發現73%的企業尚未將產品漏洞處理程序文件化、58%未建立正式的漏洞揭露流程，另有38%未明確界定應變小組權責。為協助業者改善這些管理缺口，資安院發布《企業產品資安漏洞管理實務》電子書，彙整PSIRT建置、SBOM管理、供應鏈協作及歐盟CRA通報等實務建議，並設計8個模擬案例，協助企業因應不同情境下的產品漏洞管理挑戰",
+        "description": "資安署與資安院12月24日公布今年實地訪視30家國內企業的成果，發現7成多企業尚未將產品漏洞處理程序文件化，超過半數未建立正式的漏洞揭露流程，另有近4成未明確界定應變小組權責。為協助業者改善這些管理缺口，資安院發布《企業產品資安漏洞管理實務》電子書，彙整PSIRT建置、SBOM管理、供應鏈協作及歐盟CRA通報等實務建議，並設計8個模擬案例，協助企業因應不同情境下的產品漏洞管理挑戰",
         "source": "iThome資安"
       },
       {
@@ -108,20 +129,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "Unit 42與多所大學合作發現DNSSEC快取汙染漏洞，偽造回應可能通過驗證",
-        "link": "https://www.ithome.com.tw/news/181646",
-        "pubDate": "2026-12-24 12:56",
-        "description": "研究人員發現DNSSEC多項RFC標準在解析器快取處理上存在設計缺口，攻擊者可利用跨網域萬用字元紀錄污染快取，讓偽造DNS回應被標示為已通過驗證，BIND、Knot Resolver及PowerDNS Recursor等解析器已發布修補版本",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
-        "link": "https://www.ithome.com.tw/news/181642",
-        "pubDate": "2026-12-24 12:36",
-        "description": "資安業者Palo Alto Networks宣布將併購以色列AI資安新創Terra Security。Terra Security利用AI代理持續針對企業的Web應用程式、API、雲端及網路環境執行滲透測試，找出資安漏洞並驗證漏洞是否可遭利用",
-        "source": "iThome資安"
-      },
-      {
         "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
         "link": "https://www.ithome.com.tw/news/181669",
         "pubDate": "2026-12-24  07:12:20",
@@ -133,13 +140,6 @@
         "link": "https://www.ithome.com.tw/news/181667",
         "pubDate": "2026-12-24  06:12:41",
         "description": "要訓練一款臺灣保險業共用的大語言模型，各家保險公司的算力資源，是模型選型的關鍵考量。\n國泰人壽首席數據分析師黃喬敬透露，根據同業初步調查結果，臺灣保險大語言模型（InsurLLM）專案將以20B等級模型為發展主力。\n雖然80B等級模型也是選項，但有不少保險業者反映，自家算力不見得能負荷這麼大型的模型。黃喬敬希望，專案能產出一大一小兩種規模的模型，小模型約為20B至30B，大模型的參數規模則視屆時可取得的基礎模型而定。",
-        "source": "iThome"
-      },
-      {
-        "title": "網站如何與使用者的AI Agent打交道？OpenAI用一次預約，拆解dot與WebMCP的協作方法",
-        "link": "https://www.ithome.com.tw/news/181663",
-        "pubDate": "2026-12-24  06:12:19",
-        "description": "想像一下，未來使用者不再自己逛網站，而是派AI Agent來預約，網站該如何因應？OpenAI在12月21日發布一篇開發者部落格文章，以一次「第一次沒約到、第二次才成功」的預約情境為例，來說明未來網站的AI Agent，如何與自家AI助理dot合作，把事情辦完。",
         "source": "iThome"
       }
     ],
@@ -266,20 +266,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-        "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-        "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530",
-        "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-        "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-        "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate ",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
         "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
         "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -343,13 +329,6 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-        "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-        "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500",
-        "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-        "source": "BleepingComputer"
-      },
-      {
         "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
         "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
         "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
@@ -390,6 +369,27 @@
         "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530",
         "description": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) -",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
+        "description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploit",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
+        "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
@@ -499,6 +499,27 @@
         "source": "TechCrunch"
       },
       {
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "pubDate": "2026-12-25T08:00:00-05:00",
+        "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni reci",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "pubDate": "2026-12-25T07:00:00-05:00",
+        "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back si",
+        "source": "TheVerge"
+      },
+      {
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "pubDate": "2026-12-25T07:00:00-05:00",
+        "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary nex",
+        "source": "TheVerge"
+      },
+      {
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
         "pubDate": "2026-12-24T13:00:00-05:00",
@@ -510,27 +531,6 @@
         "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
         "pubDate": "2026-12-24T10:30:00-05:00",
         "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end ",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "pubDate": "2026-12-24T08:08:03-05:00",
-        "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their ",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-        "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-        "pubDate": "2026-12-24T08:00:00-05:00",
-        "description": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited sh",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-        "pubDate": "2026-12-24T07:34:55-05:00",
-        "description": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while proc",
         "source": "TheVerge"
       }
     ],
