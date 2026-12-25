@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T16:30:36.272817Z",
+  "ts": "2026-12-25T21:35:08.603482Z",
   "tabs": {
     "cn_sec": [
       {
@@ -252,20 +252,6 @@
     ],
     "en_sec": [
       {
-        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-        "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-        "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of ",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-        "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-        "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530",
-        "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
         "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
         "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -389,6 +375,20 @@
         "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
         "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
         "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
+        "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
+        "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
         "source": "BleepingComputer"
       }
     ],
