@@ -1,13 +1,55 @@
 {
-  "ts": "2026-12-25T01:46:30.978234Z",
+  "ts": "2026-12-25T08:56:06.871218Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
+        "link": "https://www.ithome.com.tw/news/181674",
+        "pubDate": "2026-12-25 13:00",
+        "description": "美國戰爭部公布《2026年網路戰略》，將加快將超級智慧（SI）應用於網路作戰，培養能與AI代理協同作戰的人才，並讓民間企業直接參與網路作戰",
+        "source": "iThome資安"
+      },
+      {
+        "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+        "link": "https://www.ithome.com.tw/news/181673",
+        "pubDate": "2026-12-25 12:55",
+        "description": "微軟研究發現，駭客已將許多網路攻擊任務交由AI代理人自行判斷及執行，甚至讓一個代理人指揮其他14個代理人分工攻擊",
+        "source": "iThome資安"
+      },
+      {
+        "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+        "link": "https://www.ithome.com.tw/news/181672",
+        "pubDate": "2026-12-25 12:48",
+        "description": "荷蘭法院下令Meta立即在當地停售多款智慧眼鏡。法院認為，這些智慧眼鏡看起來就像一般眼鏡，旁人很難發現自己正在被拍攝，恐造成大規模的隱私侵害",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+        "link": "https://www.ithome.com.tw/news/181668",
+        "pubDate": "2026-12-25 12:36",
+        "description": "AI漏洞掃描工具OSS Scanner兩個月內通報逾8.5萬個開源軟體問題，維護者已修補四分之一，其中66%的修補程式直接採用AI建議或稍加修改後採用",
+        "source": "iThome資安"
+      },
       {
         "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
         "link": "https://www.ithome.com.tw/news/181604",
         "pubDate": "2026-12-25 08:00",
         "description": "Arctic Wolf計畫透過併購RAD Security，擴充旗下資安平臺Aurora的AI安全防護能力，協助企業掌握AI工具的使用情形、管理AI代理的存取權限，並在AI代理執行任務時提供安全防護",
         "source": "iThome資安"
+      },
+      {
+        "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
+        "link": "https://www.ithome.com.tw/news/181676",
+        "pubDate": "2026-12-25  03:12:28",
+        "description": "Rust開發團隊12月24日發布Rust 1.101.0穩定版，開發人員可針對個別函式設定編譯器最佳化策略，選擇優先提升執行速度或縮減程式碼大小，也可單獨降低特定函式的最佳化程度，方便除錯。套件管理工具Cargo則新增清理執行檔中絕對路徑的功能，降低開發環境資訊外洩的風險。\n編譯器採用部分最佳化手法加快程式執行速度時，可能增加程式碼大小，開發人員往往得在兩者之間取捨。Rust 1.101允許開發人員在定義函式時，指定不同於整體程式的最佳化目標。",
+        "source": "iThome"
+      },
+      {
+        "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
+        "link": "https://www.ithome.com.tw/news/181675",
+        "pubDate": "2026-12-25  02:12:48",
+        "description": "Nvidia App近日出現一項臭蟲，導致遊戲玩家截圖後，PC重開機時可能反覆重寫同一檔案數萬次，應用程式寫入量達157GB，增加SSD不必要的耗損。",
+        "source": "iThome"
       },
       {
         "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
@@ -80,34 +122,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
-        "link": "https://www.ithome.com.tw/news/181640",
-        "pubDate": "2026-12-24 12:18",
-        "description": "上週ServiceNow修補AI平臺漏洞，其中重大等級的CVE-2026-138442可被用於繞過指令碼沙箱限制，在受影響的執行個體（instance）執行任意程式碼。值得留意的是，ServiceNow表示在修補前該漏洞已遭到利用",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Apricorn調查指出，美國企業能從備份完整還原資料比率降至41%，逾半只能取回部分資料",
-        "link": "https://www.ithome.com.tw/news/181639",
-        "pubDate": "2026-12-24 11:47",
-        "description": "Apricorn調查400名美、英兩國資安決策者，發現美國受訪組織能從備份完整還原資料的比率，從2025年的73%降至2026年的41%，同時手動備份作業的比率上升，自動化備份則減少",
-        "source": "iThome資安"
-      },
-      {
-        "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
-        "link": "https://www.ithome.com.tw/news/181638",
-        "pubDate": "2026-12-24 11:34",
-        "description": "資安公司JFrog發現攻擊者大量建立假冒熱門工具的AI技能，透過灌高安裝數推升排行榜排名，再利用技能安裝流程誘使AI程式開發代理執行惡意程式，竊取Windows使用者的瀏覽器密碼、Cookie及加密貨幣錢包資料",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
-        "link": "https://www.ithome.com.tw/news/181637",
-        "pubDate": "2026-12-24 10:48",
-        "description": "資安公司Hunt.io揭露，駭客利用AI代理及自動化滲透測試框架，鎖定美國與歐洲超過130家航太及國防供應鏈組織，部署Hermes與ARTEX兩套AI框架，以此自動蒐集資產資訊、分析漏洞及執行攻擊",
-        "source": "iThome資安"
-      },
-      {
         "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
         "link": "https://www.ithome.com.tw/news/181669",
         "pubDate": "2026-12-24  07:12:20",
@@ -126,20 +140,6 @@
         "link": "https://www.ithome.com.tw/news/181663",
         "pubDate": "2026-12-24  06:12:19",
         "description": "想像一下，未來使用者不再自己逛網站，而是派AI Agent來預約，網站該如何因應？OpenAI在12月21日發布一篇開發者部落格文章，以一次「第一次沒約到、第二次才成功」的預約情境為例，來說明未來網站的AI Agent，如何與自家AI助理dot合作，把事情辦完。",
-        "source": "iThome"
-      },
-      {
-        "title": "AWS Systems Manager Quick Setup新增15個支援區域，臺北也入列",
-        "link": "https://www.ithome.com.tw/news/181658",
-        "pubDate": "2026-12-24  06:12:18",
-        "description": "AWS於12月23日宣布，旗下系統管理服務AWS Systems Manager的快速設定功能Quick Setup，新增臺北在內的15個支援區域。企業可跨帳號及區域統一設定雲端服務，在臺北與海外區域的EC2主機上，採用相同的軟體盤點及修補程式掃描排程。",
-        "source": "iThome"
-      },
-      {
-        "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
-        "link": "https://www.ithome.com.tw/news/181657",
-        "pubDate": "2026-12-24  04:12:28",
-        "description": "臺北市政府今天（12/24）公布新版《臺北市政府使用人工智慧作業指引》，因應AI代理人（AI Agent）逐漸具備自主規畫任務、調用工具及操作資訊系統的能力，新增代理式AI使用規範，涵蓋專屬帳號、最小權限、人工確認、操作紀錄及緊急停止等機制。",
         "source": "iThome"
       }
     ],
@@ -280,27 +280,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-        "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-        "pubDate": "Wed, 23 Dec 2026 18:26:04 +0530",
-        "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain o",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-        "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-        "pubDate": "Wed, 23 Dec 2026 17:46:48 +0530",
-        "description": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on syste",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-        "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-        "pubDate": "Wed, 23 Dec 2026 17:39:21 +0530",
-        "description": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has ",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
         "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
         "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500",
@@ -389,6 +368,27 @@
         "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
         "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530",
         "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks,",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
+        "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530",
+        "description": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more th",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530",
+        "description": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) -",
         "source": "TheHackerNews"
       }
     ],
