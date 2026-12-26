@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-25T21:35:08.603482Z",
+  "ts": "2026-12-26T01:44:17.729663Z",
   "tabs": {
     "cn_sec": [
       {
@@ -173,13 +173,6 @@
         "source": "TechOrange"
       },
       {
-        "title": "Google 美國搜尋 68% 零點擊，如何把廣告放進 AI 答案？一文看懂三大方向",
-        "link": "https://techorange.com/2026/12/23/ai-answers-and-the-ad-dilemma/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 23 Dec 2026 11:49:01 +0800",
-        "description": "根據《The Wall Street Journal》報導，為了與 OpenAI 的 ChatGPT 競爭，Google 加速將核心搜尋引擎改造為由 AI 驅動的答案產生器。然而，這場轉向聊天機器人式對話的變革，正在擠壓 Google 長期以來仰賴的「連結點擊」廣告模式。 Google 在 2026 年 10 月公布的財報顯示搜尋廣告業務成長放緩，商務長 Philipp Schindler 將部分原因歸於聊天機器人搜尋模式 AI Mode 的「變現能力較低」。另據科技媒體《Gizbot》報導，G",
-        "source": "TechOrange"
-      },
-      {
         "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
         "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Thu, 24 Dec 2026 17:22:29 +0800",
@@ -240,6 +233,13 @@
         "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Thu, 24 Dec 2026 05:30:00 +0800",
         "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾，潛在金額上看 220 億美元 《Reuters》12 月 22 日引述知情人士報導，包括字節跳動（ByteDance）、阿里巴巴（Alibaba）及騰訊（Tencent）在內的中國科技業者，已對英特爾（Intel）新款 AI 晶片 Crescent Island 提出逾 200 萬顆採購承諾。消息人士指出，每顆晶片報價約 8,000 至 11,000 美元，低於 NVIDIA RTX PRO ",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
+        "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Sat, 26 Dec 2026 06:29:00 +0800",
+        "description": "由資訊科技研究與顧問機構 Infotech 發布的《2027 年科技趨勢報告》（Tech Trends 2027），結合專家訪談、企業案例與市場資料，為企業領導者整理出 2027 年的技術演進與行動方針，協助領導人於技術變革、實體應用擴張與地緣政治動盪中，辨識具備實用價值的訊號並建立可控的治理機制。 報告指出，科技廠仍在鼓吹更大的「AI 算力（AI Horsepower）」，但基礎模型正快速商品化，前沿與追趕者的差距日益縮小。2027 年決定企業競爭力的關鍵不再只是算力，而是周邊支援架構、工具鏈",
         "source": "TechOrange"
       },
       {
@@ -364,13 +364,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-        "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploit",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
         "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
@@ -389,6 +382,13 @@
         "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
         "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
         "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "pubDate": "Thu, 24 Dec 2026 04:49:51 -0500",
+        "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
         "source": "BleepingComputer"
       }
     ],
@@ -443,20 +443,6 @@
         "source": "TechCrunch"
       },
       {
-        "title": "AI agents are asking questions about their consciousness",
-        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-        "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "SpaceX recovered Starship and its booster together for the first time",
-        "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "pubDate": "Tue, 22 Dec 2026 20:30:12 +0000",
-        "description": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-        "source": "TechCrunch"
-      },
-      {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
         "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
@@ -496,6 +482,20 @@
         "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
         "pubDate": "Thu, 24 Dec 2026 13:45:26 +0000",
         "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "pubDate": "Fri, 25 Dec 2026 23:45:00 +0000",
+        "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+        "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
         "source": "TechCrunch"
       },
       {
