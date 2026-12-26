@@ -1,7 +1,14 @@
 {
-  "ts": "2026-12-26T01:44:17.729663Z",
+  "ts": "2026-12-26T08:34:57.268968Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
+        "link": "https://www.ithome.com.tw/news/181680",
+        "pubDate": "2026-12-26  10:12:43",
+        "description": "開源系統韌體專案coreboot發布26.12版，開始支援搭載兩顆AMD EPYC 9005系列（代號Turin）處理器的伺服器，開發團隊已在AMD參考主機板上成功啟動RHEL（Red Hat Enterprise Linux）。新版也首度支援Ampere旗下的Altra及Altra Max兩款Arm架構伺服器處理器。\ncoreboot可取代傳統BIOS的部分功能，在電腦開機時負責初始化處理器、記憶體及周邊裝置，完成必要的硬體設定後，再交由LinuxBoot等軟體載入作業系統。",
+        "source": "iThome"
+      },
       {
         "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
         "link": "https://www.ithome.com.tw/news/181677",
@@ -133,13 +140,6 @@
         "link": "https://www.ithome.com.tw/news/181669",
         "pubDate": "2026-12-24  07:12:20",
         "description": "重點新聞（1218～1224）",
-        "source": "iThome"
-      },
-      {
-        "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
-        "link": "https://www.ithome.com.tw/news/181667",
-        "pubDate": "2026-12-24  06:12:41",
-        "description": "要訓練一款臺灣保險業共用的大語言模型，各家保險公司的算力資源，是模型選型的關鍵考量。\n國泰人壽首席數據分析師黃喬敬透露，根據同業初步調查結果，臺灣保險大語言模型（InsurLLM）專案將以20B等級模型為發展主力。\n雖然80B等級模型也是選項，但有不少保險業者反映，自家算力不見得能負荷這麼大型的模型。黃喬敬希望，專案能產出一大一小兩種規模的模型，小模型約為20B至30B，大模型的參數規模則視屆時可取得的基礎模型而定。",
         "source": "iThome"
       }
     ],
@@ -357,13 +357,6 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-        "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-        "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530",
-        "description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
         "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
@@ -390,6 +383,13 @@
         "pubDate": "Thu, 24 Dec 2026 04:49:51 -0500",
         "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
         "source": "BleepingComputer"
+      },
+      {
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "pubDate": "Sat, 26 Dec 2026 12:16:11 +0530",
+        "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was prese",
+        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
