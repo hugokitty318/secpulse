@@ -1,149 +1,128 @@
 {
-  "ts": "2026-12-28T00:58:39.688592Z",
+  "ts": "2026-12-28T08:00:16.572553Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護",
-        "link": "https://www.ithome.com.tw/news/181538",
-        "pubDate": "2026-12-28 08:00",
-        "description": "開放安全AI聯盟成員公布多項開放技術資源，協助企業評估AI安全風險及改善AI代理防護措施",
+        "title": "僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
+        "link": "https://www.ithome.com.tw/news/181716",
+        "pubDate": "2026-12-28 15:48",
+        "description": "僑務委員會於12月24日揭露部分網站遭駭事件，指出12月9日發現獎學金申請相關資訊系統遭受網路攻擊，隨即關閉受影響系統並展開調查。12月22日的鑑識結果顯示有資料異常對外傳輸，約5,400名僑生的獎學金申請資料可能外洩，包括學業成績、操行成績及個人聯絡資訊等。目前相關系統已修復並恢復上線",
         "source": "iThome資安"
       },
       {
-        "title": "逾9成組織已採用AI，僅4成建立正式AI治理架構，Gartner調查發現專業人才不足成最大障礙",
-        "link": "https://www.ithome.com.tw/news/181569",
-        "pubDate": "2026-12-28 08:00",
-        "description": "Gartner公布的AI治理調查結果顯示，除了缺乏合格的AI治理專業人才，組織也面臨技術治理能力跟不上AI部署速度、人員培訓不足等問題。此外，逾4成受訪者在衡量AI財務效益時，尚未將治理及法規遵循成本納入考量",
+        "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
+        "link": "https://www.ithome.com.tw/news/181708",
+        "pubDate": "2026-12-28 14:53",
+        "description": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI工具ARTEX。院方於12月20日晚間關閉部分IT系統，以降低患者及組織風險，導致電子病歷Epic等服務受到影響。雖然院方目前已初步控制事件，但27日仍在進行Epic系統的復原作業",
         "source": "iThome資安"
       },
       {
-        "title": "G7籲大型企業透過採購要求強化供應鏈安全，並藉金融保險機制鼓勵中小企業投資資安",
-        "link": "https://www.ithome.com.tw/news/181670",
-        "pubDate": "2026-12-28 08:00",
-        "description": "G7資安工作小組彙整G7成員國及歐盟的六大類中小企業資安支援措施，呼籲大型企業透過採購及合約要求鼓勵供應商改善資安防護能力，但應避免增加小型供應商不必要的資安評估負擔。G7也建議金融及保險業者將企業資安成熟度納入風險評估，藉此鼓勵中小企業投資資安",
+        "title": "Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
+        "link": "https://www.ithome.com.tw/news/181706",
+        "pubDate": "2026-12-28 14:47",
+        "description": "Trellix揭露端點安全產品HX管理設備遭零時差漏洞攻擊，在接獲少數客戶通報後已修補3項重大漏洞，其中CVE-2026-13403的CVSS評分高達10分。原廠未說明哪些漏洞遭利用，但荷蘭NCSC指出這些漏洞已遭利用，歐盟也已全數列入KEV清單。不過，截至12月28日，美國CISA尚未將這些漏洞納入其KEV清單",
         "source": "iThome資安"
       },
       {
-        "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
-        "link": "https://www.ithome.com.tw/news/181684",
-        "pubDate": "2026-12-28 00:21",
-        "description": "因應AI代理帶來的資料存取風險與AI驅動攻擊的威脅，NetApp強調多層級存取管控、異常活動偵測與業務復原能力的重要性，並說明該公司在後量子密碼學及產品漏洞應變方面的布局",
+        "title": "ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+        "link": "https://www.ithome.com.tw/news/181703",
+        "pubDate": "2026-12-28 13:04",
+        "description": "資安業者SOCRadar發現，駭客利用開源AI攻擊框架ARTEX，鎖定51個美國政府組織及多家國防供應商",
         "source": "iThome資安"
       },
       {
-        "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器，新增Ampere Arm處理器支援",
-        "link": "https://www.ithome.com.tw/news/181680",
-        "pubDate": "2026-12-26  10:12:43",
-        "description": "開源系統韌體專案coreboot發布26.12版，開始支援搭載兩顆AMD EPYC 9005系列（代號Turin）處理器的伺服器，開發團隊已在AMD參考主機板上成功啟動RHEL（Red Hat Enterprise Linux）。新版也首度支援Ampere旗下的Altra及Altra Max兩款Arm架構伺服器處理器。\ncoreboot可取代傳統BIOS的部分功能，在電腦開機時負責初始化處理器、記憶體及周邊裝置，完成必要的硬體設定後，再交由LinuxBoot等軟體載入作業系統。",
+        "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
+        "link": "https://www.ithome.com.tw/news/181700",
+        "pubDate": "2026-12-28 12:39",
+        "description": "Eclipse基金會旗下Eclipse Adoptium發生資安事故，軟體供應鏈資安業者SafeDep率先揭露該專案的GitHub自動化帳號出現異常活動，調查發現，多項CI/CD憑證外洩，攻擊者甚至利用取得的簽署金鑰，竄改Eclipse Temurin的下載資訊並重新簽署。Eclipse Adoptium團隊於12月24日證實事故發生，並預防性暫停API服務",
+        "source": "iThome資安"
+      },
+      {
+        "title": "印尼大學網路中的防火牆遭利用，駭客大規模攻擊WordPress網站並植入Webshell",
+        "link": "https://www.ithome.com.tw/news/181702",
+        "pubDate": "2026-12-28 12:36",
+        "description": "有人利用其中一所印尼大學的OPNsense防火牆，並鎖定多款檔案上傳WordPress外掛的漏洞，嘗試植入Webshell。攻擊工具包含1,103個檔案，涉及14個2026年公布的漏洞，揭露此事的威脅情報公司Censys確認，已有部分網站遭植入後門",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart禮物卡查詢頁面試圖竊取PIN碼",
+        "link": "https://www.ithome.com.tw/news/181699",
+        "pubDate": "2026-12-28 12:16",
+        "description": "研究人員發現攻擊者利用Cloudflare Pages架設大量仿冒身分驗證、PayPal及Walmart服務的網站，並在Vercel發現Apple禮物卡餘額查詢頁面，試圖誘騙消費者輸入卡號及PIN碼",
+        "source": "iThome資安"
+      },
+      {
+        "title": "wolfSSL修補三個用戶端憑證驗證繞過漏洞，若未更新可能導致攻擊者藉此冒充合法用戶端連線",
+        "link": "https://www.ithome.com.tw/news/181698",
+        "pubDate": "2026-12-28 12:00",
+        "description": "研究人員揭露三種可繞過wolfSSL TLS用戶端憑證驗證的方式，涉及信任憑證遭錯誤保留、伺服器憑證鏈被誤認為受信任CA，以及TLS 1.3工作階段恢復驗證缺失，三個漏洞均未取得CVE編號",
+        "source": "iThome資安"
+      },
+      {
+        "title": "5家上市櫃公司接連揭露資安事件，瑞興銀行與晶豪科技透露遭到駭客攻擊",
+        "link": "https://www.ithome.com.tw/news/181697",
+        "pubDate": "2026-12-28 11:52",
+        "description": "股市公開資訊觀測站近期有5家上市櫃公司揭露資安事件，這些公司是瑞興銀行（5863）、長榮航太（2645）、雄獅旅行社（2731）、晶豪科技（3006），以及華邦電子（2344）。其中，瑞興銀行是數位開戶平臺出現異常，長榮航太為線上學習系統遭異常存取",
+        "source": "iThome資安"
+      },
+      {
+        "title": "MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊者取得管理權限的密碼重設流程缺陷",
+        "link": "https://www.ithome.com.tw/news/181695",
+        "pubDate": "2026-12-28 11:23",
+        "description": "MongoDB近期陸續修補14個漏洞，包含兩個存在於Ops Manager的重大漏洞，可能導致攻擊者利用密碼重設流程缺陷接管管理帳號，取得管理權限",
+        "source": "iThome資安"
+      },
+      {
+        "title": "新加坡公立醫療集團約110萬人個資遭未授權存取，涉及雲端CRM系統及第三方問卷應用程式弱點",
+        "link": "https://www.ithome.com.tw/news/181692",
+        "pubDate": "2026-12-28 11:15",
+        "description": "新加坡醫療產業接連發生資安事故，公立醫療集團NHG Health揭露旗下雲端CRM系統曾在8月至9月間三度遭未授權存取，涉及約110萬人的個資，初步調查指向第三方應用程式弱點及工作階段金鑰遭濫用。值得關注的是，這起事故直到12月22日才被發現",
+        "source": "iThome資安"
+      },
+      {
+        "title": "韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客個資、護照資料",
+        "link": "https://www.ithome.com.tw/news/181690",
+        "pubDate": "2026-12-28 10:42",
+        "description": "韓國海關入境旅客申報網站遭駭，駭客疑似利用AI工具發動攻擊，可能造成約86萬名旅客的姓名及部分護照號碼等個資外洩",
+        "source": "iThome資安"
+      },
+      {
+        "title": "澳洲多個政府機關為防網攻，耶誕節長假預防性停機至1月4日，金融監管、稅務及醫藥部分線上服務暫停",
+        "link": "https://www.ithome.com.tw/news/181687",
+        "pubDate": "2026-12-28 10:31",
+        "description": "因應近期網路攻擊威脅升高，澳洲政府在耶誕節長假期間採取大規模預防性停機措施，多個聯邦政府機關自12月23日起陸續暫停部分線上服務，直到明年1月4日才恢復，涉及金融監管、稅務、就業、醫藥及政府採購等領域。值得注意的是，ASIC與ATO原先均表示長假期間線上服務將維持運作，卻在12月23日臨時宣布暫停服務",
+        "source": "iThome資安"
+      },
+      {
+        "title": "加密貨幣交易所Coinbase遭遇漏洞利用攻擊，恐有逾8,000萬美元加密貨幣遭竊",
+        "link": "https://www.ithome.com.tw/news/181689",
+        "pubDate": "2026-12-28 10:28",
+        "description": "美國加密貨幣交易所Coinbase證實，有人在聖誕節當天利用平臺存款處理漏洞，竊取部分公司資金。根據區塊鏈分析人員的追蹤，事件爆發前出現逾8,600萬美元的可疑加密貨幣提領，但Coinbase並未透露實際損失金額，也沒有說明這些異常交易是否與事件有關",
+        "source": "iThome資安"
+      },
+      {
+        "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容",
+        "link": "https://www.ithome.com.tw/news/181688",
+        "pubDate": "2026-12-28 10:28",
+        "description": "不滿Anthropic限制外界利用新一代高階Claude模型進行預訓練研究，加上Claude爬蟲長期大量擷取平臺內容，中國Podcast服務業者聲湃（WavPub）宣布限制Claude存取音訊內容及相關服務",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%",
+        "link": "https://www.ithome.com.tw/news/181691",
+        "pubDate": "2026-12-28  10:12:03",
+        "description": "SK海力士（SK hynix）周日（12/27）宣布，已完成第4代高頻寬記憶體的強化版本HBM4E的開發，並提前啟動8層堆疊、容量為32GB的HBM4E量產，其每接腳資料傳輸速率超過16Gbps，能源效率則較前一代HBM4提升逾20%。\n高頻寬記憶體（High Bandwidth Memory，HBM）最初由AMD與SK海力士共同開發，透過垂直堆疊DRAM晶粒提升記憶體頻寬及能源效率，近年隨著生成式AI的興起，已成為AI加速器的關鍵元件，目前全球市場主要由SK海力士、三星（Samsung）及美光",
         "source": "iThome"
       },
       {
-        "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
-        "link": "https://www.ithome.com.tw/news/181677",
-        "pubDate": "2026-12-25 17:08",
-        "description": "駭客利用AI串連多個漏洞攻擊PaperCut NG及MF列印管理伺服器，即使已依12月10日公告更新，仍須再次升級。原廠呼籲企業在完成修補前封鎖來自網際網路的連線",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
-        "link": "https://www.ithome.com.tw/news/181678",
-        "pubDate": "2026-12-25 17:01",
-        "description": "Google DeepMind開發安全監督代理人，首波導入Google Antigravity及Gemini app。測試結果顯示，相較於單一AI監控機制，這項技術可將攻擊成功率降至原本的四分之一",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國公布2026年網路戰略，將借助超級智慧以及民間企業強化網路作戰",
-        "link": "https://www.ithome.com.tw/news/181674",
-        "pubDate": "2026-12-25 13:00",
-        "description": "美國戰爭部公布《2026年網路戰略》，將加快將超級智慧（SI）應用於網路作戰，培養能與AI代理協同作戰的人才，並讓民間企業直接參與網路作戰",
-        "source": "iThome資安"
-      },
-      {
-        "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
-        "link": "https://www.ithome.com.tw/news/181673",
-        "pubDate": "2026-12-25 12:55",
-        "description": "微軟研究發現，駭客已將許多網路攻擊任務交由AI代理人自行判斷及執行，甚至讓一個代理人指揮其他14個代理人分工攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "荷蘭法院下令Meta立即停售智慧眼鏡",
-        "link": "https://www.ithome.com.tw/news/181672",
-        "pubDate": "2026-12-25 12:48",
-        "description": "荷蘭法院下令Meta立即在當地停售多款智慧眼鏡。法院認為，這些智慧眼鏡看起來就像一般眼鏡，旁人很難發現自己正在被拍攝，恐造成大規模的隱私侵害",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
-        "link": "https://www.ithome.com.tw/news/181668",
-        "pubDate": "2026-12-25 12:36",
-        "description": "AI漏洞掃描工具OSS Scanner兩個月內通報逾8.5萬個開源軟體問題，維護者已修補四分之一，其中66%的修補程式直接採用AI建議或稍加修改後採用",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Arctic Wolf將併購RAD Security，擴大AI安全布局，強化企業AI工具與代理的使用管控能力",
-        "link": "https://www.ithome.com.tw/news/181604",
-        "pubDate": "2026-12-25 08:00",
-        "description": "Arctic Wolf計畫透過併購RAD Security，擴充旗下資安平臺Aurora的AI安全防護能力，協助企業掌握AI工具的使用情形、管理AI代理的存取權限，並在AI代理執行任務時提供安全防護",
-        "source": "iThome資安"
-      },
-      {
-        "title": "GitHub Copilot支援在JetBrains IDE排程執行AI任務，並正式提供AI輔助核准功能",
-        "link": "https://www.ithome.com.tw/news/181679",
-        "pubDate": "2026-12-25  06:12:10",
-        "description": "GitHub於12月24日公布旗下AI程式開發工具GitHub Copilot在JetBrains整合開發環境（IDE）的更新內容，開發者可透過Cron排程，指定AI代理執行例行任務的時間。GitHub也正式提供AI輔助核准功能，由AI評估代理呼叫工具的風險，自動核准低風險操作。",
+        "title": "VideoLAN重寫AV1解碼器排程機制，64執行緒解碼速度提升4成",
+        "link": "https://www.ithome.com.tw/news/181701",
+        "pubDate": "2026-12-28  01:12:57",
+        "description": "VideoLAN開發團隊於12月26日發布開源AV1影片解碼器dav1d 1.6.0，重新設計多執行緒排程機制，解決執行緒過多反而拖慢解碼速度的問題。根據開發團隊以1080p影片進行的測試，使用64個執行緒時，新排程器的解碼速度比舊版快約4成。新版也改變影片區塊資訊的儲存方式，將1080p影片解碼的尖峰記憶體用量降低6%至17%。",
         "source": "iThome"
-      },
-      {
-        "title": "Rust 1.101開放逐一設定函式最佳化策略，兼顧執行速度與程式碼大小",
-        "link": "https://www.ithome.com.tw/news/181676",
-        "pubDate": "2026-12-25  03:12:28",
-        "description": "Rust開發團隊12月24日發布Rust 1.101.0穩定版，開發人員可針對個別函式設定編譯器最佳化策略，選擇優先提升執行速度或縮減程式碼大小，也可單獨降低特定函式的最佳化程度，方便除錯。套件管理工具Cargo則新增清理執行檔中絕對路徑的功能，降低開發環境資訊外洩的風險。\n編譯器採用部分最佳化手法加快程式執行速度時，可能增加程式碼大小，開發人員往往得在兩者之間取捨。Rust 1.101允許開發人員在定義函式時，指定不同於整體程式的最佳化目標。",
-        "source": "iThome"
-      },
-      {
-        "title": "Nvidia App臭蟲導致消費端SSD異常寫入，單次開機應用程式寫入量達157GB",
-        "link": "https://www.ithome.com.tw/news/181675",
-        "pubDate": "2026-12-25  02:12:48",
-        "description": "Nvidia App近日出現一項臭蟲，導致遊戲玩家截圖後，PC重開機時可能反覆重寫同一檔案數萬次，應用程式寫入量達157GB，增加SSD不必要的耗損。",
-        "source": "iThome"
-      },
-      {
-        "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
-        "link": "https://www.ithome.com.tw/news/181660",
-        "pubDate": "2026-12-24 18:51",
-        "description": "資安署與資安院12月24日公布今年實地訪視30家國內企業的成果，發現7成多企業尚未將產品漏洞處理程序文件化，超過半數未建立正式的漏洞揭露流程，另有近4成未明確界定應變小組權責。為協助業者改善這些管理缺口，資安院發布《企業產品資安漏洞管理實務》電子書，彙整PSIRT建置、SBOM管理、供應鏈協作及歐盟CRA通報等實務建議，並設計8個模擬案例，協助企業因應不同情境下的產品漏洞管理挑戰",
-        "source": "iThome資安"
-      },
-      {
-        "title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
-        "link": "https://www.ithome.com.tw/news/181662",
-        "pubDate": "2026-12-24 18:37",
-        "description": "GitHub推送保護新增8類憑證攔截規則，可在程式碼寫入遠端儲存庫前，攔截CI/CD工作管線觸發權杖及雲端服務金鑰，降低憑證外洩導致部署作業遭濫用的風險",
-        "source": "iThome資安"
-      },
-      {
-        "title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
-        "link": "https://www.ithome.com.tw/news/181659",
-        "pubDate": "2026-12-24 17:32",
-        "description": "TWNIC證實，刑事局打詐封鎖AWS CloudFront共用網域，波及合法網路服務，再度凸顯政府運用DNS RPZ進行網路治理的技術把關問題。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "2027年政府共契將鼓勵廠商揭露PSIRT機制，資安署從採購帶動產品資安",
-        "link": "https://www.ithome.com.tw/news/181661",
-        "pubDate": "2026-12-24 17:18",
-        "description": "資安署與資安院今年訪視30家企業，發現73％尚未將漏洞處理程序文件化，58％未建立漏洞揭露流程。面對AI加速漏洞挖掘及攻擊，資安署將先鼓勵共契廠商導入及揭露PSIRT，待制度成熟後再考慮強制要求。",
-        "source": "iThome資安"
       }
     ],
     "cn_tech": [
-      {
-        "title": "【劉永信專欄】巴菲特說「善良會複利」，我收到了什麼樣的人生股息？",
-        "link": "https://techorange.com/2026/12/23/spencerliu-warrenbuffett-finops/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 23 Dec 2026 16:02:41 +0800",
-        "description": "巴菲特今年 12 月 1 日過世，享壽 96 歲，但他在最後人生的短暫時間裡，想留給每個年輕人的話，不是教大家怎麼買股票，而是跟大家說一生受用的智慧。今年 11 月，在他過世前兩週的感恩節訊息裡，再次提到他去年說的：「善良不花錢，卻無價。」然後又說他的名言：「善良也會複利。」 我想我的一生可能可以驗證巴菲特說的，90% 是對的，就是不計回報的付出，確實最終獲益的是自己。在講求效率與回報的商場上，很多人對「善良的複利」半信半疑，因為善良的回報看不見，也不保證會回來。 但回頭看這十年創業路，把學習機",
-        "source": "TechOrange"
-      },
       {
         "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
         "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -187,31 +166,38 @@
         "source": "TechOrange"
       },
       {
-        "title": "AI 駭客攻擊激增，資安公司量能滿載：有企業早已預付費用，仍被拒於門外",
-        "link": "https://techorange.com/2026/12/24/ai-cyberattacks-overwhelm-security-firms/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 08:00:00 +0800",
-        "description": "過去資安專家一再警告，人工智慧（AI）將讓駭客以前所未見的速度與規模掀起攻擊浪潮，如今這個時刻已經到來。AI 攻擊工具大幅加快入侵速度並降低犯罪門檻，全球各地（包括亞太區）的資安事件應變公司正陷入量能吃緊的局面，甚至連一些已支付高額預付費用的企業客戶，也被拒於門外。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 求助電話暴增，有資安業者每天工作 14 至 16 小時 根據《Bloomb",
-        "source": "TechOrange"
-      },
-      {
-        "title": "2027 行銷新挑戰：當 AI 開始替人類購物，品牌為何更需要「真人感」？",
-        "link": "https://techorange.com/2026/12/24/2027-digital-marketing-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 06:00:00 +0800",
-        "description": "過去十多年，數位行銷高度仰賴 Cookie 追蹤、關鍵字投放與轉換數據，企業將廣告預算集中在能夠立即帶來點擊和訂單的成效行銷（Performance Marketing）。 然而，當 AI 搜尋與購物代理逐漸介入消費決策，這套以人類瀏覽行為為基礎的行銷模式正面臨轉變。根據 Google 的研究，品牌行銷與成效行銷維持相對均衡時，廣告投資報酬率最高。原因在於，成效廣告主要接觸已經準備購買的消費者，品牌行銷則能持續影響尚未產生購買需求的潛在客群。 邁入 2027 年，企業必須同時應對兩種截然不同的決",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾！鴻海攜川崎重工在台布局 AI 機器人",
-        "link": "https://techorange.com/2026/12/24/intel-china-ai-chips-foxconn-kawasaki-robotics/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊英特爾傳獲中國逾 200 萬顆 AI 晶片採購承諾，潛在金額上看 220 億美元 《Reuters》12 月 22 日引述知情人士報導，包括字節跳動（ByteDance）、阿里巴巴（Alibaba）及騰訊（Tencent）在內的中國科技業者，已對英特爾（Intel）新款 AI 晶片 Crescent Island 提出逾 200 萬顆採購承諾。消息人士指出，每顆晶片報價約 8,000 至 11,000 美元，低於 NVIDIA RTX PRO ",
-        "source": "TechOrange"
-      },
-      {
         "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
         "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Sat, 26 Dec 2026 06:29:00 +0800",
         "description": "由資訊科技研究與顧問機構 Infotech 發布的《2027 年科技趨勢報告》（Tech Trends 2027），結合專家訪談、企業案例與市場資料，為企業領導者整理出 2027 年的技術演進與行動方針，協助領導人於技術變革、實體應用擴張與地緣政治動盪中，辨識具備實用價值的訊號並建立可控的治理機制。 報告指出，科技廠仍在鼓吹更大的「AI 算力（AI Horsepower）」，但基礎模型正快速商品化，前沿與追趕者的差距日益縮小。2027 年決定企業競爭力的關鍵不再只是算力，而是周邊支援架構、工具鏈",
+        "source": "TechOrange"
+      },
+      {
+        "title": "法國 AI 新創 Mistral 沙盒 11 月遭入侵，12 月下旬通知用戶：原始碼、上傳檔案恐外洩",
+        "link": "https://techorange.com/2026/12/28/mistral-sandbox-breach-exposes-user-files/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 28 Dec 2026 12:47:13 +0800",
+        "description": "法國 AI 新創 Mistral 12 月 27 日表示，公司發生資安事件，部分沙盒環境受到影響，並有憑證遭竊。根據《Reuters》報導，Mistral 指出受影響的沙盒數量有限，事件在數小時內獲得控制。 受影響的沙盒建立於 11 月初，Mistral 則在 12 月 24 日通知部分用戶，原始碼、上傳檔案等資料可能外洩。以下整理這起事件影響了哪些環境、哪些資料有風險，以及 Mistral 的應變措施。 沙盒是什麼？這次影響了哪些環境？ 根據《ActuIA》報導，此次受影響的是 Mistral",
+        "source": "TechOrange"
+      },
+      {
+        "title": "破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防",
+        "link": "https://techorange.com/2026/12/28/google-gemini-cryptanalysis-safeguards/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 28 Dec 2026 12:25:53 +0800",
+        "description": "Google DeepMind 在美國時間 12/27 宣布，將在《生成式 AI 禁止使用政策》中更清楚地禁止用其模型削弱常用加密技術，並已開始在最新的 Gemini 模型部署防護，避免 Gemini 被拿來破解這類技術。距離 Anthropic 在美國時間 12/8 更新使用政策僅 19 天，期間 OpenAI 的新版使用政策在美國時間 12/17 生效，三家前沿 AI 業者都已宣布類似限制。 三家業者都列出不在禁令內的正當用途，例如在軟體中使用加密、把程式改用後量子密碼，但也都承認防護可能擋",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【AI 專案為何做到一半就停擺】員工自建的 AI 工具沒人管，存取控管與稽核紀錄都成缺口",
+        "link": "https://techorange.com/2026/12/28/adopting-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 28 Dec 2026 10:18:53 +0800",
+        "description": "從許多企業導入 AI 的經驗來看，過程與其說是照著策略推進，更像是依序經過幾個階段。企業自動化平台 PROCESIO 創辦人暨執行長 Mihai Dârzan 觀察到，即使產業、組織與預算各不相同，不少企業仍會走過相似的四個階段，而且常在同一關卡住。既然卡關的位置有跡可循，企業就有機會提早規劃。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 從小規模實驗到人人自建 第一階段是小規模實驗",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【如果你不想當 Google 的「產品」】Kagi 推 Kagi Mail 測試版，主打隱私、挑戰 Gmail",
+        "link": "https://techorange.com/2026/12/28/ai-kagi-mail-gmail-alternative/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Mon, 28 Dec 2026 09:29:57 +0800",
+        "description": "軟體公司 Kagi 推出號稱 Gmail 替代方案的全新電子郵件服務 Kagi Mail，每月訂閱費最低 9 美元，主打保障隱私、使用者資料主權、個人化，以及用戶對服務的完整掌控權。",
         "source": "TechOrange"
       },
       {
@@ -225,7 +211,7 @@
         "title": "開發時間從三週到三天，Nike 如何用數位列印加快氣墊鞋的研發速度？",
         "link": "https://techorange.com/2026/12/28/nike-digital-print/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Mon, 28 Dec 2026 06:01:00 +0800",
-        "description": "面對運動服飾市場競爭與運動休閒業務出現營收呈雙位數衰退的挑戰，Nike 正式發表次世代氣墊技術平台 Tuned Air，透過全新的數位製造工藝，徹底改寫近 50 年來氣墊鞋底的設計與生產邏輯。（編按：雖然 Nike 早在 1998 年的 Air Max Plus 就曾採用名為 Tuned Air 的技術，但此次公布的是以數位列印與選擇性貼合重新開發的氣墊製造平台。） 用油墨決定氣墊如何變形，Nike 改寫內部結構設計 Tuned Air 最大的技術突破，在於用「畫」的代替傳統「開模」。Nike ",
+        "description": "面對運動服飾市場競爭與運動休閒業務出現營收呈雙位數衰退的挑戰，Nike 正式發表次世代氣墊技術平台 Tuned Air，透過全新的數位製造工藝，徹底改寫近 50 年來氣墊鞋底的設計與生產邏輯。（編按：雖然 Nike 早在 1998 年的 Air Max Plus 就曾採用名為 Tuned Air 的技術，但此次公布的是以數位列印與選擇性貼合重新開發的氣墊製造平台。） AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（A",
         "source": "TechOrange"
       },
       {
@@ -273,39 +259,11 @@
         "source": "BleepingComputer"
       },
       {
-        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530",
-        "description": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attac",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-        "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-        "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530",
-        "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, wh",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-        "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-        "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530",
-        "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks,",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Singapore healthcare data breach impacts 1.1 million people",
         "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
         "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
         "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-        "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-        "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more th",
-        "source": "TheHackerNews"
       },
       {
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -383,6 +341,34 @@
         "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
         "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
         "source": "BleepingComputer"
+      },
+      {
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "pubDate": "Sat, 26 Dec 2026 03:40:54 +0530",
+        "description": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECH",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530",
+        "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested fi",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "pubDate": "Mon, 28 Dec 2026 10:04:56 +0530",
+        "description": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding an",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "pubDate": "Mon, 28 Dec 2026 09:46:20 +0530",
+        "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out wh",
+        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
