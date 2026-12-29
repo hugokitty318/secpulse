@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-29T17:55:46.173360Z",
+  "ts": "2026-12-29T23:29:35.466420Z",
   "tabs": {
     "cn_sec": [
       {
@@ -131,6 +131,13 @@
     ],
     "cn_tech": [
       {
+        "title": "【科技早餐】台達電泰國擴產約 132 億元！台灣矽光子產業拚 2031 年全球市占五成",
+        "link": "https://techorange.com/2026/12/30/delta-thailand-ai-expansion/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊台達電泰國擴產約 132 億元，泰國成集團研發與營運重鎮 泰國投資促進委員會（BOI）12 月 28 日核准台達電（Delta Electronics）旗下泰達電約 136 億泰銖（約新台幣 132 億元）的擴產計畫，將擴大 AI 伺服器與資料中心所需的電路板、電路板組裝件及電力系統設備產能，預計 2027 年 10 月投產。泰國官方估計，計畫將創造逾 2,400 個工作機會，每年在地採購逾 75 億泰銖、出口額逾 700 億泰銖。《經濟日報》",
+        "source": "TechOrange"
+      },
+      {
         "title": "AI Demo 越來越容易做，台灣新創靠什麼贏？從 BRICKS 與 Vernus AI 看下一個護城河",
         "link": "https://techorange.com/2026/12/29/ai-startup-project-hatcher-x-sparklabs-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
         "pubDate": "Tue, 29 Dec 2026 16:32:25 +0800",
@@ -227,13 +234,6 @@
         "pubDate": "Mon, 28 Dec 2026 12:47:13 +0800",
         "description": "法國 AI 新創 Mistral 12 月 27 日表示，公司發生資安事件，部分沙盒環境受到影響，並有憑證遭竊。根據《Reuters》報導，Mistral 指出受影響的沙盒數量有限，事件在數小時內獲得控制。 受影響的沙盒建立於 11 月初，Mistral 則在 12 月 24 日通知部分用戶，原始碼、上傳檔案等資料可能外洩。以下整理這起事件影響了哪些環境、哪些資料有風險，以及 Mistral 的應變措施。 沙盒是什麼？這次影響了哪些環境？ 根據《ActuIA》報導，此次受影響的是 Mistral",
         "source": "TechOrange"
-      },
-      {
-        "title": "破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防",
-        "link": "https://techorange.com/2026/12/28/google-gemini-cryptanalysis-safeguards/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 12:25:53 +0800",
-        "description": "Google DeepMind 在美國時間 12/27 宣布，將在《生成式 AI 禁止使用政策》中更清楚地禁止用其模型削弱常用加密技術，並已開始在最新的 Gemini 模型部署防護，避免 Gemini 被拿來破解這類技術。距離 Anthropic 在美國時間 12/8 更新使用政策僅 19 天，期間 OpenAI 的新版使用政策在美國時間 12/17 生效，三家前沿 AI 業者都已宣布類似限制。 三家業者都列出不在禁令內的正當用途，例如在軟體中使用加密、把程式改用後量子密碼，但也都承認防護可能擋",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
@@ -285,6 +285,20 @@
         "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
         "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "pubDate": "Tue, 29 Dec 2026 15:36:45 -0500",
+        "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "pubDate": "Tue, 29 Dec 2026 14:17:32 -0500",
+        "description": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -362,23 +376,30 @@
         "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530",
         "description": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "Red Hat takes Ansible Galaxy offline following security breach",
-        "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-        "pubDate": "Tue, 29 Dec 2026 07:28:42 -0500",
-        "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Microsoft Defender fails to block malicious sites on iPhones",
-        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-        "pubDate": "Tue, 29 Dec 2026 05:56:50 -0500",
-        "description": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000",
+        "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
+        "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+        "pubDate": "Tue, 29 Dec 2026 19:44:30 +0000",
+        "description": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips ma",
+        "source": "TechCrunch"
+      },
       {
         "title": "Why nuclear startups are supersizing their small modular reactors",
         "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
@@ -412,13 +433,6 @@
         "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
         "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
         "description": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
-        "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
         "source": "TechCrunch"
       },
       {
@@ -471,18 +485,11 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-        "pubDate": "Mon, 28 Dec 2026 15:00:00 +0000",
-        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Energy storage had a big 2026. Its future looks even brighter.",
-        "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-        "pubDate": "Mon, 28 Dec 2026 14:04:00 +0000",
-        "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
-        "source": "TechCrunch"
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "pubDate": "2026-12-29T17:44:41-05:00",
+        "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a rec",
+        "source": "TheVerge"
       },
       {
         "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
@@ -510,13 +517,6 @@
         "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
         "pubDate": "2026-12-29T09:00:00-05:00",
         "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls wi",
-        "source": "TheVerge"
-      },
-      {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-        "pubDate": "2026-12-29T08:57:14-05:00",
-        "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (i",
         "source": "TheVerge"
       }
     ],
