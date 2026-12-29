@@ -1,12 +1,33 @@
 {
-  "ts": "2026-12-29T09:59:13.952524Z",
+  "ts": "2026-12-29T17:55:46.173360Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+        "link": "https://www.ithome.com.tw/news/181788",
+        "pubDate": "2026-12-29 19:43",
+        "description": "數發部研判駭客利用AI工具繞過MyData身分驗證機制，透過API以少量、多次的方式取得戶籍及國民身分證相關資料，近46萬戶資料疑遭外洩。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+        "link": "https://www.ithome.com.tw/news/181785",
+        "pubDate": "2026-12-29 19:18",
+        "description": "美國懷俄明州12月接連發生4起資安事件，部分民眾與州政府員工個資遭竊，州長宣布進入緊急狀態，動員國民兵協助應變，州政府正重建受影響的網站及應用程式",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+        "link": "https://www.ithome.com.tw/news/181782",
+        "pubDate": "2026-12-29 19:03",
+        "description": "Mistral Vibe部分雲端沙箱遭入侵，攻擊者可能取得GitHub原始碼及使用者工作紀錄，受影響的使用者應撤銷並更換可能曾存放於沙箱的存取憑證",
+        "source": "iThome資安"
+      },
       {
         "title": "八大公股銀行強化交易安全，一銀、彰銀導入「搖手機」確認實體操作，防範遠端操控手機盜轉",
         "link": "https://www.ithome.com.tw/news/181761",
         "pubDate": "2026-12-29 17:49",
-        "description": "為降低惡意程式遠端操控手機進行金融交易的風險，國內多家公股銀行除了強化行動裝置安全偵測及生物辨識機制，第一銀行及彰化銀行也開始將搖動手機等實體操作驗證納入既有交易驗證流程，前者更將這項機制擴及電腦版網路銀行的指定交易及線上啟用非約定轉帳服務等情境",
+        "description": "為降低惡意程式遠端操控手機造成的盜轉風險，國內多家公股銀行陸續強化行動裝置安全偵測及交易驗證機制。考量部分手機無法使用符合金融交易安全要求的生物辨識功能，第一銀行及彰化銀行已將手機搖動驗證納入既有安控流程，增加實體操作確認環節，前者更將這項機制擴及電腦版網路銀行的指定交易及線上啟用非約定轉帳服務等情境",
         "source": "iThome資安"
       },
       {
@@ -31,10 +52,10 @@
         "source": "iThome資安"
       },
       {
-        "title": "iOS漏洞利用工具鏈入侵全球新聞網站，9家媒體遭植入惡意程式碼",
+        "title": "iOS漏洞利用工具鏈入侵全球多個新聞網站，9家媒體遭植入惡意程式碼",
         "link": "https://www.ithome.com.tw/news/181765",
         "pubDate": "2026-12-29 15:10",
-        "description": "資安公司iVerify發現，有人從11月底開始將DarkSword與Coruna兩套iOS漏洞利用工具包植入全球新聞網站，波及至少6個國家的9家媒體。攻擊者利用第三方CDN及網站JavaScript注入惡意程式碼，竊取iPhone使用者的訊息、密碼及加密貨幣錢包資料",
+        "description": "資安公司iVerify發現，有人從11月底開始將DarkSword與Coruna兩套iOS漏洞利用工具包植入全球多個新聞網站，波及至少6個國家的9家媒體。攻擊者利用第三方CDN及網站JavaScript注入惡意程式碼，竊取iPhone使用者的訊息、密碼及加密貨幣錢包資料",
         "source": "iThome資安"
       },
       {
@@ -85,41 +106,6 @@
         "pubDate": "2026-12-29 12:25",
         "description": "資安公司Hive Pro揭露攻擊者利用CVE-2026-123903漏洞繞過vCenter單一登入驗證，建立持續性的管理者帳號，並竊取SSO目錄、SAML簽章私鑰及Kerberos主金鑰，攻擊發生時距Broadcom公布漏洞僅5天",
         "source": "iThome資安"
-      },
-      {
-        "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
-        "link": "https://www.ithome.com.tw/news/181747",
-        "pubDate": "2026-12-29 12:15",
-        "description": "韓國雲端服務業者Naver Cloud的代管Kubernetes服務遭到網路攻擊，波及約200家公部門客戶，部分管理員的電子郵件地址及電話號碼外洩",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國CISA警告SonicWall SMA 1000等3個系統的漏洞遭積極利用",
-        "link": "https://www.ithome.com.tw/news/181746",
-        "pubDate": "2026-12-29 12:11",
-        "description": "美國網路安全與基礎設施安全局（CISA）於12月28日，將3個漏洞新增至已知遭利用漏洞名單（KEV），分別影響SonicWall SMA 1000、Six Apart Movable Type，以及Rocket Software的終端模擬器。其中SonicWall漏洞可繞過身分驗證，攻擊者可能進一步取得設備作業系統控制權",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Proxmox VE修補主控臺重大漏洞，若未更新可能導致容器使用者取得底層主機root權限",
-        "link": "https://www.ithome.com.tw/news/181745",
-        "pubDate": "2026-12-29 11:56",
-        "description": "Proxmox修補VNC與SPICE虛擬主控臺的5個漏洞，其中最嚴重的CVE-2026-157312可能導致具備容器主控臺權限的攻擊者，觸發整數溢位問題在底層主機以root權限執行命令",
-        "source": "iThome資安"
-      },
-      {
-        "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
-        "link": "https://www.ithome.com.tw/news/181760",
-        "pubDate": "2026-12-29  12:12:33",
-        "description": "OpenAI本週（12/29）公布Codex Cloud新功能，讓付費版用戶可以用ChatGPT在iPhone上直接開發iOS App並預覽成果，不需Xcode。不過若想建置、簽署及安裝原生App，暫時還是必須透過Mac電腦的Xcode。",
-        "source": "iThome"
-      },
-      {
-        "title": "美國防部將長鑫儲存移出中國軍事企業名單，聯邦採購限制不受影響",
-        "link": "https://www.ithome.com.tw/news/181741",
-        "pubDate": "2026-12-29  12:12:12",
-        "description": "美國國防部12月28日公開除名公告，決定將中國動態隨機存取記憶體（DRAM）大廠長鑫儲存（CXMT）移出中國軍事企業名單，並保留日後重新列入的權利。美國另有法律限制聯邦政府採購含有長鑫儲存晶片的產品，禁令不受此次除名影響，將於2027年12月23日生效。\n長鑫儲存是中國營收最高的DRAM製造商，也是中國發展自主AI晶片供應鏈的主要業者之一，逐漸在全球記憶體市場與三星電子、SK海力士及美光競爭。",
-        "source": "iThome"
       },
       {
         "title": "贊助商從5家減至3家，Linux系統手冊維護者再度停工",
@@ -252,6 +238,55 @@
     ],
     "en_sec": [
       {
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "pubDate": "Tue, 29 Dec 2026 21:41:48 +0530",
+        "description": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "pubDate": "Tue, 29 Dec 2026 21:41:45 +0530",
+        "description": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530",
+        "description": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights ",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530",
+        "description": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and trac",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+        "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+        "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530",
+        "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "A Defensive Framework to Mitigate Agentic Attacks",
+        "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+        "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530",
+        "description": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and ni",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
         "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
         "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530",
@@ -259,11 +294,32 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "pubDate": "Tue, 29 Dec 2026 11:32:43 -0500",
+        "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "pubDate": "Tue, 29 Dec 2026 10:00:16 -0500",
+        "description": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
         "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
         "pubDate": "Tue, 29 Dec 2026 09:48:04 +0530",
         "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500",
+        "description": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
@@ -308,131 +364,61 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-        "pubDate": "Tue, 29 Dec 2026 04:16:32 -0500",
-        "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "pubDate": "Tue, 29 Dec 2026 07:28:42 -0500",
+        "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
         "source": "BleepingComputer"
       },
       {
-        "title": "Citrix discloses breach, urges customers to rotate credentials",
-        "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-        "pubDate": "Tue, 29 Dec 2026 03:14:58 -0500",
-        "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "pubDate": "Tue, 29 Dec 2026 05:56:50 -0500",
+        "description": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "Vodafone data breach exposes banking details of some UK customers",
-        "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-        "pubDate": "Sun, 27 Dec 2026 11:40:59 -0500",
-        "description": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Rogers warns of data breach impacting internet and TV customers",
-        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-        "pubDate": "Sun, 27 Dec 2026 10:37:46 -0500",
-        "description": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-        "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500",
-        "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-        "pubDate": "Sat, 26 Dec 2026 10:32:34 -0500",
-        "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-        "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-        "pubDate": "Sat, 26 Dec 2026 09:31:40 -0500",
-        "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-        "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-        "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530",
-        "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a b",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-        "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-        "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530",
-        "description": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involv",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-        "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-        "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530",
-        "description": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, inv",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-        "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-        "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530",
-        "description": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is sp",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-        "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-        "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530",
-        "description": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo th",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
+      {
+        "title": "Why nuclear startups are supersizing their small modular reactors",
+        "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "pubDate": "Tue, 29 Dec 2026 16:17:00 +0000",
+        "description": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+        "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+        "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
+        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+        "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+        "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+        "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
+        "description": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+        "source": "TechCrunch"
+      },
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
         "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
         "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Tired of doomscrolling? Try these apps instead",
-        "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-        "pubDate": "Sun, 27 Dec 2026 22:00:00 +0000",
-        "description": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Elizabeth Holmes has a new legal team",
-        "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-        "pubDate": "Sun, 27 Dec 2026 20:46:37 +0000",
-        "description": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
-        "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-        "pubDate": "Sun, 27 Dec 2026 17:18:49 +0000",
-        "description": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "pubDate": "Sun, 27 Dec 2026 17:00:00 +0000",
-        "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
         "source": "TechCrunch"
       },
       {
@@ -499,38 +485,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-        "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-        "pubDate": "2026-12-28T12:16:06-05:00",
-        "description": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Se",
+        "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+        "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+        "pubDate": "2026-12-29T11:30:00-05:00",
+        "description": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 of",
         "source": "TheVerge"
       },
       {
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-        "pubDate": "2026-12-28T10:46:39-05:00",
-        "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had",
+        "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+        "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "pubDate": "2026-12-29T11:04:50-05:00",
+        "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video inclu",
         "source": "TheVerge"
       },
       {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "pubDate": "2026-12-28T10:13:10-05:00",
-        "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"m",
+        "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+        "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "pubDate": "2026-12-29T09:00:00-05:00",
+        "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released on",
         "source": "TheVerge"
       },
       {
-        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-        "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-        "pubDate": "2026-12-28T09:00:00-05:00",
-        "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a s",
+        "title": "A new app tries to redefine your relationship with phone calls",
+        "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+        "pubDate": "2026-12-29T09:00:00-05:00",
+        "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls wi",
         "source": "TheVerge"
       },
       {
-        "title": "I’m ready to hand my inbox over to AI",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-        "pubDate": "2026-12-28T08:00:00-05:00",
-        "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effo",
+        "title": "PlayStation has been training AI on your personal data for months",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "pubDate": "2026-12-29T08:57:14-05:00",
+        "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (i",
         "source": "TheVerge"
       }
     ],
