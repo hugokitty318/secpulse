@@ -1,7 +1,56 @@
 {
-  "ts": "2026-12-28T18:56:24.585059Z",
+  "ts": "2026-12-29T02:21:15.538416Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "資安院示警Nusoft新軟系統23款防火牆存在XSS漏洞，國內逾2,000臺該廠牌設備暴露於網際網路",
+        "link": "https://www.ithome.com.tw/news/181736",
+        "pubDate": "2026-12-29 10:16",
+        "description": "國家資通安全研究院發現，國內網路資安設備業者新軟系統旗下4個系列共23款防火牆存在Reflected XSS漏洞，攻擊者可藉此發動網路釣魚攻擊，嚴重時甚至可能完全掌控設備。資安院進一步示警，國內有逾2,000臺該廠牌設備暴露於網際網路，已向關鍵基礎領域主管機關分享漏洞情資，並呼籲企業儘速盤點及修補",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Claude Desktop被爆內藏裝置掃描模組，Anthropic緊急撤銷",
+        "link": "https://www.ithome.com.tw/news/181737",
+        "pubDate": "2026-12-29 10:14",
+        "description": "Claude Desktop被爆內藏裝置掃描模組，可由Anthropic遠端控制，蒐集使用者電腦的上百項系統資訊，引發隱私爭議。Anthropic證實這是一項防範帳號濫用的測試，並迅速撤銷該機制",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Google加速Android後量子密碼學轉型，從晶片安全開機延伸至應用程式簽署",
+        "link": "https://www.ithome.com.tw/news/181683",
+        "pubDate": "2026-12-29 08:00",
+        "description": "Google從硬體層級著手推動Android後量子密碼學（PQC）轉型，除了Pixel 11已支援後量子安全開機機制，Android 17也導入抗量子密碼演算法，讓開發者能在維持舊版Android裝置相容性的情況下，逐步採用混合式應用程式簽署機制",
+        "source": "iThome資安"
+      },
+      {
+        "title": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+        "link": "https://www.ithome.com.tw/news/181650",
+        "pubDate": "2026-12-29 08:00",
+        "description": "a16z預測，2027年資安人員將運用欺敵技術，提高駭客利用AI代理發動網路攻擊的成本。企業也將更加重視外部AI代理的操作權限管理，而密碼學系統的設計將更著重於演算法的替換能力。AI除了能協助開發人員修補漏洞，未來還能用於重新設計存在安全缺陷的軟體，並促使形式驗證技術更廣泛應用於軟體開發",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+        "link": "https://www.ithome.com.tw/news/181694",
+        "pubDate": "2026-12-29 08:00",
+        "description": "Linux排程工具anacron早在2025年12月就遭植入後門，受影響套件已透過Debian軟體供應鏈擴散至Ubuntu 26.10及Kali Linux等Linux發行版本，攻擊者可在特定條件下藉此取得root權限。其中，Ubuntu 26.10 Desktop預設安裝受影響套件，企業除了須確認套件版本並安裝修補更新，也應視系統曝險情形調查是否曾遭入侵",
+        "source": "iThome資安"
+      },
+      {
+        "title": "雲端學習管理平臺Blackboard LMS遭未經授權存取，全球服務中斷約40小時",
+        "link": "https://www.ithome.com.tw/news/181733",
+        "pubDate": "2026-12-28 20:30",
+        "description": "單一登入設定問題導致雲端學習管理平臺Blackboard LMS遭未經授權存取，全球停機約40小時，少數機構的資料可能受影響，部分未直接受波及的客戶也須修改設定才能恢復使用",
+        "source": "iThome資安"
+      },
+      {
+        "title": "GitHub推送保護新增3類Anthropic OAuth憑證攔截，防範AI服務授權權杖外洩",
+        "link": "https://www.ithome.com.tw/news/181725",
+        "pubDate": "2026-12-28 20:20",
+        "description": "GitHub將3類Anthropic OAuth憑證新增至推送保護預設攔截範圍，啟用推送保護後可防範攻擊者利用外洩的更新權杖取得新的存取權杖，持續濫用AI服務",
+        "source": "iThome資安"
+      },
       {
         "title": "臺灣好市多870筆會員資料遭未經授權存取，其中511筆涉及身分證字號",
         "link": "https://www.ithome.com.tw/news/181727",
@@ -59,55 +108,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
-        "link": "https://www.ithome.com.tw/news/181708",
-        "pubDate": "2026-12-28 14:53",
-        "description": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI工具ARTEX。院方於12月20日晚間關閉部分IT系統，以降低患者及組織風險，導致電子病歷Epic等服務受到影響。雖然院方目前已初步控制事件，但27日仍在進行Epic系統的復原作業",
-        "source": "iThome資安"
-      },
-      {
-        "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
-        "link": "https://www.ithome.com.tw/news/181707",
-        "pubDate": "2026-12-28 14:52",
-        "description": "資安廠商SOCRadar分析攻擊者暴露在網際網路上的5臺伺服器，發現駭客利用開源AI攻擊框架ARTEX，透過AI代理攻擊或探測51個美國政府組織，並入侵多家國防供應商，其中部分AI代理還冒用美國空軍上校身分，在國防部平臺註冊帳號並取得存取權杖",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
-        "link": "https://www.ithome.com.tw/news/181706",
-        "pubDate": "2026-12-28 14:47",
-        "description": "Trellix揭露端點安全產品HX管理設備遭零時差漏洞攻擊，在接獲少數客戶通報後已修補3項重大漏洞，其中CVE-2026-13403的CVSS評分高達10分。原廠未說明哪些漏洞遭利用，但荷蘭NCSC指出這些漏洞已遭利用，歐盟也已全數列入KEV清單。不過，截至12月28日，美國CISA尚未將這些漏洞納入其KEV清單",
-        "source": "iThome資安"
-      },
-      {
-        "title": "ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
-        "link": "https://www.ithome.com.tw/news/181703",
-        "pubDate": "2026-12-28 13:04",
-        "description": "資安業者SOCRadar發現，駭客利用開源AI攻擊框架ARTEX，鎖定51個美國政府組織及多家國防供應商",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Eclipse Adoptium自動化帳號遭濫用，CI/CD憑證外洩、Temurin下載連結遭竄改",
-        "link": "https://www.ithome.com.tw/news/181700",
-        "pubDate": "2026-12-28 12:39",
-        "description": "Eclipse基金會旗下Eclipse Adoptium發生資安事故，軟體供應鏈資安業者SafeDep率先揭露該專案的GitHub自動化帳號出現異常活動，調查發現，多項CI/CD憑證外洩，攻擊者甚至利用取得的簽署金鑰，竄改Eclipse Temurin的下載資訊並重新簽署。Eclipse Adoptium團隊於12月24日證實事故發生，並預防性暫停API服務",
-        "source": "iThome資安"
-      },
-      {
-        "title": "印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress網站，企圖植入Webshell",
-        "link": "https://www.ithome.com.tw/news/181702",
-        "pubDate": "2026-12-28 12:36",
-        "description": "有人利用其中一所印尼大學的OPNsense防火牆，並鎖定多款檔案上傳WordPress外掛的漏洞，嘗試植入Webshell。攻擊工具包含1,103個檔案，涉及14個2026年公布的漏洞，揭露此事的威脅情報公司Censys確認，已有部分網站遭植入後門",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Forescout揭露476個釣魚主機名稱，仿冒Apple、Walmart網站試圖竊取禮物卡資訊",
-        "link": "https://www.ithome.com.tw/news/181699",
-        "pubDate": "2026-12-28 12:16",
-        "description": "研究人員發現攻擊者利用Cloudflare Pages架設大量仿冒身分驗證、PayPal及Walmart服務的網站，並在Vercel發現Apple禮物卡餘額查詢頁面，試圖誘騙消費者輸入卡號及PIN碼",
-        "source": "iThome資安"
-      },
-      {
         "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿",
         "link": "https://www.ithome.com.tw/news/181732",
         "pubDate": "2026-12-28  06:12:18",
@@ -127,42 +127,49 @@
         "pubDate": "2026-12-28  05:12:53",
         "description": "環境部今天（12/28）呼應聯合國氣候變遷大會（COP31）「從承諾到行動」精神，正式發布《企業使用永續獎項與永續標章反漂綠指引》，明確列出「8項反漂綠原則」、「8類漂綠行為例示」、「4項公開資訊揭露」及「10項使用前自我檢核表」，要求企業無論在產品包裝、官網電商、社群行銷或年報簡報中引用獎項標章，皆須確保資訊真實、範圍相稱並妥善保存佐證資料。",
         "source": "iThome"
-      },
-      {
-        "title": "紐約州簽署資料中心監管新法，要求大型資料中心2040年再生能源使用率達70％",
-        "link": "https://www.ithome.com.tw/news/181718",
-        "pubDate": "2026-12-28  04:12:12",
-        "description": "美國紐約州州長Kathy Hochul上周簽署《負責任資料中心發展法》（Responsible Data Center Development Act），除了延長大型資料中心的暫停開發措施至2027年底，州政府與州議會也達成協議，將要求用電容量達20MW以上的資料中心於2040年至少有70％的能源來自再生能源，並制定資料中心能源效率標準，以及建立專屬的電力服務類別，避免資料中心擴張所增加的電力成本轉嫁給一般民眾。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
       {
-        "title": "OpenAI、Meta 語音 AI 模型都把複雜推理交給後端，企業導入語音代理前可以怎麼準備？Gartner 提 3 步驟",
-        "link": "https://techorange.com/2026/12/24/gartner-speech-reasoning-voice-agents/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 17:22:29 +0800",
-        "description": "美國時間 12/17、12/18，Meta 與 OpenAI 接連透過 API 開放新的語音模型。Meta 的 Muse Realtime Voice 與 OpenAI 的 GPT-Live-1.2，都讓語音模型負責和使用者對話，需要深入推理時再交給後端模型。《CNBC》指出，OpenAI、Anthropic 與 Meta 近幾週都推出能用說話完成任務的產品或功能，顯示各家都想在新興的語音 AI 市場分一杯羹。 Gartner 指出，在許多企業中，語音是互動量最大的溝通方式，自動化程度卻一直居於",
+        "title": "【醫療業是連網設施資安先行者】從採購合約到網路分段，醫院的經驗值得其他產業借鏡",
+        "link": "https://techorange.com/2026/12/29/healthcare-cyber-physical-security/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 09:08:11 +0800",
+        "description": "2024 年 6 月，倫敦病理實驗室 Synnovis 遭到勒索軟體攻擊，這家實驗室替倫敦東南部多家英國國民保健署（NHS）醫療機構處理血液檢驗。驗血用的關鍵系統一停，醫院就沒辦法正常完成檢驗，結果造成許多門診和手術只能延後；已經採集的檢體放太久，失去了檢驗價值，只能丟掉，病人還得回來重新抽血。NHS 當時坦言影響會延續好幾個月。 倫敦那次受衝擊的還是醫院內的檢驗系統，但到了今年，攻擊的影響延伸到了醫院建築本身。加拿大位於溫尼伯的 Health Sciences Centre 遭到攻擊，大樓管理",
         "source": "TechOrange"
       },
       {
-        "title": "麥肯錫 token 支出增至約 6 倍，仍不設硬性上限：靠自動路由、用量儀表板控 AI 成本",
-        "link": "https://techorange.com/2026/12/24/mckinsey-ai-usage-surges-30x/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 17:19:34 +0800",
-        "description": "企業持續導入 AI，帳單飆升與推動創新的兩難浮上檯面。《金融時報》（Financial Times）引述知情人士報導，頂尖顧問公司麥肯錫（McKinsey & Company）今年 1 月至 9 月間，token 用量增至 30 倍、支出增至約 6 倍。本文依此推算，每 token 平均支出約降至原本的五分之一。不過，麥肯錫並未一刀切設下「硬性上限」，而是透過技術架構與行為介入控制成本。 Uber 與 Walmart 已限制員工使用部分 AI 工具，Amazon 也取消了鼓勵消耗 token 的",
+        "title": "【讓網站像實體店一樣招呼客人】Netomi 推 ADX Studio，主打打造 AI 自適應互動網站",
+        "link": "https://techorange.com/2026/12/29/netomi-adx-studio-ai-personalize-website/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 09:05:48 +0800",
+        "description": "Netomi 推出 ADX Studio，運用 OpenAI 與 Anthropic 先進 AI 模型，解析消費者瀏覽行為，即時調整品牌網站或應用程式佈局，協助企業打造出「AI 自適應互動網站」。",
         "source": "TechOrange"
       },
       {
-        "title": "Cloudflare 應變求助電話增 3,000%，攻擊者盯上測試環境：只封鎖 IP 為何不夠？",
-        "link": "https://techorange.com/2026/12/24/cloudflare-ai-attack-response-surge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Thu, 24 Dec 2026 12:32:05 +0800",
-        "description": "網路基礎設施供應商 Cloudflare 美國時間 12/22 在官方部落格表示，旗下事件應變團隊 REACT 自 12/1 以來，接到的事件應變求助電話增加 3,000%。REACT 於 2025 年 10 月成立，協助企業處理攻擊與資料外洩。3,000% 僅代表求助電話的增幅，而非攻擊次數；Cloudflare 沒有公布基數與統計截止日，《TechCrunch》詢問更詳細的數據，也未獲即時回覆。 Cloudflare 指出，到 12 月初，已有多個威脅行為者利用代理式攻擊框架（agentic",
+        "title": "專訪簡立峰：不必事事問大模型，只做選擇題的「決策模型」更快也更便宜",
+        "link": "https://techorange.com/2026/12/29/lee-feng-chien-2027-frontier-decision-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 08:10:00 +0800",
+        "description": "專訪：戴季全撰稿：張哲瑋 在上一集《全新一週》，前 Google 台灣董事總經理、Appier 獨立董事簡立峰談到 2027 年 AI 模型可能出現的淘汰賽，以及矽谷吹起的「軟體定義硬體」。這一集，他從自己的前東家說起：Google 從 9 月底到 11 月接連推出 Gemini 4 Argon、Carbon、Hydrogen、Neon 等模型，簡立峰認為這些模型在基準測試（Benchmark）的表現可能比 Claude、ChatGPT 系列還好，「但是一般人都無感」。原因在於模型已經商品化（c",
         "source": "TechOrange"
       },
       {
-        "title": "【2027 科技趨勢】2030 年「主權 AI」商機上看 6,000 億美元，企業需建構多模型治理防線",
-        "link": "https://techorange.com/2026/12/26/tech-trends-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Sat, 26 Dec 2026 06:29:00 +0800",
-        "description": "由資訊科技研究與顧問機構 Infotech 發布的《2027 年科技趨勢報告》（Tech Trends 2027），結合專家訪談、企業案例與市場資料，為企業領導者整理出 2027 年的技術演進與行動方針，協助領導人於技術變革、實體應用擴張與地緣政治動盪中，辨識具備實用價值的訊號並建立可控的治理機制。 報告指出，科技廠仍在鼓吹更大的「AI 算力（AI Horsepower）」，但基礎模型正快速商品化，前沿與追趕者的差距日益縮小。2027 年決定企業競爭力的關鍵不再只是算力，而是周邊支援架構、工具鏈",
+        "title": "中國電池出口退稅元旦歸零，2027 年續推太陽能、鋰電池產能調控，細節未公布",
+        "link": "https://techorange.com/2026/12/29/china-ends-battery-export-tax-rebates/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 08:00:00 +0800",
+        "description": "2027 年 1 月 1 日起，中國將不再向電池出口企業退還增值稅。除了稅制調整，中國也計劃在 2027 年調控太陽能與鋰電池產能，但中國工業和信息化部（以下稱工信部）尚未說明要怎麼做。《The Next Web》（TNW）指出，工信部的聲明沒有提出目標、配額或期限，也沒有點名任何企業。 工信部 12 月 26 日公布 2027 年十大重點任務，第九項提到「綜合整治無序非理性競爭，做好光伏、鋰電池等的產能調控」，其中「光伏」即太陽能光電。 中國在這兩條供應鏈的占比很高。國際能源總署（IEA）數據",
+        "source": "TechOrange"
+      },
+      {
+        "title": "迪士尼用自家 IP 訓練專屬 AI！讓樂園創意設計從數月縮至數天",
+        "link": "https://techorange.com/2026/12/29/disney-adobe-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 06:00:00 +0800",
+        "description": "迪士尼今年 11 月宣布與 Adobe 擴大合作，簽署多年合作協議，計畫運用 Adobe Firefly Foundry 為這家娛樂與媒體集團打造專屬且私有的生成式 AI 模型，讓設計團隊能更快速產出符合品牌視覺風格的概念圖像，縮短前期創意發想與視覺化迭代所需的時間。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（AEO）的 關鍵趨勢。 根據雙方公布的合作內容，這項合作將優先應用於迪士尼 Experiences 事",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【科技早餐】SK 海力士提前量產 HBM4E！2028 年客製化 AI 晶片 HBM 需求估達 2024 年的 35 倍",
+        "link": "https://techorange.com/2026/12/29/tech-breakfast-20261229-sk-hynix-hbm4e-mass-production/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Tue, 29 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊SK 海力士提前量產 HBM4E！傳深化台灣 AI 供應鏈研發布局 南韓記憶體大廠 SK 海力士（SK hynix）12 月 27 日宣布，提前量產 8 層堆疊、容量 32GB 的新一代高頻寬記憶體 HBM4E，單一接腳傳輸速度超過 16Gbps，能源效率較 HBM4 提升逾 20%，並提供產品供多家全球客戶驗證。研調機構 Counterpoint Research 預估，2028 年全球客製化 AI 伺服器晶片（ASIC）所需的 HBM 總容",
         "source": "TechOrange"
       },
       {
@@ -227,20 +234,6 @@
         "pubDate": "Mon, 28 Dec 2026 06:01:00 +0800",
         "description": "面對運動服飾市場競爭與運動休閒業務出現營收呈雙位數衰退的挑戰，Nike 正式發表次世代氣墊技術平台 Tuned Air，透過全新的數位製造工藝，徹底改寫近 50 年來氣墊鞋底的設計與生產邏輯。（編按：雖然 Nike 早在 1998 年的 Air Max Plus 就曾採用名為 Tuned Air 的技術，但此次公布的是以數位列印與選擇性貼合重新開發的氣墊製造平台。） AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（A",
         "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！荷蘭成全球首個禁售 Meta 智慧眼鏡國家",
-        "link": "https://techorange.com/2026/12/28/spacex-nvidia-chip-purchases-meta-smart-glasses-ban/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！軟銀 AI 基建面臨籌資考驗 《Bloomberg》12 月 25 日引述知情人士報導，日本軟銀集團傳出暫緩旗下資料中心業者 SB Energy 的上市計畫，為孫正義在美國俄亥俄州、規模高達 5,000 億美元的資料中心計畫增添變數。儘管 OpenAI 已簽署總值 4,300 億美元、為期 20 年的租賃合約，NVIDIA 提供最高 1,050 億美元的信用擔保，仍取決於 SB En",
-        "source": "TechOrange"
-      },
-      {
-        "title": "完成率 98% 還不能上線？人形機器人 Atlas 速度僅車廠最低需求一半，平均每 20 分鐘仍需人員介入",
-        "link": "https://techorange.com/2026/12/25/atlas-robot-too-slow-for-car-plants/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Fri, 25 Dec 2026 08:00:00 +0800",
-        "description": "波士頓動力（Boston Dynamics）的人形機器人 Atlas，近期前往現代汽車集團位於美國喬治亞州的 Metaplant 廠區（HMGMA），在模擬真實工廠條件的測試環境中進行了為期一週的概念驗證。綜合《The Robot Report》報導與波士頓動力官方部落格說明，Atlas 在這場測試中負責汽車零件排序，也就是把供應商送來的零件，依組裝線上的車輛順序，重新放到排序台車上。在人員介入協助下，端到端完成率達 98%。 不過，Atlas 離正式上線仍有明顯差距：作業速度僅為汽車廠最低需求",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
@@ -249,27 +242,6 @@
         "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
         "pubDate": "Thu, 24 Dec 2026 15:35:45 -0500",
         "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500",
-        "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-        "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500",
-        "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500",
-        "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
         "source": "BleepingComputer"
       },
       {
@@ -364,6 +336,27 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "pubDate": "Mon, 28 Dec 2026 17:51:08 -0500",
+        "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "pubDate": "Mon, 28 Dec 2026 16:37:41 -0500",
+        "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500",
+        "description": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
         "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
         "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530",
@@ -418,7 +411,7 @@
         "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
         "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
         "pubDate": "Sun, 27 Dec 2026 17:18:49 +0000",
-        "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "description": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
         "source": "TechCrunch"
       },
       {
@@ -429,45 +422,45 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-        "pubDate": "Sun, 27 Dec 2026 16:00:00 +0000",
-        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
+        "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
         "source": "TechCrunch"
       },
       {
-        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-        "pubDate": "Sun, 27 Dec 2026 15:00:00 +0000",
-        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "title": "Can a word-guessing game keep AI under control?",
+        "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000",
+        "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
         "source": "TechCrunch"
       },
       {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
-        "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "pubDate": "Mon, 28 Dec 2026 21:24:37 +0000",
+        "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back ",
         "source": "TechCrunch"
       },
       {
-        "title": "It’s a tough time for influencers",
-        "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-        "pubDate": "Sat, 26 Dec 2026 20:56:38 +0000",
-        "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
+        "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
         "source": "TechCrunch"
       },
       {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "pubDate": "Sat, 26 Dec 2026 18:25:12 +0000",
-        "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "pubDate": "Mon, 28 Dec 2026 19:41:10 +0000",
+        "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
         "source": "TechCrunch"
       },
       {
-        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-        "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
-        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "pubDate": "Mon, 28 Dec 2026 19:08:14 +0000",
+        "description": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the ",
         "source": "TechCrunch"
       },
       {
