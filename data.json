@@ -1,7 +1,63 @@
 {
-  "ts": "2026-12-29T23:29:35.466420Z",
+  "ts": "2026-12-30T03:43:22.293408Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+        "link": "https://www.ithome.com.tw/news/181796",
+        "pubDate": "2026-12-30 11:39",
+        "description": "AI代理人發現Linux核心函式庫glibc潛藏26年的資安漏洞，本機低權限使用者無須輸入密碼，就能取得root最高權限",
+        "source": "iThome資安"
+      },
+      {
+        "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+        "link": "https://www.ithome.com.tw/news/181795",
+        "pubDate": "2026-12-30 11:34",
+        "description": "KEV新增漏洞涵蓋4款產品的程式碼注入、檔案存取暴露及弱密碼問題，CISA要求美國聯邦文職機關於2027年1月1日前完成修補或採取緩解措施",
+        "source": "iThome資安"
+      },
+      {
+        "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+        "link": "https://www.ithome.com.tw/news/181793",
+        "pubDate": "2026-12-30 11:19",
+        "description": "Google雲端測試環境在聖誕假期遭駭，攻擊者利用與員工憑證有關的漏洞，竊走Gemini 4 Hydrogen及Carbon部分版本的程式碼",
+        "source": "iThome資安"
+      },
+      {
+        "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+        "link": "https://www.ithome.com.tw/news/181792",
+        "pubDate": "2026-12-30 11:08",
+        "description": "數發部自12月30日上午10時起提供個人資料查詢服務，供民眾確認自身戶籍資料是否可能遭到不當下載，並提醒不會透過簡訊、電子郵件或通訊軟體通知當事人",
+        "source": "iThome資安"
+      },
+      {
+        "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+        "link": "https://www.ithome.com.tw/news/181791",
+        "pubDate": "2026-12-30 11:06",
+        "description": "日本數位廳揭露政府數位服務平臺Mynaportal相關電子申請系統遭未經授權存取，約30萬人的個資可能外洩，其中涉及約9,000人的個人編號（My Number）及約1萬1,000人的銀行帳號。此次事故也導致護照、戶籍、年金及法人設立等多項線上行政服務暫停，數位廳正力求於明年1月儘早恢復服務。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+        "link": "https://www.ithome.com.tw/news/181735",
+        "pubDate": "2026-12-30 08:00",
+        "description": "SentinelOne回顧2026年資安事件，部分駭客利用AI代理，從鎖定目標到取得系統高權限不到3小時，甚至有單一駭客入侵超過100個電子商務網站。駭客也企圖透過提示注入攻擊干擾AI資安分析工具的運作。此外，企業還面臨重大漏洞迅速遭到利用、AI模型測試環境隔離不足及軟體供應鏈攻擊等資安風險",
+        "source": "iThome資安"
+      },
+      {
+        "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+        "link": "https://www.ithome.com.tw/news/181790",
+        "pubDate": "2026-12-30 08:00",
+        "description": "Cacti揭露重大身分驗證繞過漏洞，影響1.2.0至1.2.31版及開發分支。採用Nginx搭配PHP-FPM部署Cacti的企業，須確認Nginx是否會檢查請求存取的PHP檔案是否存在，否則攻擊者可能無須登入即可建立管理員帳號，甚至存取受監控網路設備的敏感資訊",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+        "link": "https://www.ithome.com.tw/news/181671",
+        "pubDate": "2026-12-30 08:00",
+        "description": "Cohere與Aleph Alpha正式完成合併，將統一以Cohere品牌營運，結合雙方的AI研發、安全部署能力及產業客戶服務經驗，擴充主權AI部署選項，涵蓋雲端、虛擬私有雲、企業內部及與外部網路完全隔離的環境，並針對政府及高度監管產業開發AI產品",
+        "source": "iThome資安"
+      },
       {
         "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
         "link": "https://www.ithome.com.tw/news/181788",
@@ -52,84 +108,42 @@
         "source": "iThome資安"
       },
       {
-        "title": "iOS漏洞利用工具鏈入侵全球多個新聞網站，9家媒體遭植入惡意程式碼",
-        "link": "https://www.ithome.com.tw/news/181765",
-        "pubDate": "2026-12-29 15:10",
-        "description": "資安公司iVerify發現，有人從11月底開始將DarkSword與Coruna兩套iOS漏洞利用工具包植入全球多個新聞網站，波及至少6個國家的9家媒體。攻擊者利用第三方CDN及網站JavaScript注入惡意程式碼，竊取iPhone使用者的訊息、密碼及加密貨幣錢包資料",
-        "source": "iThome資安"
-      },
-      {
-        "title": "【資安日報】12月29日，中國逾50家支付業者傳遭入侵，駭客操控銀行與企業直連介面，盜走數百萬元人民幣",
-        "link": "https://www.ithome.com.tw/news/181764",
-        "pubDate": "2026-12-29 14:57",
-        "description": "新聞網站The Daily CPEC報導指出，中國逾50家支付業者傳遭入侵，攻擊者鎖定當地軟體廠商的產品與支付服務中介機構，使用AI滲透測試工具從事攻擊活動",
-        "source": "iThome資安"
-      },
-      {
-        "title": "FastAPI自動支援HTTP HEAD請求，既有API須留意存取控制機制",
-        "link": "https://www.ithome.com.tw/news/181762",
-        "pubDate": "2026-12-29 14:37",
-        "description": "FastAPI 0.170.0的GET路由自動支援HEAD請求，開源資料平臺Phlo在升級測試中發現，自定授權機制漏掉HEAD請求，未登入也能執行受保護的API處理函式",
-        "source": "iThome資安"
-      },
-      {
-        "title": "蘋果裝置憑證漏洞可讓攻擊者冒充用戶，透過AirDrop發動零點擊攻擊",
-        "link": "https://www.ithome.com.tw/news/181763",
-        "pubDate": "2026-12-29 14:10",
-        "description": "AI資安公司Calif指出，他們發現近日蘋果修補的TLS憑證解析漏洞CVE-2026-114015，可讓攻擊者冒充受害手機的使用者，進而繞過AirDrop的過濾機制傳送惡意PDF檔並自動開啟，形成零點擊攻擊",
-        "source": "iThome資安"
-      },
-      {
-        "title": "OpenSSH 10.7更換預設金鑰演算法，從Ed25519改用ECDSA P-384",
-        "link": "https://www.ithome.com.tw/news/181758",
-        "pubDate": "2026-12-29 12:50",
-        "description": "OpenSSH 10.7預設改用ECDSA P-384產生新金鑰，既有Ed25519金鑰仍可使用，另新增混合式後量子簽章，並修補影響7.4至10.6版的用戶端記憶體漏洞",
-        "source": "iThome資安"
-      },
-      {
-        "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險",
-        "link": "https://www.ithome.com.tw/news/181759",
-        "pubDate": "2026-12-29 12:45",
-        "description": "白宮發布18頁備忘錄，要求聯邦各機關協調運用既有刑事、民事法規及監管權限，處理AI引發的網路攻擊、金融詐欺、兒少傷害及國安威脅，同時保留未來更新法規或增訂規範的空間",
-        "source": "iThome資安"
-      },
-      {
-        "title": "中國逾50家支付業者傳遭入侵，駭客操控銀行與企業直連介面，盜走數百萬元人民幣",
-        "link": "https://www.ithome.com.tw/news/181754",
-        "pubDate": "2026-12-29 12:31",
-        "description": "新聞網站The Daily CPEC報導指出，中國逾50家支付業者傳遭入侵，攻擊者鎖定當地軟體廠商的產品與支付服務中介機構，使用AI滲透測試工具從事攻擊活動",
-        "source": "iThome資安"
-      },
-      {
-        "title": "VMware vCenter重大漏洞公開5天即遭利用，駭客69秒竊取逾1,500筆SSO目錄資料",
-        "link": "https://www.ithome.com.tw/news/181750",
-        "pubDate": "2026-12-29 12:25",
-        "description": "資安公司Hive Pro揭露攻擊者利用CVE-2026-123903漏洞繞過vCenter單一登入驗證，建立持續性的管理者帳號，並竊取SSO目錄、SAML簽章私鑰及Kerberos主金鑰，攻擊發生時距Broadcom公布漏洞僅5天",
-        "source": "iThome資安"
-      },
-      {
         "title": "贊助商從5家減至3家，Linux系統手冊維護者再度停工",
         "link": "https://www.ithome.com.tw/news/181770",
         "pubDate": "2026-12-29  04:12:30",
         "description": "Linux系統手冊專案man-pages維護者Alejandro Colomar於12月25日宣布，由於過去兩年提供經費的企業從5家減至3家，贊助收入已不足以支應他繼續維護專案，他將再度無限期暫停維護Linux系統手冊，同時也暫停參與Linux帳號管理工具shadow的開發與維護。",
         "source": "iThome"
-      },
-      {
-        "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
-        "link": "https://www.ithome.com.tw/news/181773",
-        "pubDate": "2026-12-29  04:12:13",
-        "description": "日本數位廳周一（12/28）宣布，正式啟動政府共用AI平臺「源內」（GENAI）的基礎模型使用權採購，以落實日本政府的主權AI（AI Sovereignty）政策。不同於向AI業者購買雲端模型服務，日本數位廳要求業者提供可由政府自行部署及運行的AI模型，不得依賴外部網路連線，也不得將模型的輸入、輸出及日誌資料傳送給業者或其他第三方。數位廳還自行設計300道測試題，以評估AI模型對日本行政實務的適用性，預計於2027年4月上旬公布遴選結果。",
-        "source": "iThome"
-      },
-      {
-        "title": "ITU盤點全球150項數位科技氣候行動案例，僅一成將數位科技自身環境足跡納入減碳效益評估",
-        "link": "https://www.ithome.com.tw/news/181766",
-        "pubDate": "2026-12-29  03:12:18",
-        "description": "隨著AI、物聯網、數位分身等數位科技逐漸應用於工業製造、能源管理、交通及農業等領域，協助各產業節能減碳，但這些數位科技本身也會消耗能源及資源。國際電信聯盟（ITU）公布全球數位科技氣候行動盤點報告，分析104個國家的150項實際應用案例，發現僅15項案例在評估數位科技帶來的減碳效益時，將數位科技本身造成的環境足跡納入考量。值得注意的是，在36項涉及AI或機器學習的案例中，更只有1項單獨揭露AI本身的環境足跡。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
+      {
+        "title": "【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能",
+        "link": "https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 09:54:50 +0800",
+        "description": "AI 程式設計工具普及後，做出一個能運作的軟體原型變得前所未有容易。但能運作的軟體，不等於經過工程設計、能長久使用的產品。開發門檻降低後，工程人員的價值也正從寫程式，轉向判斷與把關。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2027 趨勢觀察報告》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 開發門檻降低，原型與產品的落差擴大 Stack Overflow 是全球開發者問答社群，今年的年度開發者調查共有來自 169 個國家、逾 3 萬名技術人員回覆",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！",
+        "link": "https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 09:40:00 +0800",
+        "description": "現在很多大公司和銀行，行銷名單累積的越來越多，原本放在公司機房的舊系統根本跑不動，每天光是同步和處理資料就很花時間，只要行銷團隊想做客群分眾、分析歷史交易或產出名單，舊系統的算力就吃不消，所以這幾年大家紛紛把行銷資料搬上雲端。 大家可能會覺得「把資料搬上雲很簡單」，買了雲端服務、把資料匯進去跑出結果就結束了，但把資料搬上去往往是最簡單的一步，真正重要的是正式上線的日常維運彈性，以及資安是否合規。 我們也發現一個很常見的狀況，前期小規模測試（POC）通常都跑得很順，結果真的開工後，一堆原本沒寫在規",
+        "source": "TechOrange"
+      },
+      {
+        "title": "韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任",
+        "link": "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 08:10:00 +0800",
+        "description": "韓國個人情報保護委員會（Personal Information Protection Commission，下稱韓國個資委）於 12/28 發布《代理型 AI 個資處理指南》，回應 AI 代理（AI agent）普及後浮上檯面的責任問題：代理替用戶訂房、購物時自行查詢、傳送個資，出了錯該由誰負責？韓國個資委在新聞稿中指出，Pickle、Meta 的 Muse 等代理服務已積極對韓國用戶推出，SKT、Kakao、KT 的「모두의 AI」（全民 AI）服務也已開放，民眾擔心代理過度蒐集、記住個資，",
+        "source": "TechOrange"
+      },
+      {
+        "title": "中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清",
+        "link": "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 08:00:00 +0800",
+        "description": "中國首部全面性 AI 法案，12 月 28 日送交全國人大常委會初審。官方通訊社《新華社》公布的摘要顯示，草案共 6 章 81 條，將建立涵蓋 AI 全生命週期的安全風險防治體系，並對未履行安全義務、導致安全風險或嚴重後果等情形，明定法律責任。 《Decrypt》指出，中國境外有數百萬人使用中國 AI 模型，但模型被下載之後，原開發者還要負多少責任，目前沒有答案。對已導入或正在評估這些模型的企業來說，這也是需要留意的問題。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2027 趨勢觀",
+        "source": "TechOrange"
+      },
       {
         "title": "【科技早餐】台達電泰國擴產約 132 億元！台灣矽光子產業拚 2031 年全球市占五成",
         "link": "https://techorange.com/2026/12/30/delta-thailand-ai-expansion/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -206,37 +220,16 @@
         "pubDate": "Tue, 29 Dec 2026 05:30:00 +0800",
         "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊SK 海力士提前量產 HBM4E！傳深化台灣 AI 供應鏈研發布局 南韓記憶體大廠 SK 海力士（SK hynix）12 月 27 日宣布，提前量產 8 層堆疊、容量 32GB 的新一代高頻寬記憶體 HBM4E，單一接腳傳輸速度超過 16Gbps，能源效率較 HBM4 提升逾 20%，並提供產品供多家全球客戶驗證。研調機構 Counterpoint Research 預估，2028 年全球客製化 AI 伺服器晶片（ASIC）所需的 HBM 總容",
         "source": "TechOrange"
-      },
-      {
-        "title": "從產線自動化到 AI 勞動力，達明機器人、TEMC、所羅門、VicOne、Intel 解析 Physical AI 產業新契機",
-        "link": "https://techorange.com/2026/12/28/https-techorange-com-trc-tri-temc-solomon-vicone-intel/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 16:40:35 +0800",
-        "description": "TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」日前在中央研究院國際會議廳登場。從技術展示走向實際商用，機器人不僅要能理解環境、執行任務，更須滿足企業對導入成本、生產品質、作業彈性與安全性的要求。 年會邀請達明機器人、TEMC 台灣專家模型公司、所羅門、VicOne、Intel 等產業專家，解析 Physical AI 規模化部署的關鍵，以及台灣如何憑藉長期累積的製造與場域經驗，開拓新的產業商機。 達明機器人 軟硬整合，有效減省",
-        "source": "TechOrange"
-      },
-      {
-        "title": "駭客用 AI 工具 Artex 打銀行，銀行也拿它打自己：漏洞修補期限從 30 天縮到不到一天",
-        "link": "https://techorange.com/2026/12/28/banks-use-artex-to-simulate-ai-attacks/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 16:06:26 +0800",
-        "description": "AI 滲透測試工具 Artex 近幾個月被發現涉及一連串針對全球金融機構的駭客行動，頂尖銀行如今也自己執行 Artex，模擬攻擊者能做到什麼。《金融時報》引述資安業者說法指出，漏洞遭利用前，企業能修補的時間已從 30 天縮短到不到一天。銀行一面加速修補，一面區隔內部網路、輪換員工憑證，摩根大通和摩根士丹利也延後部分 IT 專案，把資源轉入資安。負責救火的資安事件應變團隊工作量也極大，有些已經滿載。 懂得對 AI 下指令，就能嘗試入侵銀行 今年 9 月底至 10 月初，韓國多家銀行遭到攻擊。資安公",
-        "source": "TechOrange"
-      },
-      {
-        "title": "川崎重工執行長：美中競逐人形機器人進量產線「幾乎沒有意義」，自家人形機器人瞄準設備維護",
-        "link": "https://techorange.com/2026/12/28/kawasaki-ceo-humanoids-mass-production/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 14:52:08 +0800",
-        "description": "1968 年取得美國 Unimation 技術授權、隔年做出日本第一台國產工業機器人的川崎重工（Kawasaki Heavy Industries），執行長橋本康彥在《金融時報》12/27 刊出的專訪中，形容美中企業競相讓人形機器人執行工廠量產任務的這場競賽「幾乎沒有意義」，質疑這個 AI 投資熱門領域背後的商業邏輯。不過川崎重工自己並沒有放下人形機器人，而是將其用在別處。 全球人形機器人的出貨量正快速成長，而一家同時賣工業機器人、也研發人形機器人的公司，為什麼不看好人形機器人進入量產線？它又打",
-        "source": "TechOrange"
-      },
-      {
-        "title": "法國 AI 新創 Mistral 沙盒 11 月遭入侵，12 月下旬通知用戶：原始碼、上傳檔案恐外洩",
-        "link": "https://techorange.com/2026/12/28/mistral-sandbox-breach-exposes-user-files/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Mon, 28 Dec 2026 12:47:13 +0800",
-        "description": "法國 AI 新創 Mistral 12 月 27 日表示，公司發生資安事件，部分沙盒環境受到影響，並有憑證遭竊。根據《Reuters》報導，Mistral 指出受影響的沙盒數量有限，事件在數小時內獲得控制。 受影響的沙盒建立於 11 月初，Mistral 則在 12 月 24 日通知部分用戶，原始碼、上傳檔案等資料可能外洩。以下整理這起事件影響了哪些環境、哪些資料有風險，以及 Mistral 的應變措施。 沙盒是什麼？這次影響了哪些環境？ 根據《ActuIA》報導，此次受影響的是 Mistral",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
+        "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundat",
+        "source": "TheHackerNews"
+      },
       {
         "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
         "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -369,16 +362,16 @@
         "pubDate": "Tue, 29 Dec 2026 08:47:05 +0530",
         "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-        "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-        "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530",
-        "description": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the ",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
+        "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "source": "TechCrunch"
+      },
       {
         "title": "We dug, we pestered, we published: our favorite scoops of 2026",
         "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -478,11 +471,11 @@
         "source": "TechCrunch"
       },
       {
-        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-        "pubDate": "Mon, 28 Dec 2026 16:00:00 +0000",
-        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "source": "TechCrunch"
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "pubDate": "2026-12-29T18:24:45-05:00",
+        "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and h",
+        "source": "TheVerge"
       },
       {
         "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -510,13 +503,6 @@
         "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
         "pubDate": "2026-12-29T09:00:00-05:00",
         "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released on",
-        "source": "TheVerge"
-      },
-      {
-        "title": "A new app tries to redefine your relationship with phone calls",
-        "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-        "pubDate": "2026-12-29T09:00:00-05:00",
-        "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls wi",
         "source": "TheVerge"
       }
     ],
