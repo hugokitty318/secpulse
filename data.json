@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30T11:47:52.280969Z",
+  "ts": "2026-12-30T19:26:29.933953Z",
   "tabs": {
     "cn_sec": [
       {
@@ -90,7 +90,7 @@
         "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
         "link": "https://www.ithome.com.tw/news/181791",
         "pubDate": "2026-12-30 11:06",
-        "description": "日本數位廳揭露政府數位服務平臺Mynaportal相關電子申請系統遭未經授權存取，約30萬人的個資可能外洩，其中涉及約9,000人的個人編號（My Number）及約1萬1,000人的銀行帳號。此次事故也導致護照、戶籍、年金及法人設立等多項線上行政服務暫停，數位廳正力求於明年1月儘早恢復服務。",
+        "description": "日本數位廳揭露政府數位服務平臺Mynaportal相關電子申請系統遭未經授權存取，約30萬人的個資可能外洩，其中涉及約9千人的個人編號（My Number）及約1.1萬人的銀行帳號。此次事故也導致護照、戶籍、年金及法人設立等多項線上行政服務暫停，數位廳正力求於明年1月儘早恢復服務。",
         "source": "iThome資安"
       },
       {
@@ -252,11 +252,39 @@
     ],
     "en_sec": [
       {
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "pubDate": "Wed, 30 Dec 2026 20:48:58 +0530",
+        "description": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Ci",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "pubDate": "Wed, 30 Dec 2026 20:37:26 +0530",
+        "description": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+        "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "pubDate": "Wed, 30 Dec 2026 17:12:48 +0530",
+        "description": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal b",
+        "source": "TheHackerNews"
+      },
+      {
         "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
         "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
         "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
         "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Princess Cruises phishing emails use real customer booking data",
+        "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+        "pubDate": "Wed, 30 Dec 2026 11:31:42 -0500",
+        "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -266,11 +294,39 @@
         "source": "TheHackerNews"
       },
       {
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+        "pubDate": "Wed, 30 Dec 2026 10:26:18 -0500",
+        "description": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Apache Software Foundation discloses breach, resets credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "pubDate": "Wed, 30 Dec 2026 08:58:29 -0500",
+        "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "Webinar: Why protecting passwords is no longer enough",
+        "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+        "pubDate": "Wed, 30 Dec 2026 08:10:18 -0500",
+        "description": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+        "source": "BleepingComputer"
+      },
+      {
         "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
         "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
         "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
         "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundat",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "pubDate": "Wed, 30 Dec 2026 07:51:52 -0500",
+        "description": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -334,65 +390,51 @@
         "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
         "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-        "pubDate": "Tue, 29 Dec 2026 15:36:45 -0500",
-        "description": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "pubDate": "Tue, 29 Dec 2026 14:17:32 -0500",
-        "description": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-        "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530",
-        "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing au",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Wyoming declares state of emergency after flood of cyberattacks",
-        "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-        "pubDate": "Tue, 29 Dec 2026 11:32:43 -0500",
-        "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-        "pubDate": "Tue, 29 Dec 2026 10:00:16 -0500",
-        "description": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-        "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-        "pubDate": "Tue, 29 Dec 2026 09:48:04 +0530",
-        "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hidden Claude Code data collector used on less than 10% of users",
-        "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-        "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500",
-        "description": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-        "source": "BleepingComputer"
-      },
-      {
-        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-        "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-        "pubDate": "Tue, 29 Dec 2026 09:37:44 +0530",
-        "description": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
+      {
+        "title": "Is Kalshi stacked against the little guy?",
+        "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+        "pubDate": "Wed, 30 Dec 2026 18:49:46 +0000",
+        "description": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The worst hacks, breaches, and cyberattacks of 2026",
+        "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "pubDate": "Wed, 30 Dec 2026 17:05:00 +0000",
+        "description": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Geothermal promises to start reshaping the grid in 2027",
+        "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+        "pubDate": "Wed, 30 Dec 2026 16:45:00 +0000",
+        "description": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+        "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+        "pubDate": "Wed, 30 Dec 2026 15:43:18 +0000",
+        "description": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+        "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+        "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+        "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+        "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "source": "TechCrunch"
+      },
       {
         "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
         "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -457,80 +499,38 @@
         "source": "TechCrunch"
       },
       {
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-        "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
-        "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Can a word-guessing game keep AI under control?",
-        "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000",
-        "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Megaspeed now faces criminal charges in Singapore",
-        "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-        "pubDate": "Mon, 28 Dec 2026 21:24:37 +0000",
-        "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back ",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
-        "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-        "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-        "pubDate": "Mon, 28 Dec 2026 19:41:10 +0000",
-        "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "How Hinge is courting an AI-wary Gen Z",
-        "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-        "pubDate": "Mon, 28 Dec 2026 19:08:14 +0000",
-        "description": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the ",
-        "source": "TechCrunch"
-      },
-      {
-        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-        "pubDate": "2026-12-30T06:00:48-05:00",
-        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera",
+        "title": "Trump signs ban on prediction market gambling involving war and death",
+        "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+        "pubDate": "2026-12-30T13:25:25-05:00",
+        "description": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had",
         "source": "TheVerge"
       },
       {
-        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-        "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-        "pubDate": "2026-12-29T18:24:45-05:00",
-        "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and h",
+        "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+        "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+        "pubDate": "2026-12-30T10:23:46-05:00",
+        "description": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, ",
         "source": "TheVerge"
       },
       {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "pubDate": "2026-12-29T17:44:41-05:00",
-        "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a rec",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "pubDate": "2026-12-30T09:28:47-05:00",
+        "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the",
         "source": "TheVerge"
       },
       {
-        "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-        "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-        "pubDate": "2026-12-29T11:30:00-05:00",
-        "description": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 of",
+        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+        "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+        "pubDate": "2026-12-30T09:00:00-05:00",
+        "description": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly co",
         "source": "TheVerge"
       },
       {
-        "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-        "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-        "pubDate": "2026-12-29T11:04:50-05:00",
-        "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video inclu",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "pubDate": "2026-12-30T08:00:00-05:00",
+        "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclo",
         "source": "TheVerge"
       }
     ],
