@@ -1,7 +1,63 @@
 {
-  "ts": "2026-12-30T03:43:22.293408Z",
+  "ts": "2026-12-30T11:47:52.280969Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "普鴻看好PQC遷移需求升溫，從金融業拓展至政府及醫療市場，正探索異業合作商機",
+        "link": "https://www.ithome.com.tw/news/181810",
+        "pubDate": "2026-12-30 18:32",
+        "description": "近期PQC成為資安市場的熱門焦點，普鴻資訊12月29日召開法說會，揭露相關產品的市場導入進展，已有十多家金融業客戶預先配置PQC ready的硬體，並且透拓經銷通路擴大非金融業市場布局，目前在政府機關及醫療院所已有成交實績。展望2027年，普鴻將持續探索與高科技業者整合產品及供應鏈合作的商機",
+        "source": "iThome資安"
+      },
+      {
+        "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+        "link": "https://www.ithome.com.tw/news/181804",
+        "pubDate": "2026-12-30 15:27",
+        "description": "企業招募平臺iCIMS遭入侵後全面停機，須檢查營運及備份資料是否遭竄改，預計明年1月分批恢復服務，部分企業恐長達一個月無法透過平臺收取及查閱履歷",
+        "source": "iThome資安"
+      },
+      {
+        "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+        "link": "https://www.ithome.com.tw/news/181805",
+        "pubDate": "2026-12-30 14:51",
+        "description": "數發部研判駭客利用AI工具繞過MyData身分驗證機制，透過API以少量、多次的方式取得戶籍及國民身分證相關資料，近46萬戶戶籍資料可能遭不當下載或讀取",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
+        "link": "https://www.ithome.com.tw/news/181802",
+        "pubDate": "2026-12-30 12:46",
+        "description": "SOCRadar統計2026年10月底至12月底全球銀行及信用合作社232起資安事件，其中115起涉及第三方供應商，日本的事件數量數最多，12月下旬的事故則擴散至40個國家",
+        "source": "iThome資安"
+      },
+      {
+        "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+        "link": "https://www.ithome.com.tw/news/181800",
+        "pubDate": "2026-12-30 12:23",
+        "description": "ReversingLabs分析118個NukeRAT相關檔案，辨識出wess、insights及Vikot三種衍生修改版本，額外加入憑證竊取、持續性駐留及UAC繞過等功能",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+        "link": "https://www.ithome.com.tw/news/181799",
+        "pubDate": "2026-12-30 12:08",
+        "description": "Citrix端點管理雲端服務遭駭，攻擊者利用Apache Axis已知重大漏洞入侵系統，導致部分客戶資料外洩。Citrix已重建雲端營運環境，並通知受影響的客戶",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
+        "link": "https://www.ithome.com.tw/news/181798",
+        "pubDate": "2026-12-30 11:54",
+        "description": "Claude裝置掃描爭議延燒至行動版！繼Claude Desktop被發現內建裝置掃描模組後，Anthropic證實，iOS及Android版Claude也曾進行類似測試",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+        "link": "https://www.ithome.com.tw/news/181794",
+        "pubDate": "2026-12-30 11:54",
+        "description": "義大利冷凍空調控制設備業者Carel揭露旗下boss系列監控設備存在重大安全漏洞CVE-2026-149358，攻擊者可能取得設備管理權限，進而竄改運作設定、排程及警報。值得注意的是，原廠早在今年4月及5月就已釋出修補版本，直到12月才公開揭露漏洞，並表示11月已發現漏洞遭利用的案例",
+        "source": "iThome資安"
+      },
       {
         "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
         "link": "https://www.ithome.com.tw/news/181796",
@@ -10,7 +66,7 @@
         "source": "iThome資安"
       },
       {
-        "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+        "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、Carel及Nu Html Checker",
         "link": "https://www.ithome.com.tw/news/181795",
         "pubDate": "2026-12-30 11:34",
         "description": "KEV新增漏洞涵蓋4款產品的程式碼注入、檔案存取暴露及弱密碼問題，CISA要求美國聯邦文職機關於2027年1月1日前完成修補或採取緩解措施",
@@ -24,7 +80,7 @@
         "source": "iThome資安"
       },
       {
-        "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+        "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
         "link": "https://www.ithome.com.tw/news/181792",
         "pubDate": "2026-12-30 11:08",
         "description": "數發部自12月30日上午10時起提供個人資料查詢服務，供民眾確認自身戶籍資料是否可能遭到不當下載，並提醒不會透過簡訊、電子郵件或通訊軟體通知當事人",
@@ -52,70 +108,91 @@
         "source": "iThome資安"
       },
       {
-        "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
-        "link": "https://www.ithome.com.tw/news/181671",
-        "pubDate": "2026-12-30 08:00",
-        "description": "Cohere與Aleph Alpha正式完成合併，將統一以Cohere品牌營運，結合雙方的AI研發、安全部署能力及產業客戶服務經驗，擴充主權AI部署選項，涵蓋雲端、虛擬私有雲、企業內部及與外部網路完全隔離的環境，並針對政府及高度監管產業開發AI產品",
-        "source": "iThome資安"
+        "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+        "link": "https://www.ithome.com.tw/news/181797",
+        "pubDate": "2026-12-30  12:12:56",
+        "description": "美國眾議院能源暨商務委員會準主席Frank Pallone周二（12/29）宣布，明年2月9日將舉行AI聽證會，OpenAI、Anthropic、Google、Meta及SpaceX等5家科技業者的執行長將出席作證。民主黨已將制定具有法律約束力的AI監管規範，列為新一屆國會的優先立法事項。",
+        "source": "iThome"
       },
       {
-        "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
-        "link": "https://www.ithome.com.tw/news/181788",
-        "pubDate": "2026-12-29 19:43",
-        "description": "數發部研判駭客利用AI工具繞過MyData身分驗證機制，透過API以少量、多次的方式取得戶籍及國民身分證相關資料，近46萬戶資料疑遭外洩。",
-        "source": "iThome資安"
+        "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+        "link": "https://www.ithome.com.tw/news/181815",
+        "pubDate": "2026-12-30  07:12:51",
+        "description": "通訊軟體業者Telegram於12月29日將旗下語音辨識程式庫與模型TinyASR的開源授權從GPLv3或更新版本改為Apache 2.0，開發人員可將TinyASR整合至專有軟體，無須因此公開整套應用程式的原始碼。TinyASR支援75種語言與書寫變體，使用者下載模型後，即可在手機上將語音轉為文字，無須將錄音上傳至雲端伺服器。",
+        "source": "iThome"
       },
       {
-        "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
-        "link": "https://www.ithome.com.tw/news/181785",
-        "pubDate": "2026-12-29 19:18",
-        "description": "美國懷俄明州12月接連發生4起資安事件，部分民眾與州政府員工個資遭竊，州長宣布進入緊急狀態，動員國民兵協助應變，州政府正重建受影響的網站及應用程式",
-        "source": "iThome資安"
+        "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+        "link": "https://www.ithome.com.tw/news/181811",
+        "pubDate": "2026-12-30  05:12:54",
+        "description": "Meta與AMD開發團隊12月29日公布開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。",
+        "source": "iThome"
       },
       {
-        "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
-        "link": "https://www.ithome.com.tw/news/181782",
-        "pubDate": "2026-12-29 19:03",
-        "description": "Mistral Vibe部分雲端沙箱遭入侵，攻擊者可能取得GitHub原始碼及使用者工作紀錄，受影響的使用者應撤銷並更換可能曾存放於沙箱的存取憑證",
-        "source": "iThome資安"
+        "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
+        "link": "https://www.ithome.com.tw/news/181808",
+        "pubDate": "2026-12-30  04:12:24",
+        "description": "開源AI程式開發工具OpenCode於12月29日發布2.7.0版，AI代理可透過腳本直接呼叫OpenCode內部API，管理工作階段與背景作業，開發人員也可個別設定各項操作的存取權限。新版還調整子代理回報工作結果的時機，預設須等背景作業完成後才回報。\nOpenCode內建程式碼模式（Code Mode），AI代理可自行撰寫及執行腳本，將原本須分別呼叫多項工具才能完成的工作，整合在一段程式碼中執行。新版開放代理在腳本中使用JavaScript的fetch()函式，直接呼叫OpenCode內部AP",
+        "source": "iThome"
       },
       {
-        "title": "八大公股銀行強化交易安全，一銀、彰銀導入「搖手機」確認實體操作，防範遠端操控手機盜轉",
-        "link": "https://www.ithome.com.tw/news/181761",
-        "pubDate": "2026-12-29 17:49",
-        "description": "為降低惡意程式遠端操控手機造成的盜轉風險，國內多家公股銀行陸續強化行動裝置安全偵測及交易驗證機制。考量部分手機無法使用符合金融交易安全要求的生物辨識功能，第一銀行及彰化銀行已將手機搖動驗證納入既有安控流程，增加實體操作確認環節，前者更將這項機制擴及電腦版網路銀行的指定交易及線上啟用非約定轉帳服務等情境",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
-        "link": "https://www.ithome.com.tw/news/181781",
-        "pubDate": "2026-12-29 16:51",
-        "description": "Vim專案近日修補及公布高風險漏洞CVE-2026-160591引起外界關注，原因是使用者只要開啟特製的文字檔，就有可能讓攻擊者執行系統指令",
-        "source": "iThome資安"
-      },
-      {
-        "title": "工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
-        "link": "https://www.ithome.com.tw/news/181742",
-        "pubDate": "2026-12-29 16:42",
-        "description": "資安研究員近日公開工單與專業服務自動化平臺HaloPSA的漏洞利用鏈Halo2Shell（CVE-2026-160777），攻擊者不需登入或取得API金鑰，即可透過公開的漏洞利用鏈存取資料庫、建立管理員API金鑰，最終在伺服器執行任意程式碼並取得SYSTEM權限。威脅情報公司Huntress警告，漏洞公開後已觀察到實際利用活動",
-        "source": "iThome資安"
-      },
-      {
-        "title": "AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏洞企圖竊取AI模型的API金鑰",
-        "link": "https://www.ithome.com.tw/news/181771",
-        "pubDate": "2026-12-29 15:50",
-        "description": "資安公司Lupovis揭露兩起鎖定AI閘道LiteLLM的攻擊活動，駭客利用Next.js遠端程式碼執行漏洞React2Shell（CVE-2025-55182），以及LiteLLM漏洞CVE-2026-42208，竊取Anthropic、OpenAI、Google等AI模型供應商的API金鑰。其中一組駭客更藉由Kubernetes環境，進一步入侵Infisical機密管理系統及財務資料庫",
-        "source": "iThome資安"
-      },
-      {
-        "title": "贊助商從5家減至3家，Linux系統手冊維護者再度停工",
-        "link": "https://www.ithome.com.tw/news/181770",
-        "pubDate": "2026-12-29  04:12:30",
-        "description": "Linux系統手冊專案man-pages維護者Alejandro Colomar於12月25日宣布，由於過去兩年提供經費的企業從5家減至3家，贊助收入已不足以支應他繼續維護專案，他將再度無限期暫停維護Linux系統手冊，同時也暫停參與Linux帳號管理工具shadow的開發與維護。",
+        "title": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
+        "link": "https://www.ithome.com.tw/news/181803",
+        "pubDate": "2026-12-30  03:12:32",
+        "description": "AWS旗下雲端運算服務Amazon EC2新增依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。\nAMI（Amazon Machine Image）是建立EC2虛擬機器的範本，包含作業系統、應用程式及相關設定。企業可事先安裝所需軟體、完成資安設定，再將虛擬機器製成映像檔，分享給各部門建立相同的運算環境。",
         "source": "iThome"
       }
     ],
     "cn_tech": [
+      {
+        "title": "新點子從 1 至 2 名工程師起步，行不通就停：Google Labs 如何尋找下一個 AI 熱門產品？",
+        "link": "https://techorange.com/2026/12/30/how-google-labs-finds-next-ai-hit/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 15:53:34 +0800",
+        "description": "Google 母公司 Alphabet 預估，2026 年資本支出將達 1,950 億至 2,050 億美元，主要投入伺服器、資料中心等基礎設施。但 Google Labs 尋找下一個熱門產品的方法，卻是從每個點子配一到兩名工程師開始。 《Bloomberg》報導，Google 於 2026 年 10 月公布第三季財報，外界對其 AI 支出與策略的疑慮導致股價重挫，市值蒸發逾 5,000 億美元。若能做出一款爆紅的消費性產品，將有助於緩解投資人的擔憂。這項任務，有一部分落在實驗單位 Google",
+        "source": "TechOrange"
+      },
+      {
+        "title": "以色列成立第四軍種專管機器人，目標 2028 年底前採購 100 萬架無人機",
+        "link": "https://techorange.com/2026/12/30/israel-idf-robotics-force-million-drones/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 15:34:02 +0800",
+        "description": "以色列國防軍（IDF）以色列時間 12/28 晚間在 Tel Nof 空軍基地舉行儀式，成立第四個軍種「機器人、自主系統與縱深作戰部隊」（Robotics, Autonomous Systems and Depth Operations Force），與地面部隊、空軍、海軍並列。根據《Times of Israel》報導，新軍種的目標是在 2028 年底前，採購約 100 萬架平價無人機、1 萬台地面機器人（又稱無人地面載具），以及 1,000 艘自主海上載具。 以色列國防部 AI 與自主計畫負",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【劉永信專欄】2026 年回顧！盤點這些年我創業投資過的事",
+        "link": "https://techorange.com/2026/12/30/spencerliu-2026-year-review/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 15:04:34 +0800",
+        "description": "2027 年，萬里雲（CloudMile）即將迎來創業十週年。 每逢年底，我都會和經營團隊檢視公司的營收、獲利與各項事業的發展，討論下一年度的資源配置。哪些事業值得加碼投資？哪些需要調整方向？哪些又該適時停損？ 身為企業經營者，我們花了許多時間研究如何有效配置資金與人力，卻很少以同樣的方式，檢視人生中兩項極為稀缺的資源——時間與精力。尤其是時間，公司資金不足，還可以增資、融資，時間不夠，恐怕再好的投資人也幫不上忙。 今年，我經歷了一些事業上的轉折，持續投入尚未獲得預期回報的產品研發，重新開始寫作",
+        "source": "TechOrange"
+      },
+      {
+        "title": "AMD AI Developer Day 集結產官學與開源社群，拆解企業 AI 落地與降本增效全端解方",
+        "link": "https://techorange.com/2026/12/30/amd-ai-developer-day-adi-taione-opensource4you/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 15:00:00 +0800",
+        "description": "日前在政大公企中心舉行的「2026 AMD AI Developer Day」，以「從 AI 趨勢到企業 AI 落地」為主軸，本次活動由數位發展部數位產業署（數產署）指導、AMD 主辦、台北市電腦公會執行。數產署署長林俊秀在開場致詞時指出，AI 要從導入走到實際應用，核心關鍵在於「算力」與「軟體生態系」，活動也沿著這兩條主線，集結 AMD 技術團隊、開源社群開發者與產學界專家，從運算基礎架構、開放式軟體生態系談到實際應用案例，拆解企業 AI 如何部署得更快、用得更划算，同時保有選擇的彈性。 對開",
+        "source": "TechOrange"
+      },
+      {
+        "title": "Google 證實測試環境遭駭！兩款 Gemini 4 模型程式碼遭竊，「模型權重」是否外流成關鍵",
+        "link": "https://techorange.com/2026/12/30/google-gemini-4-code-stolen-in-hack/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 12:25:40 +0800",
+        "description": "今年耶誕節期間，Google 存放 Gemini 模型的測試環境遭人入侵，兩款新模型的程式碼副本遭竊。Google 證實了這起事件，卻沒有回答專家關注的關鍵問題：模型歷經昂貴訓練得到的最終成果「模型權重」，是否一併外流？資安專家認為，嚴重程度取決於遭竊內容。若包含權重，攻擊者可能得以複製部分產品，甚至移除安全防護。 AI 代理開始替企業執行任務，身分與權限如何控管？ 立即下載《2027 趨勢觀察報告》，看清 AI 代理身分、分級授權與代理存取管理的 2027 關鍵趨勢。 涉及員工憑證的漏洞，成為",
+        "source": "TechOrange"
+      },
+      {
+        "title": "GPU 租金恐再翻倍、AI 用起來卻更便宜：投資人看 2027 年，前沿實驗室定價權將面臨考驗",
+        "link": "https://techorange.com/2026/12/30/ai-cheaper-to-use-pricier-to-build-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 11:47:42 +0800",
+        "description": "《TechCrunch》12/29 整理 7 位 AI 投資人與創辦人對 2027 年的預測，看法集中在一組矛盾：AI 用起來會更便宜，蓋起來卻更貴。深科技創投 Deep33 管理合夥人兼共同創辦人 Lior Prosor 預測，三件事會同時發生：AI 雲端整併、AI 晶片持續短缺，以及即使 GPU 租金偏高，每 token（模型處理文字的計價單位）的成本仍會下降。 《TechCrunch》指出，前沿實驗室（frontier labs，指 OpenAI、Anthropic 等開發最先進模型的公司",
+        "source": "TechOrange"
+      },
+      {
+        "title": "【DEAT 專欄】從 AI 硬體大國到智慧服務經濟：展望 2027 臺灣數位平台產業新局",
+        "link": "https://techorange.com/2026/12/30/deat-ai-agent/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Wed, 30 Dec 2026 11:11:17 +0800",
+        "description": "文／台灣數位平台經濟協會（DEAT） 想像 2027 年的某個早晨，出門前對手機說出今天的行程，AI 助理便能根據會議時間、即時交通資訊與個人偏好，協助規劃路線、比較叫車與共享運具，甚至安排午餐及預約其他生活服務。當使用者完成確認和必要授權，一連串原本需要切換多個 App 才能處理的事情，就有機會在同一個介面完成。 這樣的情境，反映了 2026 年數位平台產業值得關注的變化。臺灣擁有全球領先的半導體與 AI 硬體產業，同時也具備普及的數位支付、交通媒合、外送、共享租賃與線上學習服務。隨著 AI ",
+        "source": "TechOrange"
+      },
       {
         "title": "【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能",
         "link": "https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -171,64 +248,43 @@
         "pubDate": "Tue, 29 Dec 2026 14:43:02 +0800",
         "description": "中央研究院（中研院）經濟所 12 月 29 日發表預測，2027 年台灣經濟成長率為 7.16%。這個數字低於 2026 年預估的 13.62%，但在高基期之下，仍屬高成長。中研院副院長彭信坤開場時提醒，經濟不能只看成長數字，更需深究其結構變化。把預測攤開來看，雲端業者的投資還在擴大，台灣供應鏈面臨的處境卻開始分歧。在中研院的評估中，ASIC 設計服務可能受惠於美國出口管制，站在 AI 出口第一線的伺服器與機櫃，反而落在「中性至負面」。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2",
         "source": "TechOrange"
-      },
-      {
-        "title": "Claude 桌面版藏加密模組檢查電腦資安設定，Anthropic 移除並承認程式碼超出測試所需",
-        "link": "https://techorange.com/2026/12/29/claude-desktop-umber-finch-device-check/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 14:31:00 +0800",
-        "description": "化名 WJZ_P 的開發者 12/25 拆解 Claude 桌面版（Claude Desktop）的 Windows 版，發現一個要等使用者登入、伺服器發下金鑰才會解開的加密模組 umber-finch.bin。依他公開的調查報告，這個模組在離線測試中產出 136 個欄位的報告，範圍涵蓋硬體識別碼與資安設定。他實際攔截到的那一次，伺服器列出 26 項檢查，客戶端則送回 20 個欄位、硬體金鑰證明，以及一份他無法解開的加密報告，因此仍不能確認 Anthropic 實際收到哪些資料。 Anthrop",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【醫療業是連網設施資安先行者】從採購合約到網路分段，醫院的經驗值得其他產業借鏡",
-        "link": "https://techorange.com/2026/12/29/healthcare-cyber-physical-security/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 09:08:11 +0800",
-        "description": "2024 年 6 月，倫敦病理實驗室 Synnovis 遭到勒索軟體攻擊，這家實驗室替倫敦東南部多家英國國民保健署（NHS）醫療機構處理血液檢驗。驗血用的關鍵系統一停，醫院就沒辦法正常完成檢驗，結果造成許多門診和手術只能延後；已經採集的檢體放太久，失去了檢驗價值，只能丟掉，病人還得回來重新抽血。NHS 當時坦言影響會延續好幾個月。 倫敦那次受衝擊的還是醫院內的檢驗系統，但到了今年，攻擊的影響延伸到了醫院建築本身。加拿大位於溫尼伯的 Health Sciences Centre 遭到攻擊，大樓管理",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【讓網站像實體店一樣招呼客人】Netomi 推 ADX Studio，主打打造 AI 自適應互動網站",
-        "link": "https://techorange.com/2026/12/29/netomi-adx-studio-ai-personalize-website/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 09:05:48 +0800",
-        "description": "Netomi 推出 ADX Studio，運用 OpenAI 與 Anthropic 先進 AI 模型，解析消費者瀏覽行為，即時調整品牌網站或應用程式佈局，協助企業打造出「AI 自適應互動網站」。",
-        "source": "TechOrange"
-      },
-      {
-        "title": "專訪簡立峰：不必事事問大模型，只做選擇題的「決策模型」更快也更便宜",
-        "link": "https://techorange.com/2026/12/29/lee-feng-chien-2027-frontier-decision-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 08:10:00 +0800",
-        "description": "專訪：戴季全撰稿：張哲瑋 在上一集《全新一週》，前 Google 台灣董事總經理、Appier 獨立董事簡立峰談到 2027 年 AI 模型可能出現的淘汰賽，以及矽谷吹起的「軟體定義硬體」。這一集，他從自己的前東家說起：Google 從 9 月底到 11 月接連推出 Gemini 4 Argon、Carbon、Hydrogen、Neon 等模型，簡立峰認為這些模型在基準測試（Benchmark）的表現可能比 Claude、ChatGPT 系列還好，「但是一般人都無感」。原因在於模型已經商品化（c",
-        "source": "TechOrange"
-      },
-      {
-        "title": "中國電池出口退稅元旦歸零，2027 年續推太陽能、鋰電池產能調控，細節未公布",
-        "link": "https://techorange.com/2026/12/29/china-ends-battery-export-tax-rebates/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 08:00:00 +0800",
-        "description": "2027 年 1 月 1 日起，中國將不再向電池出口企業退還增值稅。除了稅制調整，中國也計劃在 2027 年調控太陽能與鋰電池產能，但中國工業和信息化部（以下稱工信部）尚未說明要怎麼做。《The Next Web》（TNW）指出，工信部的聲明沒有提出目標、配額或期限，也沒有點名任何企業。 工信部 12 月 26 日公布 2027 年十大重點任務，第九項提到「綜合整治無序非理性競爭，做好光伏、鋰電池等的產能調控」，其中「光伏」即太陽能光電。 中國在這兩條供應鏈的占比很高。國際能源總署（IEA）數據",
-        "source": "TechOrange"
-      },
-      {
-        "title": "迪士尼用自家 IP 訓練專屬 AI！讓樂園創意設計從數月縮至數天",
-        "link": "https://techorange.com/2026/12/29/disney-adobe-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 06:00:00 +0800",
-        "description": "迪士尼今年 11 月宣布與 Adobe 擴大合作，簽署多年合作協議，計畫運用 Adobe Firefly Foundry 為這家娛樂與媒體集團打造專屬且私有的生成式 AI 模型，讓設計團隊能更快速產出符合品牌視覺風格的概念圖像，縮短前期創意發想與視覺化迭代所需的時間。 AI 代理替顧客比價選品，零售品牌要怎麼被看見？ 立即下載《2027 趨勢觀察報告》，拆解代理商務、代理存取管理與答案引擎優化（AEO）的 關鍵趨勢。 根據雙方公布的合作內容，這項合作將優先應用於迪士尼 Experiences 事",
-        "source": "TechOrange"
-      },
-      {
-        "title": "【科技早餐】SK 海力士提前量產 HBM4E！2028 年客製化 AI 晶片 HBM 需求估達 2024 年的 35 倍",
-        "link": "https://techorange.com/2026/12/29/tech-breakfast-20261229-sk-hynix-hbm4e-mass-production/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊SK 海力士提前量產 HBM4E！傳深化台灣 AI 供應鏈研發布局 南韓記憶體大廠 SK 海力士（SK hynix）12 月 27 日宣布，提前量產 8 層堆疊、容量 32GB 的新一代高頻寬記憶體 HBM4E，單一接腳傳輸速度超過 16Gbps，能源效率較 HBM4 提升逾 20%，並提供產品供多家全球客戶驗證。研調機構 Counterpoint Research 預估，2028 年全球客製化 AI 伺服器晶片（ASIC）所需的 HBM 總容",
-        "source": "TechOrange"
       }
     ],
     "en_sec": [
+      {
+        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+        "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
+        "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+        "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence",
+        "source": "TheHackerNews"
+      },
       {
         "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
         "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
         "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
         "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundat",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+        "pubDate": "Wed, 30 Dec 2026 04:16:32 -0500",
+        "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+        "source": "BleepingComputer"
+      },
+      {
+        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+        "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+        "pubDate": "Wed, 30 Dec 2026 03:14:11 -0500",
+        "description": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -333,34 +389,6 @@
         "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
         "pubDate": "Tue, 29 Dec 2026 09:37:44 +0530",
         "description": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-        "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-        "pubDate": "Tue, 29 Dec 2026 09:18:40 +0530",
-        "description": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of th",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-        "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-        "pubDate": "Tue, 29 Dec 2026 09:06:54 +0530",
-        "description": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went o",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-        "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-        "pubDate": "Tue, 29 Dec 2026 08:48:00 +0530",
-        "description": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side ha",
-        "source": "TheHackerNews"
-      },
-      {
-        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-        "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-        "pubDate": "Tue, 29 Dec 2026 08:47:05 +0530",
-        "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the ",
         "source": "TheHackerNews"
       }
     ],
@@ -471,6 +499,13 @@
         "source": "TechCrunch"
       },
       {
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "pubDate": "2026-12-30T06:00:48-05:00",
+        "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera",
+        "source": "TheVerge"
+      },
+      {
         "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
         "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
         "pubDate": "2026-12-29T18:24:45-05:00",
@@ -496,13 +531,6 @@
         "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
         "pubDate": "2026-12-29T11:04:50-05:00",
         "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video inclu",
-        "source": "TheVerge"
-      },
-      {
-        "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-        "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-        "pubDate": "2026-12-29T09:00:00-05:00",
-        "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released on",
         "source": "TheVerge"
       }
     ],
