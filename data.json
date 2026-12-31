@@ -1,12 +1,82 @@
 {
-  "ts": "2026-12-31T00:38:59.314099Z",
+  "ts": "2026-12-31T07:21:41.456300Z",
   "tabs": {
     "cn_sec": [
       {
-        "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
-        "link": "https://www.ithome.com.tw/news/181789",
-        "pubDate": "2026-12-31 08:00",
-        "description": "Varonis已成為Proofpoint全資子公司，其股票也已停止在那斯達克市場交易。Proofpoint計畫結合雙方資安技術，開發整合式資料與AI安全平臺，協助企業掌握敏感資料的儲存位置及存取權限，並防範人員與AI代理使用資料時的資安威脅",
+        "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
+        "link": "https://www.ithome.com.tw/news/181838",
+        "pubDate": "2026-12-31 14:53",
+        "description": "行政院長卓榮泰要求全面檢討MyData的功能及安全性，數發部將與內政部合作，主動寄發紙本通知信給疑似個資外洩的當事人，若有違反個資法的情形，將依法賠償。",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩",
+        "link": "https://www.ithome.com.tw/news/181829",
+        "pubDate": "2026-12-31 14:12",
+        "description": "駭客透過社交工程攻擊盜用Zoho員工帳號，竊取客戶資料，可能利用真實發票與續約資訊誘騙企業付款，客戶儲存在雲端應用程式的業務資料及登入憑證未受影響",
+        "source": "iThome資安"
+      },
+      {
+        "title": "傳Anthropic阻止了駭客竊取Claude程式碼、敏感資料的行動",
+        "link": "https://www.ithome.com.tw/news/181836",
+        "pubDate": "2026-12-31 14:09",
+        "description": "Google日前才揭露Gemini 4部分程式碼遭竊，Anthropic也成為駭客鎖定的目標",
+        "source": "iThome資安"
+      },
+      {
+        "title": "美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學",
+        "link": "https://www.ithome.com.tw/news/181835",
+        "pubDate": "2026-12-31 13:56",
+        "description": "美國政府首度點名4類因AI研究取得新突破而面臨安全風險的密碼學技術，包括廣泛應用於HTTPS連線及數位簽章的部分橢圓曲線密碼學技術，呼籲各界加速移轉至後量子密碼學（PQC）",
+        "source": "iThome資安"
+      },
+      {
+        "title": "日本數位廳電子申請系統、檔案共享系統接連被駭，恐有大量個資外洩",
+        "link": "https://www.ithome.com.tw/news/181833",
+        "pubDate": "2026-12-31 12:58",
+        "description": "日本數位廳接連公布兩起資安事件，提供民眾線上申辦行政業務的電子申請系統遭駭，約30萬人的個資可能外洩，而政府機關使用的檔案共享系統也因遭駭，可能有約6.1萬筆個資外洩",
+        "source": "iThome資安"
+      },
+      {
+        "title": "國際刑警組織協調跨國執法行動HAECHI-VII打擊網路詐騙，查扣1.42億美元資產",
+        "link": "https://www.ithome.com.tw/news/181832",
+        "pubDate": "2026-12-31 12:51",
+        "description": "為期5個月的行動涵蓋48個國家及地區，各國執法機關一共確認5,760名嫌疑人身分，並封鎖約16.3萬個銀行帳戶運作、凍結50個虛擬資產錢包",
+        "source": "iThome資安"
+      },
+      {
+        "title": "和泰汽車委外教育訓練平臺遭駭，部分員工個資外洩",
+        "link": "https://www.ithome.com.tw/news/181830",
+        "pubDate": "2026-12-31 12:28",
+        "description": "和泰汽車的委外廠商緯育系統安全控管出現缺失，第三方未經授權存取並匯出員工姓名、公務用電子郵件及14筆手機號碼，和泰汽車自有系統未受影響",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+        "link": "https://www.ithome.com.tw/news/181828",
+        "pubDate": "2026-12-31 12:04",
+        "description": "攻擊者利用Apache Syncope展示環境提供的管理者權限，再透過預設連接器的隔離機制漏洞執行伺服器命令，ASF於12月8日發現異常，已關閉展示服務並更換可能外洩的憑證",
+        "source": "iThome資安"
+      },
+      {
+        "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
+        "link": "https://www.ithome.com.tw/news/181827",
+        "pubDate": "2026-12-31 11:35",
+        "description": "KEV新增入3個Trellix HX Console漏洞、4個PaperCut NG/MF漏洞，以及vCenter命令注入漏洞，美國聯邦文職機關須分別於2027年1月2日或1月13日前完成修補或緩解措施",
+        "source": "iThome資安"
+      },
+      {
+        "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
+        "link": "https://www.ithome.com.tw/news/181826",
+        "pubDate": "2026-12-31 11:35",
+        "description": "今年11月聲稱駭入三星集團、竊取約1TB資料的勒索組織Hyflock，近日宣稱已公開部分資料，藉此向三星施壓，要求三星出面協商，甚至要求曾追蹤其攻擊活動的資安業者Check Point驗證資料真偽",
+        "source": "iThome資安"
+      },
+      {
+        "title": "韓國金管會計畫分三階段實測AI代理金融交易，要求付款需本人逐筆核准",
+        "link": "https://www.ithome.com.tw/news/181824",
+        "pubDate": "2026-12-31 11:12",
+        "description": "韓國預計2027年2月起推動監理沙盒，研擬K-Agent支付協定，將商品推薦與付款作業交由不同AI代理負責",
         "source": "iThome資安"
       },
       {
@@ -24,123 +94,46 @@
         "source": "iThome資安"
       },
       {
+        "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
+        "link": "https://www.ithome.com.tw/news/181789",
+        "pubDate": "2026-12-31 08:00",
+        "description": "Varonis已成為Proofpoint全資子公司，其股票也已停止在那斯達克市場交易。Proofpoint計畫結合雙方資安技術，開發整合式資料與AI安全平臺，協助企業掌握敏感資料的儲存位置及存取權限，並防範人員與AI代理使用資料時的資安威脅",
+        "source": "iThome資安"
+      },
+      {
+        "title": "Snap以最高5億美元和解青少年安全案，將限制每日使用時間",
+        "link": "https://www.ithome.com.tw/news/181831",
+        "pubDate": "2026-12-31  12:12:47",
+        "description": "社群媒體業者Snap周二（12/29）宣布，已與美國39名檢察長達成和解，將於8年內支付約3.5億美元，並限制青少年每日使用旗下社交通訊平臺Snapchat的時間。若美國其它州及屬地皆加入和解，總金額將達5億美元。",
+        "source": "iThome"
+      },
+      {
+        "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，以提升Grok能力",
+        "link": "https://www.ithome.com.tw/news/181825",
+        "pubDate": "2026-12-31  11:12:15",
+        "description": "《紐約時報》（The New York Times）周三（12/30）報導，SpaceX一年多來暗中利用Anthropic旗下Claude模型的輸出來訓練Grok，並多次規避Anthropic的封鎖措施，直到今年11月Anthropic高層向SpaceX提出抗議，SpaceX才終止涉及數百名員工的相關訓練專案。",
+        "source": "iThome"
+      },
+      {
+        "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險核實後的保費",
+        "link": "https://www.ithome.com.tw/news/181816",
+        "pubDate": "2026-12-31  08:12:28",
+        "description": "美國保險比價平臺業者Jerry近日宣布支援MCP，開放個人AI代理代為提交投保資料，只需填寫一次資料，就能取得不同保險公司的汽車保險報價。這項服務不只讓AI代理取得初步估算的價格，還可以獲得保險公司核實資料後的保費，最後購買保單及付款仍須由消費者本人完成。\nJerry表示，AI代理代辦車險比價常見兩種做法，一是AI代理到比價網站取得初步估價，但實際投保時的保費可能有所不同；另一種是AI代理逐一到各家保險公司官網填寫資料取得報價，相當費時，也不易直接比較各家保單的保障內容。",
+        "source": "iThome"
+      },
+      {
+        "title": "影子圖書館搜尋引擎Anna&#039;s Archive無法存取伺服器，恐被迫關站",
+        "link": "https://www.ithome.com.tw/news/181834",
+        "pubDate": "2026-12-31  01:12:18",
+        "description": "影子圖書館搜尋引擎Anna's Archive已在12月中告知用戶，因無法存取伺服器，恐怕將關站。\nAnna's Archive是一個用於檢索影子圖書館的開源搜尋引擎。根據維基百科，它是由化名「Anna」的人士在執法部門於2022年查封Z-Library後不久推出。該網站匯集來自Z-Library、Sci-Hub和Library Genesis（LibGen）等來源的藏書記錄，自稱「人類歷史上最大的真正開放圖書館」，並表示其目標是「為現存的所有書籍建立目錄」。",
+        "source": "iThome"
+      },
+      {
         "title": "普鴻看好PQC遷移需求升溫，從金融業拓展至政府及醫療市場，正探索異業合作商機",
         "link": "https://www.ithome.com.tw/news/181810",
         "pubDate": "2026-12-30 18:32",
         "description": "近期PQC成為資安市場的熱門焦點，普鴻資訊12月29日召開法說會，揭露相關產品的市場導入進展，已有十多家金融業客戶預先配置PQC ready的硬體，並且透拓經銷通路擴大非金融業市場布局，目前在政府機關及醫療院所已有成交實績。展望2027年，普鴻將持續探索與高科技業者整合產品及供應鏈合作的商機",
         "source": "iThome資安"
-      },
-      {
-        "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
-        "link": "https://www.ithome.com.tw/news/181804",
-        "pubDate": "2026-12-30 15:27",
-        "description": "企業招募平臺iCIMS遭入侵後全面停機，須檢查營運及備份資料是否遭竄改，預計明年1月分批恢復服務，部分企業恐長達一個月無法透過平臺收取及查閱履歷",
-        "source": "iThome資安"
-      },
-      {
-        "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
-        "link": "https://www.ithome.com.tw/news/181805",
-        "pubDate": "2026-12-30 14:51",
-        "description": "數發部研判駭客利用AI工具繞過MyData身分驗證機制，透過API以少量、多次的方式取得戶籍及國民身分證相關資料，近46萬戶戶籍資料可能遭不當下載或讀取",
-        "source": "iThome資安"
-      },
-      {
-        "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
-        "link": "https://www.ithome.com.tw/news/181802",
-        "pubDate": "2026-12-30 12:46",
-        "description": "SOCRadar統計2026年10月底至12月底全球銀行及信用合作社232起資安事件，其中115起涉及第三方供應商，日本的事件數量數最多，12月下旬的事故則擴散至40個國家",
-        "source": "iThome資安"
-      },
-      {
-        "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
-        "link": "https://www.ithome.com.tw/news/181800",
-        "pubDate": "2026-12-30 12:23",
-        "description": "ReversingLabs分析118個NukeRAT相關檔案，辨識出wess、insights及Vikot三種衍生修改版本，額外加入憑證竊取、持續性駐留及UAC繞過等功能",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
-        "link": "https://www.ithome.com.tw/news/181799",
-        "pubDate": "2026-12-30 12:08",
-        "description": "Citrix端點管理雲端服務遭駭，攻擊者利用Apache Axis已知重大漏洞入侵系統，導致部分客戶資料外洩。Citrix已重建雲端營運環境，並通知受影響的客戶",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
-        "link": "https://www.ithome.com.tw/news/181798",
-        "pubDate": "2026-12-30 11:54",
-        "description": "Claude裝置掃描爭議延燒至行動版！繼Claude Desktop被發現內建裝置掃描模組後，Anthropic證實，iOS及Android版Claude也曾進行類似測試",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
-        "link": "https://www.ithome.com.tw/news/181794",
-        "pubDate": "2026-12-30 11:54",
-        "description": "義大利冷凍空調控制設備業者Carel揭露旗下boss系列監控設備存在重大安全漏洞CVE-2026-149358，攻擊者可能取得設備管理權限，進而竄改運作設定、排程及警報。值得注意的是，原廠早在今年4月及5月就已釋出修補版本，直到12月才公開揭露漏洞，並表示11月已發現漏洞遭利用的案例",
-        "source": "iThome資安"
-      },
-      {
-        "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
-        "link": "https://www.ithome.com.tw/news/181796",
-        "pubDate": "2026-12-30 11:39",
-        "description": "AI代理人發現Linux核心函式庫glibc潛藏26年的資安漏洞，本機低權限使用者無須輸入密碼，就能取得root最高權限",
-        "source": "iThome資安"
-      },
-      {
-        "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、Carel及Nu Html Checker",
-        "link": "https://www.ithome.com.tw/news/181795",
-        "pubDate": "2026-12-30 11:34",
-        "description": "KEV新增漏洞涵蓋4款產品的程式碼注入、檔案存取暴露及弱密碼問題，CISA要求美國聯邦文職機關於2027年1月1日前完成修補或採取緩解措施",
-        "source": "iThome資安"
-      },
-      {
-        "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
-        "link": "https://www.ithome.com.tw/news/181793",
-        "pubDate": "2026-12-30 11:19",
-        "description": "Google雲端測試環境在聖誕假期遭駭，攻擊者利用與員工憑證有關的漏洞，竊走Gemini 4 Hydrogen及Carbon部分版本的程式碼",
-        "source": "iThome資安"
-      },
-      {
-        "title": "數發部開放MyData個資影響查詢服務，民眾可上網確認是否受影響",
-        "link": "https://www.ithome.com.tw/news/181792",
-        "pubDate": "2026-12-30 11:08",
-        "description": "數發部自12月30日上午10時起提供個人資料查詢服務，供民眾確認自身戶籍資料是否可能遭到不當下載，並提醒不會透過簡訊、電子郵件或通訊軟體通知當事人",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
-        "link": "https://www.ithome.com.tw/news/181797",
-        "pubDate": "2026-12-30  12:12:56",
-        "description": "美國眾議院能源暨商務委員會準主席Frank Pallone周二（12/29）宣布，明年2月9日將舉行AI聽證會，OpenAI、Anthropic、Google、Meta及SpaceX等5家科技業者的執行長將出席作證。民主黨已將制定具有法律約束力的AI監管規範，列為新一屆國會的優先立法事項。",
-        "source": "iThome"
-      },
-      {
-        "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
-        "link": "https://www.ithome.com.tw/news/181815",
-        "pubDate": "2026-12-30  07:12:51",
-        "description": "通訊軟體業者Telegram於12月29日將旗下語音辨識程式庫與模型TinyASR的開源授權從GPLv3或更新版本改為Apache 2.0，開發人員可將TinyASR整合至專有軟體，無須因此公開整套應用程式的原始碼。TinyASR支援75種語言與書寫變體，使用者下載模型後，即可在手機上將語音轉為文字，無須將錄音上傳至雲端伺服器。",
-        "source": "iThome"
-      },
-      {
-        "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
-        "link": "https://www.ithome.com.tw/news/181811",
-        "pubDate": "2026-12-30  05:12:54",
-        "description": "Meta與AMD開發團隊12月29日公布開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。",
-        "source": "iThome"
-      },
-      {
-        "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
-        "link": "https://www.ithome.com.tw/news/181808",
-        "pubDate": "2026-12-30  04:12:24",
-        "description": "開源AI程式開發工具OpenCode於12月29日發布2.7.0版，AI代理可透過腳本直接呼叫OpenCode內部API，管理工作階段與背景作業，開發人員也可個別設定各項操作的存取權限。新版還調整子代理回報工作結果的時機，預設須等背景作業完成後才回報。\nOpenCode內建程式碼模式（Code Mode），AI代理可自行撰寫及執行腳本，將原本須分別呼叫多項工具才能完成的工作，整合在一段程式碼中執行。新版開放代理在腳本中使用JavaScript的fetch()函式，直接呼叫OpenCode內部AP",
-        "source": "iThome"
-      },
-      {
-        "title": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
-        "link": "https://www.ithome.com.tw/news/181803",
-        "pubDate": "2026-12-30  03:12:32",
-        "description": "AWS旗下雲端運算服務Amazon EC2新增依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。\nAMI（Amazon Machine Image）是建立EC2虛擬機器的範本，包含作業系統、應用程式及相關設定。企業可事先安裝所需軟體、完成資安設定，再將虛擬機器製成映像檔，分享給各部門建立相同的運算環境。",
-        "source": "iThome"
       }
     ],
     "cn_tech": [
@@ -194,52 +187,52 @@
         "source": "TechOrange"
       },
       {
-        "title": "【當 AI 寫程式比人還快】工程師的新價值：判斷該做什麼、哪裡能走捷徑、哪裡不能",
-        "link": "https://techorange.com/2026/12/30/developer-survey/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 30 Dec 2026 09:54:50 +0800",
-        "description": "AI 程式設計工具普及後，做出一個能運作的軟體原型變得前所未有容易。但能運作的軟體，不等於經過工程設計、能長久使用的產品。開發門檻降低後，工程人員的價值也正從寫程式，轉向判斷與把關。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2027 趨勢觀察報告》，看懂推論算力、一次性軟體與 AI-first 流程的 2027 關鍵趨勢。 開發門檻降低，原型與產品的落差擴大 Stack Overflow 是全球開發者問答社群，今年的年度開發者調查共有來自 169 個國家、逾 3 萬名技術人員回覆",
+        "title": "美國晶片管制法案生效前夕，中國摩爾線程推 S6000：稱算力達前代三倍，量產時程未定",
+        "link": "https://techorange.com/2026/12/31/moore-threads-launches-s6000-gpu/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 14:05:43 +0800",
+        "description": "美國新一輪對中晶片管制法案，預計 1 月 1 日成為法律。就在三天前，中國 GPU 業者摩爾線程（Moore Threads）端出新一代 AI 訓練晶片 MTT S6000，主打 NVIDIA 的國產替代方案。 公司稱，S6000 的 AI 算力是前代 S5000 的三倍，規劃中的十萬卡級叢集，技術上更可支援 10 兆級參數模型訓練。然而，這款晶片還沒有帶來任何銷售收入，量產時程也未公布。S6000 離真正承接訓練需求，還差哪幾步？ AI Agent 導入了，獲利為何還沒跟上？ 立即下載《202",
         "source": "TechOrange"
       },
       {
-        "title": "Google Cloud 資料上雲 4 大挑戰怎麼解？CloudMile 萬里雲工程師分享實戰心得！",
-        "link": "https://techorange.com/2026/12/30/cloudmile-fde-bigquery-autoscaling-dataform/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 30 Dec 2026 09:40:00 +0800",
-        "description": "現在很多大公司和銀行，行銷名單累積的越來越多，原本放在公司機房的舊系統根本跑不動，每天光是同步和處理資料就很花時間，只要行銷團隊想做客群分眾、分析歷史交易或產出名單，舊系統的算力就吃不消，所以這幾年大家紛紛把行銷資料搬上雲端。 大家可能會覺得「把資料搬上雲很簡單」，買了雲端服務、把資料匯進去跑出結果就結束了，但把資料搬上去往往是最簡單的一步，真正重要的是正式上線的日常維運彈性，以及資安是否合規。 我們也發現一個很常見的狀況，前期小規模測試（POC）通常都跑得很順，結果真的開工後，一堆原本沒寫在規",
+        "title": "【温宏駿專欄】算力要變成金融資產，缺的不是錢，是交付證明",
+        "link": "https://techorange.com/2026/12/31/compute-pod/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 14:01:09 +0800",
+        "description": "文／溫宏駿（海耶克科技 HAYEK 商務長兼共同創辦人） 德意志銀行策略師 Mallika Sachdeva 在 11 月中發布的外匯報告指出，截至今年第二季的過去一年，全球半導體出口約 1.6 兆美元，首度超過石油與天然氣。過去五十年，產油國賺到的美元回流美國公債，撐起「石油美元」；現在，亞洲晶片順差回流的是美國科技股，德銀稱之為「晶片美元」。 這個轉變告訴企業決策者一件事：算力已經是撐起全球資本流動的資產，規模上看兆美元。但它和石油有一個根本差別——石油有倉單、有驗貨、有標準化的交割，算力沒",
         "source": "TechOrange"
       },
       {
-        "title": "韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任",
-        "link": "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 30 Dec 2026 08:10:00 +0800",
-        "description": "韓國個人情報保護委員會（Personal Information Protection Commission，下稱韓國個資委）於 12/28 發布《代理型 AI 個資處理指南》，回應 AI 代理（AI agent）普及後浮上檯面的責任問題：代理替用戶訂房、購物時自行查詢、傳送個資，出了錯該由誰負責？韓國個資委在新聞稿中指出，Pickle、Meta 的 Muse 等代理服務已積極對韓國用戶推出，SKT、Kakao、KT 的「모두의 AI」（全民 AI）服務也已開放，民眾擔心代理過度蒐集、記住個資，",
+        "title": "2027 年 AI 若能自己賺錢付算力費，人類還關得掉嗎？微軟 AI 執行長提出 15 項預測",
+        "link": "https://techorange.com/2026/12/31/microsoft-ai-ceo-15-predictions-for-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 11:51:18 +0800",
+        "description": "如果有一種 AI 能自己經營公司、自己賺錢，再拿賺來的錢付算力帳單，人類要怎麼關掉它？ 微軟 AI 執行長 Mustafa Suleyman 認為，這種 AI 在 2027 年就會出現。他於台灣時間 2026 年 12 月 30 日在 X 發文，列出 2027 年 AI 的 15 項預測，其中一項是 2027 年將發生嚴重的 AI 失控事件。不過在同一份清單裡，他也預測醫學會迎來大量突破。他在文章開頭寫道，照目前走勢，AI 到 2027 年底會遠比任何人類聰明、更有能力，並稱之為「外星智慧」。投",
         "source": "TechOrange"
       },
       {
-        "title": "中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清",
-        "link": "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 30 Dec 2026 08:00:00 +0800",
-        "description": "中國首部全面性 AI 法案，12 月 28 日送交全國人大常委會初審。官方通訊社《新華社》公布的摘要顯示，草案共 6 章 81 條，將建立涵蓋 AI 全生命週期的安全風險防治體系，並對未履行安全義務、導致安全風險或嚴重後果等情形，明定法律責任。 《Decrypt》指出，中國境外有數百萬人使用中國 AI 模型，但模型被下載之後，原開發者還要負多少責任，目前沒有答案。對已導入或正在評估這些模型的企業來說，這也是需要留意的問題。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2027 趨勢觀",
+        "title": "Alphabet 將 Gemini 程式碼遭竊列為「重大」資安事件，卻沒說重大在哪",
+        "link": "https://techorange.com/2026/12/31/anthropic-foiled-hack-google-gemini-code-theft/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 11:49:33 +0800",
+        "description": "Google 美國時間 12/29 在官方部落格、母公司 Alphabet 在美國證券交易委員會（SEC）申報文件中證實，有人利用一個與員工憑證有關的漏洞，進入存放 Gemini 模型的獨立雲端測試環境，取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款模型部分版本的程式碼副本。隔天，《Reuters》獨家報導，據知情人士透露，Anthropic 也偵測並擋下了類似的入侵嘗試，Anthropic 執行長 Dario Amodei 隨後也在 X 發文回應。 除了事件",
         "source": "TechOrange"
       },
       {
-        "title": "【科技早餐】台達電泰國擴產約 132 億元！台灣矽光子產業拚 2031 年全球市占五成",
-        "link": "https://techorange.com/2026/12/30/delta-thailand-ai-expansion/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Wed, 30 Dec 2026 05:30:00 +0800",
-        "description": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊台達電泰國擴產約 132 億元，泰國成集團研發與營運重鎮 泰國投資促進委員會（BOI）12 月 28 日核准台達電（Delta Electronics）旗下泰達電約 136 億泰銖（約新台幣 132 億元）的擴產計畫，將擴大 AI 伺服器與資料中心所需的電路板、電路板組裝件及電力系統設備產能，預計 2027 年 10 月投產。泰國官方估計，計畫將創造逾 2,400 個工作機會，每年在地採購逾 75 億泰銖、出口額逾 700 億泰銖。《經濟日報》",
+        "title": "【別讓最貴的模型做粗活】AI 寫程式把判斷交給前沿模型，讀資料、改程式交給便宜模型",
+        "link": "https://techorange.com/2026/12/31/reduce-ai-coding-token-in-three-tiers/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 09:47:10 +0800",
+        "description": "在典型 AI 代理會話支出成本中，大約 85% 來自輸入 Token，程式碼撰寫工作的 Token 消耗量更是聊天的 1200 倍，企業與軟體開發者應該考慮三層式工作架構以降低支出。",
         "source": "TechOrange"
       },
       {
-        "title": "AI Demo 越來越容易做，台灣新創靠什麼贏？從 BRICKS 與 Vernus AI 看下一個護城河",
-        "link": "https://techorange.com/2026/12/29/ai-startup-project-hatcher-x-sparklabs-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 16:32:25 +0800",
-        "description": "2026 年底，近 150 位來自美國、新加坡、日本、韓國等地的投資人與企業代表，擠進台灣科技新創基地（TTA）。台上，十餘支台灣 AI 新創輪番 pitch（提案），為期 12 週的 Project Hatcher x SparkLabs Taiwan AI 新創全球化加速計畫在這天收尾。根據新創加速器暨創投基金 SparkLabs Taiwan，這是 Google 首度在台灣新創計畫中導入國際加速器。 當天一場論壇以「超越套殼：打造客戶願意付費的 AI Agent」（Beyond the W",
+        "title": "疑藉 AI 挑戰「數學大統一理論」，MIT 機器檢查暫未找到錯誤，匿名證明為何仍不算成立？",
+        "link": "https://techorange.com/2026/12/31/anonymous-ai-langlands-proof-lean-verification/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 08:10:00 +0800",
+        "description": "一個匿名 GitHub 帳號 12/29 公開約 1,800 萬行 Lean（一種證明輔助程式）程式碼，宣稱證明了朗蘭茲綱領（Langlands program）中的大量猜想，範圍之廣前所未見；整個朗蘭茲綱領常被稱為「數學的大統一理論」。儲存庫說明沒有提到 AI，也沒有附論文，《Scientific American》則研判，發布者很可能能接觸到 OpenAI 或 Anthropic 的內部模型。負責獨立查核的 MIT 數學家 Andrew Sutherland，以一台隔離機器建置、另一台執行 ",
         "source": "TechOrange"
       },
       {
-        "title": "華爾街排隊發穩定幣，供給卻比年初少 8%：是沒人用，還是資金撤出加密市場？",
-        "link": "https://techorange.com/2026/12/29/stablecoins-2026-supply-shrinks-banks-move-in/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 15:58:59 +0800",
-        "description": "2026 年，穩定幣一步步走進主流金融。監管機構趕在美國《GENIUS 法案》生效前，陸續定出法案底下的規則；Tether 推出瞄準美國市場的代幣，Circle 等加密業者取得聯邦層級的銀行執照核准，高盛、美國銀行、花旗領頭的 21 家金融機構，也計畫共同成立一家公司，在 2027 上半年發行美元穩定幣。然而，它們要進入的市場正在變小：根據數據網站 DefiLlama 的統計，穩定幣總供給 12/22 為 2,774 億美元，比 1/1 少約 8%，也比 5 月的高點低 12%。 規則與玩家陸續",
+        "title": "人形機器人不設圍欄，也能與人共事？南韓首份安全指引開出條件",
+        "link": "https://techorange.com/2026/12/31/south-korea-humanoid-robot-safety-guidelines/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 08:00:00 +0800",
+        "description": "人形機器人要離開安全圍欄、站到勞工身邊，得先滿足哪些條件？南韓產業通商部與僱用勞動部 12 月 29 日發布該國首份《人形機器人安全指引》，向企業說明：完成風險評估、指引要求的安全措施與作業適用的法定措施，確保勞工安全後，不設圍欄也能人機協作；殘餘風險仍高的區段則須另行隔離或管制。 根據南韓產業通商部、僱用勞動部聯合新聞稿，雇主使用人形機器人，本來就須依《產業安全保健法》評估風險並採取安全措施。但反映人形機器人特性的國際安全標準尚未確立，現場難以判斷該檢查什麼。兩部會因此先推出指引，適用雙足等腿",
         "source": "TechOrange"
       },
       {
@@ -564,6 +557,16 @@
         "severity": "medium",
         "cveIds": "",
         "products": "Apple Products"
+      },
+      {
+        "title": "PaperCut Multiple Vulnerabilities",
+        "link": "https://www.hkcert.org/security-bulletin/papercut-multiple-vulnerabilities_20261231",
+        "pubDate": "Thu, 31 Dec 2026 09:00:00 +0800",
+        "description": "",
+        "source": "HKCERT",
+        "severity": "medium",
+        "cveIds": "",
+        "products": "PaperCut"
       },
       {
         "title": "Cisco Products Multiple Vulnerabilities",
