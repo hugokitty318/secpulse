@@ -1,7 +1,28 @@
 {
-  "ts": "2026-12-30T19:26:29.933953Z",
+  "ts": "2026-12-31T00:38:59.314099Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "Proofpoint完成63億美元併購Varonis，擴大企業資料與AI代理安全布局",
+        "link": "https://www.ithome.com.tw/news/181789",
+        "pubDate": "2026-12-31 08:00",
+        "description": "Varonis已成為Proofpoint全資子公司，其股票也已停止在那斯達克市場交易。Proofpoint計畫結合雙方資安技術，開發整合式資料與AI安全平臺，協助企業掌握敏感資料的儲存位置及存取權限，並防範人員與AI代理使用資料時的資安威脅",
+        "source": "iThome資安"
+      },
+      {
+        "title": "微軟分析2027年AI資安趨勢，AI代理安全控管、網路犯罪自動化與AI輔助犯罪調查成焦點",
+        "link": "https://www.ithome.com.tw/news/181812",
+        "pubDate": "2026-12-31 08:00",
+        "description": "AI代理逐漸深入企業營運流程，也成為企業內部新的資安風險來源。微軟分析2027年AI資安趨勢，指出企業須建立獨立於AI模型之外的安全控制機制，持續監控AI代理的行為，並依風險變化調整其操作權限",
+        "source": "iThome資安"
+      },
+      {
+        "title": "分析2027年資安發展趨勢，Forcepoint點出AI代理治理缺口、軟體供應鏈攻擊與雲端服務集中化風險",
+        "link": "https://www.ithome.com.tw/news/181772",
+        "pubDate": "2026-12-31 08:00",
+        "description": "Forcepoint預測，企業大量部署AI代理後，除了須控管代理的存取權限，也須明確界定管理權責及建立當責機制。駭客則將更頻繁地利用AI程式開發代理發動軟體供應鏈攻擊。即使AI專法尚未全面實施，企業若未妥善管控AI的使用方式，仍可能違反既有法規。此外，雲端服務集中化風險將促使企業重新檢視資安防護架構，確保雲端服務中斷時仍能維持防護能力",
+        "source": "iThome資安"
+      },
       {
         "title": "普鴻看好PQC遷移需求升溫，從金融業拓展至政府及醫療市場，正探索異業合作商機",
         "link": "https://www.ithome.com.tw/news/181810",
@@ -84,27 +105,6 @@
         "link": "https://www.ithome.com.tw/news/181792",
         "pubDate": "2026-12-30 11:08",
         "description": "數發部自12月30日上午10時起提供個人資料查詢服務，供民眾確認自身戶籍資料是否可能遭到不當下載，並提醒不會透過簡訊、電子郵件或通訊軟體通知當事人",
-        "source": "iThome資安"
-      },
-      {
-        "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
-        "link": "https://www.ithome.com.tw/news/181791",
-        "pubDate": "2026-12-30 11:06",
-        "description": "日本數位廳揭露政府數位服務平臺Mynaportal相關電子申請系統遭未經授權存取，約30萬人的個資可能外洩，其中涉及約9千人的個人編號（My Number）及約1.1萬人的銀行帳號。此次事故也導致護照、戶籍、年金及法人設立等多項線上行政服務暫停，數位廳正力求於明年1月儘早恢復服務。",
-        "source": "iThome資安"
-      },
-      {
-        "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
-        "link": "https://www.ithome.com.tw/news/181735",
-        "pubDate": "2026-12-30 08:00",
-        "description": "SentinelOne回顧2026年資安事件，部分駭客利用AI代理，從鎖定目標到取得系統高權限不到3小時，甚至有單一駭客入侵超過100個電子商務網站。駭客也企圖透過提示注入攻擊干擾AI資安分析工具的運作。此外，企業還面臨重大漏洞迅速遭到利用、AI模型測試環境隔離不足及軟體供應鏈攻擊等資安風險",
-        "source": "iThome資安"
-      },
-      {
-        "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
-        "link": "https://www.ithome.com.tw/news/181790",
-        "pubDate": "2026-12-30 08:00",
-        "description": "Cacti揭露重大身分驗證繞過漏洞，影響1.2.0至1.2.31版及開發分支。採用Nginx搭配PHP-FPM部署Cacti的企業，須確認Nginx是否會檢查請求存取的PHP檔案是否存在，否則攻擊者可能無須登入即可建立管理員帳號，甚至存取受監控網路設備的敏感資訊",
         "source": "iThome資安"
       },
       {
@@ -243,10 +243,10 @@
         "source": "TechOrange"
       },
       {
-        "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後",
-        "link": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-        "pubDate": "Tue, 29 Dec 2026 14:43:02 +0800",
-        "description": "中央研究院（中研院）經濟所 12 月 29 日發表預測，2027 年台灣經濟成長率為 7.16%。這個數字低於 2026 年預估的 13.62%，但在高基期之下，仍屬高成長。中研院副院長彭信坤開場時提醒，經濟不能只看成長數字，更需深究其結構變化。把預測攤開來看，雲端業者的投資還在擴大，台灣供應鏈面臨的處境卻開始分歧。在中研院的評估中，ASIC 設計服務可能受惠於美國出口管制，站在 AI 出口第一線的伺服器與機櫃，反而落在「中性至負面」。 AI Agent 導入了，獲利為何還沒跟上？ 立即下載《2",
+        "title": "【科技早餐】2027 年搭載整新記憶體手機估逾 5,000 萬支！MyData 近 46 萬戶資料恐外洩",
+        "link": "https://techorange.com/2026/12/31/refurbished-memory-smartphones-2027-mydata-data-breach/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+        "pubDate": "Thu, 31 Dec 2026 05:30:00 +0800",
+        "description": "【科技早餐】今天精選 7 則國內外重要科技新聞。 ＊AI 推升記憶體成本！2027 年搭載整新記憶體手機估逾 5,000 萬支 AI 伺服器需求帶動記憶體市場供需變化，成本壓力也正傳導至手機。市調機構 Counterpoint Research 指出，以搭載 6GB LPDDR4X 記憶體、128GB eMMC 儲存裝置的特定 200 美元以下手機為例，DRAM 與 NAND 快閃記憶體占物料成本比重，從 2025 年第三季的 20% 升至 2026 年第三季的 55%。該機構預估，2026 年",
         "source": "TechOrange"
       }
     ],
@@ -264,6 +264,13 @@
         "pubDate": "Wed, 30 Dec 2026 20:37:26 +0530",
         "description": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "pubDate": "Wed, 30 Dec 2026 17:47:28 -0500",
+        "description": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "source": "BleepingComputer"
       },
       {
         "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -383,13 +390,6 @@
         "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530",
         "description": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and ni",
         "source": "TheHackerNews"
-      },
-      {
-        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-        "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-        "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ",
-        "source": "TheHackerNews"
       }
     ],
     "en_tech": [
@@ -499,6 +499,13 @@
         "source": "TechCrunch"
       },
       {
+        "title": "The EPA won’t pull the plug on its online archive just yet",
+        "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+        "pubDate": "2026-12-30T17:59:07-05:00",
+        "description": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health a",
+        "source": "TheVerge"
+      },
+      {
         "title": "Trump signs ban on prediction market gambling involving war and death",
         "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
         "pubDate": "2026-12-30T13:25:25-05:00",
@@ -524,13 +531,6 @@
         "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
         "pubDate": "2026-12-30T09:00:00-05:00",
         "description": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly co",
-        "source": "TheVerge"
-      },
-      {
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-        "pubDate": "2026-12-30T08:00:00-05:00",
-        "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclo",
         "source": "TheVerge"
       }
     ],
