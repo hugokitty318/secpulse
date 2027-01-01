@@ -1,7 +1,56 @@
 {
-  "ts": "2027-01-01T02:41:23.106228Z",
+  "ts": "2027-01-01T10:15:22.741834Z",
   "tabs": {
     "cn_sec": [
+      {
+        "title": "37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+        "link": "https://www.ithome.com.tw/news/181863",
+        "pubDate": "2027-01-01 16:09",
+        "description": "Basecamp開發商37signals意外將內部金鑰公開超過一年，導致Basecamp與HEY等服務約7.6萬個帳號資料外洩，部分用戶的帳單地址、信用卡末4碼及有效期限也遭人讀取",
+        "source": "iThome資安"
+      },
+      {
+        "title": "新加坡警方2項電子服務因組態設定錯誤，導致逾200人個資外洩",
+        "link": "https://www.ithome.com.tw/news/181864",
+        "pubDate": "2027-01-01 15:31",
+        "description": "新加坡警方2項電子服務因系統廠商的組態設定錯誤，造成逾200人個資外洩，包括姓名、身分證號碼及駕駛相關紀錄",
+        "source": "iThome資安"
+      },
+      {
+        "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+        "link": "https://www.ithome.com.tw/news/181860",
+        "pubDate": "2027-01-01 13:21",
+        "description": "資安業者Group-IB發現，駭客利用AI代理人在短短16小時內探查烏茲別克近9,400臺主機，代理人記錄了成功存取37個系統的結果。AI代理人起初拒絕利用外洩帳密登入銀行及政府系統，但駭客改變指令後，AI代理人卻開始利用Microsoft Exchange伺服器尚未修補的漏洞發動攻擊",
+        "source": "iThome資安"
+      },
+      {
+        "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+        "link": "https://www.ithome.com.tw/news/181859",
+        "pubDate": "2027-01-01 12:44",
+        "description": "ChatGPT桌面版被爆違反用戶隱私設定，即使用戶已關閉模型訓練及遙測分析功能，仍會自動上傳本機Git儲存庫中的程式碼及檔案，可能導致企業專有程式碼、API金鑰及資料庫密碼等機密資訊外洩",
+        "source": "iThome資安"
+      },
+      {
+        "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+        "link": "https://www.ithome.com.tw/news/181858",
+        "pubDate": "2027-01-01  11:01:19",
+        "description": "SpaceX周四（12/31）發布Grok 5，特別針對SpaceX及Tesla的各種工程任務進行強化學習，於內部工程評測中超越其他前沿AI模型，另於Artificial Analysis的獨立綜合智慧評測中取得60分，位居全球第四。\nGrok 5的強化學習涵蓋程式設計、電腦操作、科學研究及知識工作等領域，其中一大特色是導入SpaceX及Tesla逾20個技術團隊所建立的真實工程環境，以培養AI模型解決實際工程問題的能力。",
+        "source": "iThome"
+      },
+      {
+        "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+        "link": "https://www.ithome.com.tw/news/181862",
+        "pubDate": "2027-01-01  03:01:38",
+        "description": "由xAI共同創辦人Igor Babuschkin領軍的美國AI新創River AI周四（12/31）宣布，釋出具備2.66兆參數的開放權重基礎模型River-1-Base，該模型由僅4人的團隊耗時約60天打造，River AI估計其預訓練運算成本僅約750萬美元。\nBabuschkin曾任職於DeepMind及OpenAI，2023年共同創立xAI並主導Grok模型的工程開發，2025年8月離開xAI，隔年4月創立River AI，並於8月取得包括Nvidia在內的投資者挹注11億美元，主要業務",
+        "source": "iThome"
+      },
+      {
+        "title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+        "link": "https://www.ithome.com.tw/news/181861",
+        "pubDate": "2027-01-01  02:01:08",
+        "description": "美國聯邦航空總署（FAA）公布AI輔助航路規畫工具SMART的運作成效。自啟用以來，SMART已協助超過1,000架次航班改道，近13.1萬名受惠旅客平均節省12分鐘，每架次航班也節省約379公升燃油。",
+        "source": "iThome"
+      },
       {
         "title": "馬來西亞金融業因應跨年期間資安威脅，至少6家銀行暫停網頁版網銀、多家縮短服務時間，另祭出全國性交易限額",
         "link": "https://www.ithome.com.tw/news/181857",
@@ -80,34 +129,6 @@
         "source": "iThome資安"
       },
       {
-        "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
-        "link": "https://www.ithome.com.tw/news/181839",
-        "pubDate": "2026-12-31 14:48",
-        "description": "攻擊者利用Apache Syncope展示環境提供的管理者權限，再透過預設連接器的隔離機制漏洞執行伺服器命令，ASF於12月8日發現異常，已關閉展示服務並更換可能外洩的憑證",
-        "source": "iThome資安"
-      },
-      {
-        "title": "Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩",
-        "link": "https://www.ithome.com.tw/news/181829",
-        "pubDate": "2026-12-31 14:12",
-        "description": "駭客透過社交工程攻擊盜用Zoho員工帳號，竊取客戶資料，可能利用真實發票與續約資訊誘騙企業付款，客戶儲存在雲端應用程式的業務資料及登入憑證未受影響",
-        "source": "iThome資安"
-      },
-      {
-        "title": "傳Anthropic阻止駭客竊取Claude程式碼、敏感資料的行動",
-        "link": "https://www.ithome.com.tw/news/181836",
-        "pubDate": "2026-12-31 14:09",
-        "description": "Google日前才揭露Gemini 4部分程式碼遭竊，Anthropic也成為駭客鎖定的目標",
-        "source": "iThome資安"
-      },
-      {
-        "title": "美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學",
-        "link": "https://www.ithome.com.tw/news/181835",
-        "pubDate": "2026-12-31 13:56",
-        "description": "美國政府首度點名4類因AI研究取得新突破而面臨安全風險的密碼學技術，包括廣泛應用於HTTPS連線及數位簽章的部分橢圓曲線密碼學技術，呼籲各界加速移轉至後量子密碼學（PQC）",
-        "source": "iThome資安"
-      },
-      {
         "title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
         "link": "https://www.ithome.com.tw/news/181854",
         "pubDate": "2026-12-31  06:12:44",
@@ -119,27 +140,6 @@
         "link": "https://www.ithome.com.tw/news/181856",
         "pubDate": "2026-12-31  06:12:10",
         "description": "泰國電信業者True日前公布自行開發的AI能源管理系統EnergySense導入成果，透過AI預測行動通訊網路流量，動態控制基地臺無線電設備的供電，其在低流量時段最高可節省85%的電力，高於既有節能系統的約15%。截至今年11月，True已在逾1,000座基地臺安裝這套系統，據該公司公布的數據，每年可節省2.05億泰銖電費，減少約2萬噸二氧化碳排放。\nTrue指出，為維持行動通訊服務，基地臺須24小時運作，每年電費約97億泰銖，其中無線接取網路（RAN）設備就占整體用電量的70%至80%。然而，",
-        "source": "iThome"
-      },
-      {
-        "title": "德州逾400座資料中心調查，近9成規畫採非蒸發式冷卻，節水仍須兼顧能源效率",
-        "link": "https://www.ithome.com.tw/news/181851",
-        "pubDate": "2026-12-31  05:12:55",
-        "description": "隨著AI資料中心快速擴張，除了電力供應，對地方水資源的影響也逐漸受到重視。美國德州電力可靠度委員會（ERCOT）12月公布逾400座規畫中資料中心及加密貨幣挖礦設施的調查報告，其中，在揭露排熱技術的建置計畫中，近9成規畫採用低耗水或不耗水的非蒸發式冷卻系統。不過，多數仍須仰賴配備壓縮機的氣冷式冰水主機，反映資料中心在降低冷卻用水的同時，仍須兼顧能源效率。",
-        "source": "iThome"
-      },
-      {
-        "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
-        "link": "https://www.ithome.com.tw/news/181849",
-        "pubDate": "2026-12-31  05:12:32",
-        "description": "日本數位廳上周公布政府共用AI平臺「源內」（GENAI）的最新使用統計，自今年10月20日向各中央政府機關導入AI代理人使用環境以來，AI代理人的使用次數快速成長，12月7日當周首度超越一般對話式AI聊天功能，12月14日當周平均每個工作日的執行次數更達到4.7萬次，高於一般AI聊天的4萬次。\n日本數位廳認為，政府使用AI正從向AI尋求建議，逐漸轉向由AI代為執行部分行政業務。此外，因應AI代理人的自主運作特性，日本數位廳也提出政府生成式AI採購及應用指引的修訂方向草案，將從6個面向強化AI代理",
-        "source": "iThome"
-      },
-      {
-        "title": "衛福部揭數位健康臺灣2035願景，以FHIR OS邁向軟體定義醫院，十年力拼千支App、千條臨床規則",
-        "link": "https://www.ithome.com.tw/news/181847",
-        "pubDate": "2026-12-31  04:12:42",
-        "description": "全臺醫學中心已具備跨院交換病歷的技術能力，衛福部下一步，要打造全國共用的醫療作業系統架構。衛福部資訊處處長李建璋12月29日揭露數位健康臺灣2035願景，希望以FHIR OS架構為基礎，打造健康資料、規則及應用三大空間，未來十年要發展100項以上的FHIR實作指引、1,000條以上的臨床決策支援規則，以及1,000支以上隨插即用的智慧醫療App。\n李建璋強調，病歷互通只是起點，臺灣真正要掌握的是醫療數位自主權，並邁向軟體定義醫院（Software-Defined Hospital）的時代。",
         "source": "iThome"
       }
     ],
@@ -280,25 +280,11 @@
         "source": "TheHackerNews"
       },
       {
-        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-        "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-        "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530",
-        "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.",
-        "source": "TheHackerNews"
-      },
-      {
         "title": "Princess Cruises phishing emails use real customer booking data",
         "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
         "pubDate": "Wed, 30 Dec 2026 11:31:42 -0500",
         "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-        "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-        "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence",
-        "source": "TheHackerNews"
       },
       {
         "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -320,13 +306,6 @@
         "pubDate": "Wed, 30 Dec 2026 08:10:18 -0500",
         "description": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
         "source": "BleepingComputer"
-      },
-      {
-        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-        "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-        "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530",
-        "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundat",
-        "source": "TheHackerNews"
       },
       {
         "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -390,6 +369,27 @@
         "pubDate": "Thu, 31 Dec 2026 14:21:31 +0530",
         "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters report",
         "source": "TheHackerNews"
+      },
+      {
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing eviden",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530",
+        "description": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519",
+        "source": "TheHackerNews"
+      },
+      {
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "pubDate": "Thu, 31 Dec 2026 11:14:11 -0500",
+        "description": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "source": "BleepingComputer"
       }
     ],
     "en_tech": [
